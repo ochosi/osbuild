@@ -1,0 +1,6645 @@
+{
+  "1": {
+    "score": 15,
+    "title": "move the resulting image into the output directory",
+    "author": "msehnout",
+    "merged": "2019-06-21T13:44:41Z",
+    "created": "2019-06-21T09:26:44Z"
+  },
+  "5": {
+    "score": 15,
+    "title": "Content store",
+    "author": "teg",
+    "merged": "2019-07-03T11:11:39Z",
+    "created": "2019-07-02T21:08:47Z"
+  },
+  "16": {
+    "score": 20,
+    "title": "loop: use IPC helpers to create loop devices",
+    "author": "teg",
+    "merged": "2019-07-18T22:51:13Z",
+    "created": "2019-07-12T00:10:37Z"
+  },
+  "21": {
+    "score": 20,
+    "title": "CI configuration",
+    "author": "msehnout",
+    "merged": "2019-07-17T11:08:23Z",
+    "created": "2019-07-17T08:27:56Z"
+  },
+  "23": {
+    "score": 25,
+    "title": "introduce spec file",
+    "author": "msehnout",
+    "merged": "2019-07-23T13:22:41Z",
+    "created": "2019-07-17T13:54:07Z"
+  },
+  "28": {
+    "score": 15,
+    "title": "Loop",
+    "author": "teg",
+    "merged": "2019-07-25T21:55:44Z",
+    "created": "2019-07-23T10:19:49Z"
+  },
+  "31": {
+    "score": 25,
+    "title": "ObjectStore: add an object store class",
+    "author": "teg",
+    "merged": "2019-08-01T20:39:54Z",
+    "created": "2019-07-24T00:02:21Z"
+  },
+  "39": {
+    "score": 15,
+    "title": "rename io.weldr to org.osbuild",
+    "author": "larskarlitski",
+    "merged": "2019-07-26T07:40:56Z",
+    "created": "2019-07-25T22:07:26Z"
+  },
+  "40": {
+    "score": 20,
+    "title": "add timezone stage",
+    "author": "msehnout",
+    "merged": "2019-07-29T10:05:44Z",
+    "created": "2019-07-26T09:21:23Z"
+  },
+  "41": {
+    "score": 25,
+    "title": "travis: test osbuild itself in travis",
+    "author": "teg",
+    "merged": "2019-07-30T23:34:33Z",
+    "created": "2019-07-27T07:18:51Z"
+  },
+  "51": {
+    "score": 16,
+    "title": "Allow nested piplines",
+    "author": "teg",
+    "merged": "2019-08-01T22:57:29Z",
+    "created": "2019-07-31T23:03:50Z"
+  },
+  "52": {
+    "score": 20,
+    "title": "introduce hostname stage",
+    "author": "msehnout",
+    "merged": "2019-08-13T11:24:37Z",
+    "created": "2019-08-01T07:54:29Z"
+  },
+  "53": {
+    "score": 20,
+    "title": "update packit config",
+    "author": "msehnout",
+    "merged": "2019-08-01T14:17:12Z",
+    "created": "2019-08-01T08:08:30Z"
+  },
+  "57": {
+    "score": 25,
+    "title": "Pipeline: drop the \\\"base\\\" key",
+    "author": "teg",
+    "merged": "2019-08-13T15:13:14Z",
+    "created": "2019-08-02T00:07:19Z"
+  },
+  "65": {
+    "score": 25,
+    "title": "Test refactoring",
+    "author": "msehnout",
+    "merged": "2019-08-13T13:14:59Z",
+    "created": "2019-08-06T13:59:48Z"
+  },
+  "73": {
+    "score": 20,
+    "title": "stages/fix-bls: add workaround for grub2-mkrelpath",
+    "author": "larskarlitski",
+    "merged": "2019-08-15T06:43:29Z",
+    "created": "2019-08-14T01:56:38Z"
+  },
+  "74": {
+    "score": 20,
+    "title": "osbuild: split package into separate files",
+    "author": "teg",
+    "merged": "2019-08-21T05:56:51Z",
+    "created": "2019-08-15T22:44:12Z"
+  },
+  "75": {
+    "score": 16,
+    "title": "dnf/fstab/qcow2: create images more similar to the stock fedora ones",
+    "author": "teg",
+    "merged": "2019-08-26T06:25:44Z",
+    "created": "2019-08-24T15:52:48Z"
+  },
+  "76": {
+    "score": 16,
+    "title": "stages: add debug shell",
+    "author": "teg",
+    "merged": "2019-08-27T20:32:05Z",
+    "created": "2019-08-27T13:25:58Z"
+  },
+  "77": {
+    "score": 18,
+    "title": "stages: add test stage",
+    "author": "teg",
+    "merged": "2019-08-29T08:25:16Z",
+    "created": "2019-08-28T21:10:51Z"
+  },
+  "78": {
+    "score": 25,
+    "title": "Set up continuous delivery for Fedora Rawhide/30",
+    "author": "msehnout",
+    "merged": "2019-08-30T09:32:15Z",
+    "created": "2019-08-29T13:21:16Z"
+  },
+  "79": {
+    "score": 20,
+    "title": "travis: verify that our images boot",
+    "author": "teg",
+    "merged": "2019-08-30T10:00:48Z",
+    "created": "2019-08-29T14:06:59Z"
+  },
+  "81": {
+    "score": 20,
+    "title": "assemblers/qcow2: Pass size explicitly and clean up tmp handling",
+    "author": "larskarlitski",
+    "merged": "2019-09-01T21:04:26Z",
+    "created": "2019-09-01T12:33:13Z"
+  },
+  "82": {
+    "score": 20,
+    "title": "downstream sync",
+    "author": "msehnout",
+    "merged": "2019-09-02T08:28:22Z",
+    "created": "2019-09-02T07:47:31Z"
+  },
+  "84": {
+    "score": 25,
+    "title": "replace grub2-install",
+    "author": "teg",
+    "merged": "2019-10-02T13:10:38Z",
+    "created": "2019-09-02T23:51:28Z"
+  },
+  "87": {
+    "score": 20,
+    "title": "Optimize memory usage in assembler stage",
+    "author": "ondrejbudai",
+    "merged": "2019-09-07T06:23:04Z",
+    "created": "2019-09-05T06:34:24Z"
+  },
+  "91": {
+    "score": 16,
+    "title": "stages/ansible: Drop the ansible stage",
+    "author": "ondrejbudai",
+    "merged": "2019-09-09T07:11:53Z",
+    "created": "2019-09-09T06:19:35Z"
+  },
+  "94": {
+    "score": 20,
+    "title": "Drop the compression from tar assembler in tests",
+    "author": "ondrejbudai",
+    "merged": "2019-09-10T12:55:41Z",
+    "created": "2019-09-10T12:08:18Z"
+  },
+  "95": {
+    "score": 20,
+    "title": "run timezone and firewall tests in CI",
+    "author": "msehnout",
+    "merged": "2019-09-10T20:40:49Z",
+    "created": "2019-09-10T12:29:20Z"
+  },
+  "99": {
+    "score": 20,
+    "title": "packit: use default tarball and version behavior",
+    "author": "TomasTomecek",
+    "merged": "2019-09-16T13:16:38Z",
+    "created": "2019-09-16T11:42:56Z"
+  },
+  "100": {
+    "score": 25,
+    "title": "tools: add a helper to generate a 'deep diff' of two trees",
+    "author": "teg",
+    "merged": "2019-09-18T12:53:04Z",
+    "created": "2019-09-17T10:53:32Z"
+  },
+  "104": {
+    "score": 25,
+    "title": "stages/dnf: require repository checksum and basearch, clean cache, ",
+    "author": "larskarlitski",
+    "merged": "2019-09-24T18:17:05Z",
+    "created": "2019-09-23T23:46:22Z"
+  },
+  "106": {
+    "score": 20,
+    "title": "travis: pin the pylint version",
+    "author": "teg",
+    "merged": "2019-09-25T12:30:47Z",
+    "created": "2019-09-25T11:52:15Z"
+  },
+  "107": {
+    "score": 25,
+    "title": "Store outputs in object store",
+    "author": "larskarlitski",
+    "merged": "2019-09-25T21:50:51Z",
+    "created": "2019-09-25T17:27:52Z"
+  },
+  "108": {
+    "score": 18,
+    "title": "Improve dnf reproducibility",
+    "author": "ondrejbudai",
+    "merged": "2019-09-26T21:47:35Z",
+    "created": "2019-09-26T12:10:30Z"
+  },
+  "109": {
+    "score": 20,
+    "title": "test: refactor boot test",
+    "author": "larskarlitski",
+    "merged": "2019-09-26T17:20:49Z",
+    "created": "2019-09-26T16:21:58Z"
+  },
+  "111": {
+    "score": 19,
+    "title": "assembler: rename qcow2 to qemu and add support for more formats",
+    "author": "teg",
+    "merged": "2019-09-29T17:05:56Z",
+    "created": "2019-09-29T14:23:35Z"
+  },
+  "116": {
+    "score": 20,
+    "title": "stages/dnf: support --exclude",
+    "author": "teg",
+    "merged": "2019-10-02T11:34:16Z",
+    "created": "2019-09-30T21:49:50Z"
+  },
+  "117": {
+    "score": 21,
+    "title": "osbuild/pipeline: Fix crashes when running multiple builds at once",
+    "author": "ondrejbudai",
+    "merged": "2019-10-02T04:20:06Z",
+    "created": "2019-10-01T06:47:54Z"
+  },
+  "122": {
+    "score": 16,
+    "title": "osbuild: print tree id and output id also in non-json mode",
+    "author": "ondrejbudai",
+    "merged": "2019-10-03T12:50:30Z",
+    "created": "2019-10-03T11:38:55Z"
+  },
+  "124": {
+    "score": 25,
+    "title": "Introduce stage testing",
+    "author": "ondrejbudai",
+    "merged": "2019-10-08T19:39:36Z",
+    "created": "2019-10-03T12:49:22Z"
+  },
+  "126": {
+    "score": 20,
+    "title": "sum up the procedure necessary for releasing new version",
+    "author": "msehnout",
+    "merged": "2019-10-04T20:27:07Z",
+    "created": "2019-10-04T09:00:49Z"
+  },
+  "128": {
+    "score": 25,
+    "title": "Add org.osbuild.rawfs",
+    "author": "larskarlitski",
+    "merged": "2019-10-07T08:10:52Z",
+    "created": "2019-10-05T23:03:04Z"
+  },
+  "130": {
+    "score": 16,
+    "title": "Introduce cloud-base sample",
+    "author": "msehnout",
+    "merged": "2019-10-07T19:25:19Z",
+    "created": "2019-10-07T10:16:58Z"
+  },
+  "131": {
+    "score": 20,
+    "title": "Test qemu assembler",
+    "author": "larskarlitski",
+    "merged": "2019-10-10T16:08:59Z",
+    "created": "2019-10-07T12:27:28Z"
+  },
+  "132": {
+    "score": 20,
+    "title": "test: give osbuild time to clean up on SIGINT",
+    "author": "larskarlitski",
+    "merged": "2019-10-11T16:02:05Z",
+    "created": "2019-10-10T23:13:39Z"
+  },
+  "137": {
+    "score": 20,
+    "title": "test/assembler: verify the bootloader",
+    "author": "teg",
+    "merged": "2019-10-13T10:08:09Z",
+    "created": "2019-10-11T18:42:14Z"
+  },
+  "139": {
+    "score": 18,
+    "title": "Update packit.yaml for f31",
+    "author": "msehnout",
+    "merged": "2019-10-15T12:04:58Z",
+    "created": "2019-10-14T11:49:15Z"
+  },
+  "145": {
+    "score": 25,
+    "title": "fix execv /usr/lib/osbuild/osbuild-run does not exist",
+    "author": "msehnout",
+    "merged": "2019-10-21T13:20:32Z",
+    "created": "2019-10-16T12:34:58Z"
+  },
+  "151": {
+    "score": 20,
+    "title": "stages: add org.osbuild.chrony stage",
+    "author": "ondrejbudai",
+    "merged": "2019-10-19T16:38:18Z",
+    "created": "2019-10-18T10:03:55Z"
+  },
+  "155": {
+    "score": 18,
+    "title": "RFC: container-runtime independent stdio setup for the container",
+    "author": "gicmo",
+    "merged": "2019-10-30T17:44:56Z",
+    "created": "2019-10-27T23:09:32Z"
+  },
+  "157": {
+    "score": 25,
+    "title": "Add STAGE_DESC, STAGE_INFO, and STAGE_OPTS to stages",
+    "author": "wgwoods",
+    "merged": "2019-11-13T20:47:04Z",
+    "created": "2019-11-05T14:57:37Z"
+  },
+  "158": {
+    "score": 20,
+    "title": "Safe tempfiles, rpm cleanups",
+    "author": "wgwoods",
+    "merged": "2019-11-13T20:11:40Z",
+    "created": "2019-11-09T00:48:17Z"
+  },
+  "160": {
+    "score": 15,
+    "title": "Fill in the license template",
+    "author": "msehnout",
+    "merged": "2019-11-12T11:41:22Z",
+    "created": "2019-11-11T14:06:55Z"
+  },
+  "165": {
+    "score": 30,
+    "title": "Support for vpc format in qemu assembler ",
+    "author": "msehnout",
+    "merged": "2019-11-23T18:35:20Z",
+    "created": "2019-11-20T14:11:22Z"
+  },
+  "166": {
+    "score": 16,
+    "title": "Add xfs support to rawfs and qemu assemblers",
+    "author": "larskarlitski",
+    "merged": "2019-11-24T14:12:24Z",
+    "created": "2019-11-24T09:41:01Z"
+  },
+  "169": {
+    "score": 23,
+    "title": "qemu assembler: support raw.xz output format",
+    "author": "larskarlitski",
+    "merged": "2019-11-27T23:51:17Z",
+    "created": "2019-11-27T22:16:31Z"
+  },
+  "176": {
+    "score": 25,
+    "title": "mulit-arch: add aarch64 support",
+    "author": "gicmo",
+    "merged": "2019-12-12T16:25:48Z",
+    "created": "2019-12-09T08:14:29Z"
+  },
+  "178": {
+    "score": 15,
+    "title": "assemblers/tar: fix compression",
+    "author": "larskarlitski",
+    "merged": "2019-12-10T11:07:10Z",
+    "created": "2019-12-10T01:40:50Z"
+  },
+  "184": {
+    "score": 20,
+    "title": "pipeline: return logs in --json mode",
+    "author": "larskarlitski",
+    "merged": "2019-12-14T12:49:25Z",
+    "created": "2019-12-13T19:07:12Z"
+  },
+  "185": {
+    "score": 16,
+    "title": "api and remoteloop: don't close the passed-in socket",
+    "author": "larskarlitski",
+    "merged": "2019-12-15T11:05:15Z",
+    "created": "2019-12-15T10:23:14Z"
+  },
+  "189": {
+    "score": 25,
+    "title": "multi-arch: support for s390x",
+    "author": "gicmo",
+    "merged": "2020-01-13T19:05:11Z",
+    "created": "2019-12-16T22:59:31Z"
+  },
+  "190": {
+    "score": 23,
+    "title": "pipeline: proper object cleanup on errors",
+    "author": "gicmo",
+    "merged": "2019-12-18T11:46:00Z",
+    "created": "2019-12-17T11:40:26Z"
+  },
+  "192": {
+    "score": 20,
+    "title": "stages/dnf: log more clearly in case the repo metadata changes",
+    "author": "teg",
+    "merged": "2019-12-18T21:18:34Z",
+    "created": "2019-12-17T19:50:39Z"
+  },
+  "193": {
+    "score": 20,
+    "title": "test/assembler: fix nbd race and running with OSBUILD_TEST_STORE",
+    "author": "larskarlitski",
+    "merged": "2019-12-18T10:12:38Z",
+    "created": "2019-12-18T09:13:39Z"
+  },
+  "195": {
+    "score": 20,
+    "title": "Introduce sources",
+    "author": "larskarlitski",
+    "merged": "2019-12-23T00:12:39Z",
+    "created": "2019-12-21T16:17:11Z"
+  },
+  "196": {
+    "score": 20,
+    "title": "multi-arch: add support for ppc64le (open-firmware)",
+    "author": "gicmo",
+    "merged": "2019-12-24T14:42:25Z",
+    "created": "2019-12-22T18:24:20Z"
+  },
+  "198": {
+    "score": 20,
+    "title": "Support grub2 booting with GPT layout via BIOS boot partition",
+    "author": "gicmo",
+    "merged": "2020-01-09T00:43:57Z",
+    "created": "2019-12-29T14:23:33Z"
+  },
+  "199": {
+    "score": 20,
+    "title": "Introduce secrets",
+    "author": "larskarlitski",
+    "merged": "2020-01-09T22:55:44Z",
+    "created": "2020-01-06T22:59:58Z"
+  },
+  "203": {
+    "score": 20,
+    "title": "Hybrid boot support: one image can be booted via UEFI and legacy",
+    "author": "gicmo",
+    "merged": "2020-01-10T17:25:36Z",
+    "created": "2020-01-10T15:03:59Z"
+  },
+  "204": {
+    "score": 17,
+    "title": "README: add information about 'sources'",
+    "author": "gicmo",
+    "merged": "2020-01-10T17:26:13Z",
+    "created": "2020-01-10T15:20:45Z"
+  },
+  "209": {
+    "score": 20,
+    "title": "Support for a separate boot partition",
+    "author": "gicmo",
+    "merged": "2020-01-19T22:01:37Z",
+    "created": "2020-01-15T15:50:26Z"
+  },
+  "216": {
+    "score": 25,
+    "title": "Add support for checkpoints",
+    "author": "gicmo",
+    "merged": "2020-02-06T15:10:36Z",
+    "created": "2020-01-27T15:50:08Z"
+  },
+  "219": {
+    "score": 35,
+    "title": "osbuild: ability to validate stage options",
+    "author": "gicmo",
+    "merged": "2020-05-06T13:42:25Z",
+    "created": "2020-01-28T16:41:52Z"
+  },
+  "220": {
+    "score": 30,
+    "title": "Small fixes for the json schemata and the samples",
+    "author": "gicmo",
+    "merged": "2020-01-29T17:03:25Z",
+    "created": "2020-01-29T13:58:36Z"
+  },
+  "221": {
+    "score": 20,
+    "title": "Prepare to replace dnf with rpm stage",
+    "author": "teg",
+    "merged": "2020-02-06T18:01:13Z",
+    "created": "2020-02-01T23:16:14Z"
+  },
+  "225": {
+    "score": 20,
+    "title": "No automatic commits for the last stage",
+    "author": "gicmo",
+    "merged": "2020-02-28T15:11:50Z",
+    "created": "2020-02-19T16:48:08Z"
+  },
+  "229": {
+    "score": 20,
+    "title": "Build RPMs via GitHub Actions",
+    "author": "major",
+    "merged": "2020-02-24T19:02:31Z",
+    "created": "2020-02-24T14:01:55Z"
+  },
+  "232": {
+    "score": 15,
+    "title": "github: use only specfile to build RPMs",
+    "author": "teg",
+    "merged": "2020-02-25T15:13:32Z",
+    "created": "2020-02-24T20:10:37Z"
+  },
+  "237": {
+    "score": 15,
+    "title": "Transform all tests to use rpm rather than dnf",
+    "author": "teg",
+    "merged": "2020-03-02T23:05:27Z",
+    "created": "2020-02-26T15:38:18Z"
+  },
+  "244": {
+    "score": 20,
+    "title": "pipeline: detect host instead of using org.osbuild.host",
+    "author": "larskarlitski",
+    "merged": "2020-02-28T15:06:32Z",
+    "created": "2020-02-28T10:25:47Z"
+  },
+  "250": {
+    "score": 30,
+    "title": "Minor improvements on project documentation",
+    "author": "dvdhrm",
+    "merged": "2020-03-02T20:34:10Z",
+    "created": "2020-03-02T18:38:21Z"
+  },
+  "253": {
+    "score": 19,
+    "title": "Minor fixes in `Makefile` and specfile",
+    "author": "dvdhrm",
+    "merged": "2020-03-03T09:53:31Z",
+    "created": "2020-03-02T20:43:14Z"
+  },
+  "257": {
+    "score": 17,
+    "title": "build: drop unused MANIFEST.in",
+    "author": "dvdhrm",
+    "merged": "2020-03-03T13:30:27Z",
+    "created": "2020-03-03T12:41:31Z"
+  },
+  "267": {
+    "score": 40,
+    "title": "Manifest definition and documentation",
+    "author": "dvdhrm",
+    "merged": "2020-03-07T12:43:26Z",
+    "created": "2020-03-06T13:45:56Z"
+  },
+  "268": {
+    "score": 15,
+    "title": "Do not automatically commit build pipelines to the store",
+    "author": "gicmo",
+    "merged": "2020-03-07T16:13:22Z",
+    "created": "2020-03-06T14:30:06Z"
+  },
+  "270": {
+    "score": 30,
+    "title": "Improve Build of Man-pages",
+    "author": "dvdhrm",
+    "merged": "2020-03-09T12:20:43Z",
+    "created": "2020-03-07T15:00:50Z"
+  },
+  "278": {
+    "score": 20,
+    "title": "sources/files: time-out curl",
+    "author": "teg",
+    "merged": "2020-03-15T16:07:02Z",
+    "created": "2020-03-14T21:13:42Z"
+  },
+  "279": {
+    "score": 17,
+    "title": "docs: fix incorrect option-list formatting",
+    "author": "dvdhrm",
+    "merged": "2020-03-18T08:34:41Z",
+    "created": "2020-03-18T07:40:17Z"
+  },
+  "280": {
+    "score": 34,
+    "title": "build: extend release information and layout",
+    "author": "dvdhrm",
+    "merged": "2020-03-18T10:21:41Z",
+    "created": "2020-03-18T08:34:19Z"
+  },
+  "282": {
+    "score": 25,
+    "title": "Initial ostree support",
+    "author": "gicmo",
+    "merged": "2020-04-15T13:39:47Z",
+    "created": "2020-03-18T14:42:51Z"
+  },
+  "285": {
+    "score": 20,
+    "title": "Make objectstore.Object delete its tree on cleanup",
+    "author": "gicmo",
+    "merged": "2020-03-30T21:58:35Z",
+    "created": "2020-03-19T09:30:51Z"
+  },
+  "293": {
+    "score": 21,
+    "title": "ci: convert more tests to github-actions",
+    "author": "dvdhrm",
+    "merged": "2020-03-24T15:08:26Z",
+    "created": "2020-03-23T18:00:47Z"
+  },
+  "296": {
+    "score": 19,
+    "title": "\\ud83d\\udc83 Use pre-built containers",
+    "author": "major",
+    "merged": "2020-03-25T07:21:50Z",
+    "created": "2020-03-24T20:36:55Z"
+  },
+  "299": {
+    "score": 20,
+    "title": "spec: do not generate deps from internal files",
+    "author": "ondrejbudai",
+    "merged": "2020-03-26T20:16:22Z",
+    "created": "2020-03-25T12:09:28Z"
+  },
+  "301": {
+    "score": 16,
+    "title": "test/boot: convert `-accel ...` -> `-M accel=...` for qemu",
+    "author": "dvdhrm",
+    "merged": "2020-03-27T07:28:15Z",
+    "created": "2020-03-26T17:55:30Z"
+  },
+  "302": {
+    "score": 27,
+    "title": "osbuild: drop legacy input format",
+    "author": "dvdhrm",
+    "merged": "2020-03-27T13:23:40Z",
+    "created": "2020-03-26T18:06:20Z"
+  },
+  "303": {
+    "score": 17,
+    "title": "osbuild: use \\\"manifest\\\" when describing the osbuild input",
+    "author": "ondrejbudai",
+    "merged": "2020-03-30T11:03:18Z",
+    "created": "2020-03-30T09:34:13Z"
+  },
+  "306": {
+    "score": 20,
+    "title": "assembler/qemu: support for GPT partition UUIDs ",
+    "author": "gicmo",
+    "merged": "2020-04-01T12:37:27Z",
+    "created": "2020-04-01T10:35:39Z"
+  },
+  "315": {
+    "score": 25,
+    "title": "spec: require matching python3-osbuild version",
+    "author": "gicmo",
+    "merged": "2020-04-07T08:55:17Z",
+    "created": "2020-04-06T14:21:51Z"
+  },
+  "316": {
+    "score": 20,
+    "title": "pipeline: explicitly import importlib.util",
+    "author": "gicmo",
+    "merged": "2020-04-08T11:42:47Z",
+    "created": "2020-04-06T14:47:15Z"
+  },
+  "320": {
+    "score": 15,
+    "title": "\\ud83e\\udd0f Add a little bit more testing",
+    "author": "major",
+    "merged": "2020-04-09T14:35:10Z",
+    "created": "2020-04-06T19:09:36Z"
+  },
+  "325": {
+    "score": 20,
+    "title": "stage: add org.osbuild.first-boot",
+    "author": "teg",
+    "merged": "2020-04-15T14:07:35Z",
+    "created": "2020-04-12T13:22:54Z"
+  },
+  "326": {
+    "score": 30,
+    "title": "assembler/qemu: add support for vhdx format",
+    "author": "ondrejbudai",
+    "merged": "2020-04-14T19:56:31Z",
+    "created": "2020-04-14T08:57:36Z"
+  },
+  "328": {
+    "score": 15,
+    "title": "stages: drop org.osbuild.dnf",
+    "author": "teg",
+    "merged": "2020-04-15T13:29:53Z",
+    "created": "2020-04-15T01:30:37Z"
+  },
+  "329": {
+    "score": 35,
+    "title": "osbuild: add --output-directory=DIR",
+    "author": "dvdhrm",
+    "merged": "2020-04-15T13:40:18Z",
+    "created": "2020-04-15T06:38:53Z"
+  },
+  "330": {
+    "score": 19,
+    "title": "samples: convert links to kernel.org",
+    "author": "dvdhrm",
+    "merged": "2020-04-15T17:38:01Z",
+    "created": "2020-04-15T14:05:13Z"
+  },
+  "334": {
+    "score": 25,
+    "title": "\\ud83d\\udc0e Allow xz to use all available CPUs",
+    "author": "major",
+    "merged": "2020-04-17T14:01:08Z",
+    "created": "2020-04-16T14:56:50Z"
+  },
+  "335": {
+    "score": 20,
+    "title": "Support for identifying filesystems via their label instead of uuid",
+    "author": "gicmo",
+    "merged": "2020-04-20T16:59:28Z",
+    "created": "2020-04-17T11:37:34Z"
+  },
+  "340": {
+    "score": 25,
+    "title": "osbuild: extract remove_tree() into its own module",
+    "author": "dvdhrm",
+    "merged": "2020-04-21T12:46:04Z",
+    "created": "2020-04-20T10:38:10Z"
+  },
+  "344": {
+    "score": 22,
+    "title": "Libdir For All!",
+    "author": "dvdhrm",
+    "merged": "2020-04-21T11:44:44Z",
+    "created": "2020-04-21T09:00:57Z"
+  },
+  "345": {
+    "score": 35,
+    "title": "osbuild: cleanup contextlib usage",
+    "author": "dvdhrm",
+    "merged": "2020-04-21T14:02:22Z",
+    "created": "2020-04-21T09:38:38Z"
+  },
+  "346": {
+    "score": 17,
+    "title": "Unify JSON-Socket Communication",
+    "author": "dvdhrm",
+    "merged": "2020-04-21T11:47:39Z",
+    "created": "2020-04-21T09:40:53Z"
+  },
+  "349": {
+    "score": 17,
+    "title": "buildroot: reduce nspawn requirements further",
+    "author": "dvdhrm",
+    "merged": "2020-04-22T16:27:11Z",
+    "created": "2020-04-22T08:41:00Z"
+  },
+  "353": {
+    "score": 19,
+    "title": "sources: make cleanup explicit",
+    "author": "dvdhrm",
+    "merged": "2020-04-24T09:48:17Z",
+    "created": "2020-04-24T07:46:15Z"
+  },
+  "355": {
+    "score": 17,
+    "title": "Collect tests in logical groups",
+    "author": "dvdhrm",
+    "merged": "2020-04-24T13:50:45Z",
+    "created": "2020-04-24T08:07:29Z"
+  },
+  "361": {
+    "score": 17,
+    "title": "Preparations for additional entrypoints",
+    "author": "dvdhrm",
+    "merged": "2020-04-28T13:39:55Z",
+    "created": "2020-04-28T10:58:38Z"
+  },
+  "365": {
+    "score": 19,
+    "title": "build: fill in preliminary NEWS entry for v13",
+    "author": "dvdhrm",
+    "merged": "2020-04-29T13:30:43Z",
+    "created": "2020-04-29T12:21:40Z"
+  },
+  "371": {
+    "score": 25,
+    "title": "Ignition support",
+    "author": "gicmo",
+    "merged": "2020-06-04T08:25:40Z",
+    "created": "2020-04-30T12:37:55Z"
+  },
+  "373": {
+    "score": 20,
+    "title": "jenkins: Use sudo for tests",
+    "author": "ondrejbudai",
+    "merged": "2020-05-04T08:54:20Z",
+    "created": "2020-05-04T08:31:46Z"
+  },
+  "378": {
+    "score": 35,
+    "title": "Continue Unittest Conversion",
+    "author": "dvdhrm",
+    "merged": "2020-05-13T12:26:06Z",
+    "created": "2020-05-06T10:34:44Z"
+  },
+  "379": {
+    "score": 28,
+    "title": "cli: drop --build-env argument",
+    "author": "dvdhrm",
+    "merged": "2020-05-07T17:52:34Z",
+    "created": "2020-05-06T14:48:18Z"
+  },
+  "380": {
+    "score": 23,
+    "title": "Release osbuild version 14",
+    "author": "gicmo",
+    "merged": "2020-05-06T18:18:16Z",
+    "created": "2020-05-06T16:42:11Z"
+  },
+  "389": {
+    "score": 30,
+    "title": "buildroot: use `bwrap` to contain stages",
+    "author": "dvdhrm",
+    "merged": "2020-07-21T12:20:33Z",
+    "created": "2020-05-12T06:00:32Z"
+  },
+  "394": {
+    "score": 21,
+    "title": "Use JSON schema draft 4",
+    "author": "gicmo",
+    "merged": "2020-05-12T20:00:40Z",
+    "created": "2020-05-12T18:17:33Z"
+  },
+  "395": {
+    "score": 16,
+    "title": "ci: improve reliability and consolidate environment",
+    "author": "dvdhrm",
+    "merged": "2020-05-13T20:00:29Z",
+    "created": "2020-05-13T13:06:26Z"
+  },
+  "399": {
+    "score": 25,
+    "title": "news: reformat according to markdown",
+    "author": "dvdhrm",
+    "merged": "2020-05-15T07:34:45Z",
+    "created": "2020-05-14T10:37:07Z"
+  },
+  "403": {
+    "score": 30,
+    "title": "assemblers: add new org.osbuild.oci-archive",
+    "author": "gicmo",
+    "merged": "2020-05-20T18:05:23Z",
+    "created": "2020-05-18T09:06:21Z"
+  },
+  "404": {
+    "score": 31,
+    "title": "Introduce Manifest-Pre-Processors for our Test Suite",
+    "author": "dvdhrm",
+    "merged": "2020-05-20T16:54:39Z",
+    "created": "2020-05-18T12:52:42Z"
+  },
+  "405": {
+    "score": 25,
+    "title": "Add ability to fetch packages from the RHEL CDN",
+    "author": "jkozol",
+    "merged": "2020-05-20T16:52:37Z",
+    "created": "2020-05-19T00:30:49Z"
+  },
+  "406": {
+    "score": 30,
+    "title": "assemblers/ostree.commit: support archiving",
+    "author": "gicmo",
+    "merged": "2020-05-20T12:47:41Z",
+    "created": "2020-05-19T19:24:57Z"
+  },
+  "413": {
+    "score": 25,
+    "title": "Build in a mock chroot first",
+    "author": "major",
+    "merged": "2020-05-22T08:41:11Z",
+    "created": "2020-05-20T19:18:34Z"
+  },
+  "414": {
+    "score": 25,
+    "title": "pipeline: drop tree/output ID from results",
+    "author": "dvdhrm",
+    "merged": "2020-05-28T09:16:16Z",
+    "created": "2020-05-22T10:22:49Z"
+  },
+  "419": {
+    "score": 20,
+    "title": "pipeline: checkpoint assemblers just like stages",
+    "author": "dvdhrm",
+    "merged": "2020-05-28T12:55:01Z",
+    "created": "2020-05-27T13:17:14Z"
+  },
+  "425": {
+    "score": 17,
+    "title": "More pylint improvements",
+    "author": "dvdhrm",
+    "merged": "2020-05-29T09:07:45Z",
+    "created": "2020-05-29T07:13:19Z"
+  },
+  "427": {
+    "score": 15,
+    "title": "Source verification",
+    "author": "gicmo",
+    "merged": "2020-06-02T07:50:16Z",
+    "created": "2020-05-29T14:00:20Z"
+  },
+  "433": {
+    "score": 15,
+    "title": "stages/rpm: make GPG signature verification opt-in",
+    "author": "teg",
+    "merged": "2020-06-03T14:36:02Z",
+    "created": "2020-06-03T12:20:28Z"
+  },
+  "439": {
+    "score": 15,
+    "title": "python3.6: small fixes to be compatible with python 3.6",
+    "author": "gicmo",
+    "merged": "2020-06-09T11:42:36Z",
+    "created": "2020-06-08T21:23:26Z"
+  },
+  "442": {
+    "score": 25,
+    "title": "Add custom selinux policy to allow using labels unknown to the host",
+    "author": "gicmo",
+    "merged": "2020-06-09T23:35:06Z",
+    "created": "2020-06-09T11:04:06Z"
+  },
+  "445": {
+    "score": 25,
+    "title": "assemblers/ostree.commit: set inputhash metadata",
+    "author": "gicmo",
+    "merged": "2020-06-10T13:08:50Z",
+    "created": "2020-06-10T10:23:35Z"
+  },
+  "453": {
+    "score": 20,
+    "title": "CI: Add coverity scan",
+    "author": "gicmo",
+    "merged": "2020-06-24T08:01:25Z",
+    "created": "2020-06-19T12:43:43Z"
+  },
+  "457": {
+    "score": 15,
+    "title": "osbuild: use osbuild_cli directly as main entry",
+    "author": "gicmo",
+    "merged": "2020-07-17T15:30:47Z",
+    "created": "2020-06-22T15:45:26Z"
+  },
+  "459": {
+    "score": 20,
+    "title": "sources/files: do not pass floats to --max-time",
+    "author": "ondrejbudai",
+    "merged": "2020-06-25T19:25:18Z",
+    "created": "2020-06-25T07:57:01Z"
+  },
+  "465": {
+    "score": 21,
+    "title": "\\u2699 Bring over CI improvements from osbuild-composer",
+    "author": "major",
+    "merged": "2020-07-14T11:05:20Z",
+    "created": "2020-07-06T15:37:39Z"
+  },
+  "470": {
+    "score": 25,
+    "title": "Introduce pipeline monitoring",
+    "author": "gicmo",
+    "merged": "2020-07-21T11:25:05Z",
+    "created": "2020-07-10T16:39:25Z"
+  },
+  "471": {
+    "score": 25,
+    "title": "assemblers: add btrfs support to qemu and rawfs",
+    "author": "davide125",
+    "merged": "2020-08-04T08:49:38Z",
+    "created": "2020-07-10T21:05:40Z"
+  },
+  "474": {
+    "score": 19,
+    "title": "stages/noop: fix the schema to allow any props",
+    "author": "gicmo",
+    "merged": "2020-07-16T17:02:26Z",
+    "created": "2020-07-16T15:21:23Z"
+  },
+  "479": {
+    "score": 20,
+    "title": "test: use a dummy pipeline when testing assemblers",
+    "author": "ondrejbudai",
+    "merged": "2020-07-21T08:25:48Z",
+    "created": "2020-07-20T13:41:35Z"
+  },
+  "481": {
+    "score": 20,
+    "title": "objectstore: support for PathLike and cleaner path handling",
+    "author": "gicmo",
+    "merged": "2020-07-22T08:37:31Z",
+    "created": "2020-07-20T17:27:09Z"
+  },
+  "485": {
+    "score": 20,
+    "title": "use cache in assembler tests",
+    "author": "ondrejbudai",
+    "merged": "2020-07-27T12:18:41Z",
+    "created": "2020-07-24T12:06:20Z"
+  },
+  "486": {
+    "score": 20,
+    "title": "Clean up API providers and their BuildRoot integration",
+    "author": "gicmo",
+    "merged": "2020-07-27T11:50:39Z",
+    "created": "2020-07-24T19:43:28Z"
+  },
+  "487": {
+    "score": 20,
+    "title": "Isolate the build root's network",
+    "author": "gicmo",
+    "merged": "2020-07-29T01:16:21Z",
+    "created": "2020-07-27T14:17:18Z"
+  },
+  "488": {
+    "score": 20,
+    "title": "Finish assembler tests clean-up",
+    "author": "ondrejbudai",
+    "merged": "2020-07-29T05:35:34Z",
+    "created": "2020-07-27T16:28:30Z"
+  },
+  "490": {
+    "score": 20,
+    "title": "osbuild: unified libdir handling",
+    "author": "chloenayon",
+    "merged": "2020-08-04T07:02:23Z",
+    "created": "2020-07-31T12:15:29Z"
+  },
+  "491": {
+    "score": 25,
+    "title": "monitor: add assembler/stage duration",
+    "author": "major",
+    "merged": "2020-08-06T14:19:48Z",
+    "created": "2020-08-03T20:54:57Z"
+  },
+  "492": {
+    "score": 20,
+    "title": "osbuild: require output_directory",
+    "author": "chloenayon",
+    "merged": "2020-08-07T18:39:15Z",
+    "created": "2020-08-04T15:47:58Z"
+  },
+  "497": {
+    "score": 15,
+    "title": "Add support for passing metadata from modules to osbuild",
+    "author": "gicmo",
+    "merged": "2020-08-13T08:50:35Z",
+    "created": "2020-08-11T10:10:20Z"
+  },
+  "500": {
+    "score": 18,
+    "title": "buildroot: ensure /sys/fs/selinux is read-only",
+    "author": "gicmo",
+    "merged": "2020-08-12T14:52:28Z",
+    "created": "2020-08-11T22:53:56Z"
+  },
+  "501": {
+    "score": 16,
+    "title": "api: prevent early output retrieval",
+    "author": "dvdhrm",
+    "merged": "2020-08-13T12:02:28Z",
+    "created": "2020-08-13T07:26:16Z"
+  },
+  "508": {
+    "score": 15,
+    "title": "pipeline: unify object exporting",
+    "author": "chloenayon",
+    "merged": "2020-09-02T15:54:12Z",
+    "created": "2020-08-31T18:38:55Z"
+  },
+  "516": {
+    "score": 20,
+    "title": "api: add exception endpoint",
+    "author": "chloenayon",
+    "merged": "2020-10-02T15:49:46Z",
+    "created": "2020-09-29T11:42:05Z"
+  },
+  "522": {
+    "score": 15,
+    "title": "schutzbot: enable EPEL in RHEL",
+    "author": "larskarlitski",
+    "merged": "2020-10-08T09:22:19Z",
+    "created": "2020-10-07T17:17:08Z"
+  },
+  "525": {
+    "score": 25,
+    "title": "osbuild.spec: don't mangle shebangs",
+    "author": "larskarlitski",
+    "merged": "2020-10-19T19:39:08Z",
+    "created": "2020-10-15T22:54:24Z"
+  },
+  "527": {
+    "score": 20,
+    "title": "Switch all test pipelines to use rpmrepo repositories and use mpp",
+    "author": "larskarlitski",
+    "merged": "2020-10-19T16:37:47Z",
+    "created": "2020-10-17T17:40:01Z"
+  },
+  "536": {
+    "score": 20,
+    "title": "buildroot: continuously stream log data to monitor",
+    "author": "gicmo",
+    "merged": "2020-10-28T13:28:08Z",
+    "created": "2020-10-27T17:46:45Z"
+  },
+  "541": {
+    "score": 15,
+    "title": "master \\u2192 main",
+    "author": "larskarlitski",
+    "merged": "2020-11-14T12:03:32Z",
+    "created": "2020-11-13T10:47:07Z"
+  },
+  "545": {
+    "score": 15,
+    "title": "schutzbot: pin osbuild-composer",
+    "author": "larskarlitski",
+    "merged": "2020-11-15T13:53:47Z",
+    "created": "2020-11-15T10:26:51Z"
+  },
+  "552": {
+    "score": 30,
+    "title": "Format abstraction",
+    "author": "gicmo",
+    "merged": "2021-01-09T17:09:48Z",
+    "created": "2020-12-16T18:26:09Z"
+  },
+  "555": {
+    "score": 20,
+    "title": "\\ud83d\\udd27 stages: Add org.osbuild.rhsm stage to configure RHSM ",
+    "author": "thozza",
+    "merged": "2021-01-15T18:07:20Z",
+    "created": "2021-01-13T21:34:38Z"
+  },
+  "556": {
+    "score": 31,
+    "title": "\\ud83d\\udcdc test-data: ensure that `make test-data` always regenerate manifests used for testing",
+    "author": "thozza",
+    "merged": "2021-01-15T12:57:50Z",
+    "created": "2021-01-14T15:18:50Z"
+  },
+  "558": {
+    "score": 15,
+    "title": "Makefile: clean and update help message",
+    "author": "achilleas-k",
+    "merged": "2021-01-15T18:05:35Z",
+    "created": "2021-01-15T13:00:30Z"
+  },
+  "561": {
+    "score": 20,
+    "title": "Introduce inputs and Assemblers as Stages",
+    "author": "gicmo",
+    "merged": "2021-01-18T16:44:47Z",
+    "created": "2021-01-15T18:03:11Z"
+  },
+  "563": {
+    "score": 17,
+    "title": "Properly serialise results in case of error and add format specific tests",
+    "author": "gicmo",
+    "merged": "2021-01-20T20:27:18Z",
+    "created": "2021-01-19T16:21:23Z"
+  },
+  "565": {
+    "score": 25,
+    "title": "devcontainer: support for vs code devcontainer",
+    "author": "gicmo",
+    "merged": "2021-01-21T18:24:26Z",
+    "created": "2021-01-19T19:41:34Z"
+  },
+  "567": {
+    "score": 20,
+    "title": "Add sysconfig stage",
+    "author": "jkozol",
+    "merged": "2021-01-27T16:39:55Z",
+    "created": "2021-01-21T11:56:37Z"
+  },
+  "568": {
+    "score": 20,
+    "title": "Introduce assembler pipelines and identify pipelines",
+    "author": "gicmo",
+    "merged": "2021-01-22T14:03:20Z",
+    "created": "2021-01-21T19:07:19Z"
+  },
+  "571": {
+    "score": 15,
+    "title": "tar assembler: include SELinux, ACLs and extended attributes",
+    "author": "gicmo",
+    "merged": "2021-01-26T11:09:24Z",
+    "created": "2021-01-25T19:44:29Z"
+  },
+  "573": {
+    "score": 20,
+    "title": "Convert stages to use inputs instead of sources ",
+    "author": "gicmo",
+    "merged": "2021-02-06T11:04:31Z",
+    "created": "2021-02-02T12:56:52Z"
+  },
+  "575": {
+    "score": 21,
+    "title": "Introduce format meta information and detection code",
+    "author": "gicmo",
+    "merged": "2021-02-09T12:08:25Z",
+    "created": "2021-02-08T20:44:47Z"
+  },
+  "578": {
+    "score": 21,
+    "title": "Introduce format version 2",
+    "author": "gicmo",
+    "merged": "2021-02-12T14:55:44Z",
+    "created": "2021-02-10T18:57:30Z"
+  },
+  "587": {
+    "score": 15,
+    "title": "Add support for creating bootable installer mediums (boot iso)",
+    "author": "gicmo",
+    "merged": "2021-02-19T14:42:32Z",
+    "created": "2021-02-19T00:29:41Z"
+  },
+  "589": {
+    "score": 20,
+    "title": "org.osbuild.grub2: support `saved_entry` grubenv var ",
+    "author": "gicmo",
+    "merged": "2021-02-19T14:41:27Z",
+    "created": "2021-02-19T12:19:15Z"
+  },
+  "596": {
+    "score": 18,
+    "title": "Add helper to parse lorax' boot iso install templates ",
+    "author": "gicmo",
+    "merged": "2021-03-01T15:18:50Z",
+    "created": "2021-02-25T11:13:25Z"
+  },
+  "604": {
+    "score": 20,
+    "title": "ci: update images to F33",
+    "author": "dvdhrm",
+    "merged": "2021-03-17T14:31:27Z",
+    "created": "2021-03-09T10:11:04Z"
+  },
+  "620": {
+    "score": 25,
+    "title": "Fix issue with changing content in /etc/passwd and /etc/groups in OSTree deployments",
+    "author": "msehnout",
+    "merged": "2021-08-17T11:53:01Z",
+    "created": "2021-03-25T15:13:26Z"
+  },
+  "622": {
+    "score": 23,
+    "title": "stages/oci-archive: write history entries",
+    "author": "gicmo",
+    "merged": "2021-04-07T18:19:16Z",
+    "created": "2021-03-29T10:27:10Z"
+  },
+  "623": {
+    "score": 23,
+    "title": "stages/oci-archive: include limited set of xattrs",
+    "author": "gicmo",
+    "merged": "2021-03-31T14:04:35Z",
+    "created": "2021-03-30T11:51:57Z"
+  },
+  "627": {
+    "score": 15,
+    "title": "Release 27.1",
+    "author": "achilleas-k",
+    "merged": "2021-04-01T14:46:51Z",
+    "created": "2021-04-01T11:57:45Z"
+  },
+  "629": {
+    "score": 20,
+    "title": "assemblers/qemu: support for qcow2 compat version",
+    "author": "gicmo",
+    "merged": "2021-04-08T08:22:56Z",
+    "created": "2021-04-07T16:22:05Z"
+  },
+  "635": {
+    "score": 15,
+    "title": "schutzbot: add RHEL 8.5",
+    "author": "achilleas-k",
+    "merged": "2021-04-19T07:12:21Z",
+    "created": "2021-04-15T14:08:02Z"
+  },
+  "640": {
+    "score": 30,
+    "title": "Introduce a new `org.osbuild.inline` source",
+    "author": "gicmo",
+    "merged": "2021-05-12T12:26:16Z",
+    "created": "2021-04-29T11:31:38Z"
+  },
+  "643": {
+    "score": 16,
+    "title": "`stages/oci-archive`: support for annotations",
+    "author": "gicmo",
+    "merged": "2021-05-26T11:17:02Z",
+    "created": "2021-05-12T18:49:22Z"
+  },
+  "645": {
+    "score": 25,
+    "title": "sources/curl: Implement new way of getting RHSM secrets",
+    "author": "msehnout",
+    "merged": "2021-06-04T17:23:05Z",
+    "created": "2021-05-19T14:22:01Z"
+  },
+  "650": {
+    "score": 20,
+    "title": "Enable Gitlab CI (PR from local branch)",
+    "author": "jrusz",
+    "merged": "2021-06-30T17:54:37Z",
+    "created": "2021-06-01T17:32:12Z"
+  },
+  "651": {
+    "score": 35,
+    "title": "Support for building raw images via manifest format 2",
+    "author": "gicmo",
+    "merged": "2021-06-09T17:37:47Z",
+    "created": "2021-06-02T15:42:18Z"
+  },
+  "652": {
+    "score": 23,
+    "title": "test: update test manifests to use Fedora 34",
+    "author": "thozza",
+    "merged": "2021-06-07T10:15:27Z",
+    "created": "2021-06-03T12:29:52Z"
+  },
+  "655": {
+    "score": 20,
+    "title": "ostree: properly support raw image",
+    "author": "gicmo",
+    "merged": "2021-07-12T16:21:05Z",
+    "created": "2021-06-06T15:27:14Z"
+  },
+  "656": {
+    "score": 24,
+    "title": "meta: proper schema parsing error reporting",
+    "author": "gicmo",
+    "merged": "2021-06-07T15:55:01Z",
+    "created": "2021-06-06T15:38:12Z"
+  },
+  "657": {
+    "score": 20,
+    "title": "aarch64: use single qemu-img thread",
+    "author": "gicmo",
+    "merged": "2021-06-09T09:57:27Z",
+    "created": "2021-06-07T22:38:05Z"
+  },
+  "659": {
+    "score": 20,
+    "title": "stages: extend `org.osbuild.rhsm` stage to configure subscription-manager",
+    "author": "thozza",
+    "merged": "2021-06-10T08:32:50Z",
+    "created": "2021-06-08T14:42:22Z"
+  },
+  "662": {
+    "score": 30,
+    "title": "stages/users: fix user names schema validation",
+    "author": "gicmo",
+    "merged": "2021-06-09T18:33:28Z",
+    "created": "2021-06-09T10:59:15Z"
+  },
+  "663": {
+    "score": 25,
+    "title": "stages: extend `org.osbuild.sysconfig` to create network-scripts/ifcfg-* files",
+    "author": "thozza",
+    "merged": "2021-06-10T14:10:53Z",
+    "created": "2021-06-09T14:01:37Z"
+  },
+  "664": {
+    "score": 20,
+    "title": "stages: extend `org.osbuild.systemd` to create .service unit drop-ins",
+    "author": "thozza",
+    "merged": "2021-06-10T11:52:00Z",
+    "created": "2021-06-09T20:02:05Z"
+  },
+  "666": {
+    "score": 25,
+    "title": "stages/rpm: allow setting the dbpath",
+    "author": "gicmo",
+    "merged": "2022-08-15T16:23:00Z",
+    "created": "2021-06-11T10:41:22Z"
+  },
+  "668": {
+    "score": 20,
+    "title": "stages/logind: add new stage for configuring systemd-logind",
+    "author": "thozza",
+    "merged": "2021-06-14T06:50:51Z",
+    "created": "2021-06-11T12:37:44Z"
+  },
+  "670": {
+    "score": 18,
+    "title": "stages/modprobe: add new stage for configuring modprobe",
+    "author": "thozza",
+    "merged": "2021-06-14T06:50:25Z",
+    "created": "2021-06-11T17:35:54Z"
+  },
+  "671": {
+    "score": 20,
+    "title": "stages/sfdisk: use device not file",
+    "author": "gicmo",
+    "merged": "2021-06-14T13:15:21Z",
+    "created": "2021-06-13T16:53:06Z"
+  },
+  "673": {
+    "score": 20,
+    "title": "New stages: nginx.conf, chmod",
+    "author": "achilleas-k",
+    "merged": "2021-06-28T17:07:42Z",
+    "created": "2021-06-14T15:53:46Z"
+  },
+  "674": {
+    "score": 17,
+    "title": "Port the ostree commit tarball manifest to version 2",
+    "author": "gicmo",
+    "merged": "2021-06-21T16:56:38Z",
+    "created": "2021-06-15T17:07:39Z"
+  },
+  "677": {
+    "score": 16,
+    "title": "LVM support",
+    "author": "gicmo",
+    "merged": "2021-08-13T10:20:54Z",
+    "created": "2021-06-17T07:58:47Z"
+  },
+  "683": {
+    "score": 20,
+    "title": "build: reintroduce Packit",
+    "author": "msehnout",
+    "merged": "2021-06-21T21:39:38Z",
+    "created": "2021-06-21T12:00:30Z"
+  },
+  "684": {
+    "score": 25,
+    "title": "test: isolate command and arguments in use of subprocess.run",
+    "author": "PaulWay",
+    "merged": "2021-07-02T10:38:03Z",
+    "created": "2021-06-22T04:57:42Z"
+  },
+  "687": {
+    "score": 17,
+    "title": "tools/mpp: sort urls for v2 manifests",
+    "author": "gicmo",
+    "merged": "2021-06-22T19:10:49Z",
+    "created": "2021-06-22T16:33:16Z"
+  },
+  "688": {
+    "score": 25,
+    "title": "stages/dracut.conf: add new stage for creating dracut config files",
+    "author": "thozza",
+    "merged": "2021-06-24T10:43:00Z",
+    "created": "2021-06-22T17:00:07Z"
+  },
+  "689": {
+    "score": 20,
+    "title": "stages/cloud-init: add new stage for configuring cloud-init",
+    "author": "thozza",
+    "merged": "2021-06-24T14:55:19Z",
+    "created": "2021-06-23T12:50:15Z"
+  },
+  "692": {
+    "score": 18,
+    "title": "stages/chrony: extend chrony stage to allow additional directives",
+    "author": "thozza",
+    "merged": "2021-06-26T09:28:03Z",
+    "created": "2021-06-25T10:48:09Z"
+  },
+  "694": {
+    "score": 17,
+    "title": "V2 nginx and chmod schemas and tests",
+    "author": "achilleas-k",
+    "merged": "2021-07-01T08:49:38Z",
+    "created": "2021-06-28T20:33:52Z"
+  },
+  "695": {
+    "score": 15,
+    "title": "stages: add `org.osbuild.xz` stage to compress files",
+    "author": "gicmo",
+    "merged": "2021-06-30T10:06:30Z",
+    "created": "2021-06-29T12:26:25Z"
+  },
+  "696": {
+    "score": 20,
+    "title": "stages/authselect: new stage to select system identity and auth sources",
+    "author": "thozza",
+    "merged": "2021-06-30T07:17:09Z",
+    "created": "2021-06-29T12:47:12Z"
+  },
+  "698": {
+    "score": 17,
+    "title": "stages/tar: support choosing the format",
+    "author": "gicmo",
+    "merged": "2021-06-30T15:36:40Z",
+    "created": "2021-06-30T11:49:04Z"
+  },
+  "700": {
+    "score": 20,
+    "title": "Rename `tools/mpp.py` to `tools/osbuild-mpp`, install and package it",
+    "author": "gicmo",
+    "merged": "2021-07-02T09:28:44Z",
+    "created": "2021-06-30T22:15:13Z"
+  },
+  "702": {
+    "score": 23,
+    "title": "Add support to mpp.py to format strings (and simplify manifests)",
+    "author": "alexlarsson",
+    "merged": "2021-07-01T13:06:58Z",
+    "created": "2021-07-01T09:03:53Z"
+  },
+  "703": {
+    "score": 19,
+    "title": "mpp: Use the right format for the file secrets",
+    "author": "alexlarsson",
+    "merged": "2021-07-01T16:15:01Z",
+    "created": "2021-07-01T15:38:10Z"
+  },
+  "706": {
+    "score": 23,
+    "title": "mpp: Properly support substitutions",
+    "author": "gicmo",
+    "merged": "2021-07-07T13:10:00Z",
+    "created": "2021-07-05T15:26:09Z"
+  },
+  "712": {
+    "score": 25,
+    "title": "mpp: support for defining partition layouts",
+    "author": "gicmo",
+    "merged": "2021-07-08T20:47:45Z",
+    "created": "2021-07-08T16:38:47Z"
+  },
+  "719": {
+    "score": 25,
+    "title": "stages: add org.osbuild.grub.iso stage",
+    "author": "runcom",
+    "merged": "2021-07-16T11:20:45Z",
+    "created": "2021-07-13T12:10:04Z"
+  },
+  "722": {
+    "score": 19,
+    "title": "test/data: use UTF-8 locale on all manifests",
+    "author": "martinezjavier",
+    "merged": "2021-07-14T21:50:24Z",
+    "created": "2021-07-14T10:41:45Z"
+  },
+  "726": {
+    "score": 25,
+    "title": "util/rhsm: Implement a fallback to the previous behaviour",
+    "author": "msehnout",
+    "merged": "2021-07-21T12:38:18Z",
+    "created": "2021-07-15T08:57:17Z"
+  },
+  "727": {
+    "score": 20,
+    "title": "[RHEL8.4 branch] sources/curl: Implement new way of getting RHSM secrets with a fallback mechanism",
+    "author": "msehnout",
+    "merged": "2021-07-28T20:59:30Z",
+    "created": "2021-07-15T09:34:08Z"
+  },
+  "730": {
+    "score": 15,
+    "title": "Split up the `bootiso.mono` stage",
+    "author": "gicmo",
+    "merged": "2021-07-16T14:19:59Z",
+    "created": "2021-07-15T20:11:27Z"
+  },
+  "731": {
+    "score": 25,
+    "title": "assembler/ostree.commit: fix copying of links",
+    "author": "gicmo",
+    "merged": "2021-07-16T08:32:12Z",
+    "created": "2021-07-15T21:28:33Z"
+  },
+  "735": {
+    "score": 15,
+    "title": "Validate source references",
+    "author": "diaasami",
+    "merged": "2021-07-20T18:22:27Z",
+    "created": "2021-07-19T13:07:01Z"
+  },
+  "738": {
+    "score": 20,
+    "title": "Mounts are arrays",
+    "author": "gicmo",
+    "merged": "2021-07-21T11:28:22Z",
+    "created": "2021-07-20T17:56:22Z"
+  },
+  "739": {
+    "score": 15,
+    "title": "Create only one configuration file in cloud-init, dracut, modprobe stages",
+    "author": "gicmo",
+    "merged": "2021-07-21T23:05:29Z",
+    "created": "2021-07-21T09:21:49Z"
+  },
+  "741": {
+    "score": 15,
+    "title": "stages: add org.osbuild.nm.conn",
+    "author": "gicmo",
+    "merged": "2021-07-22T13:18:33Z",
+    "created": "2021-07-21T19:01:57Z"
+  },
+  "749": {
+    "score": 15,
+    "title": "Prepare release 30",
+    "author": "gicmo",
+    "merged": "2021-07-22T19:15:37Z",
+    "created": "2021-07-22T15:23:49Z"
+  },
+  "751": {
+    "score": 19,
+    "title": "Updates for PackIt, the devcontainer and include version agnostic build manifest",
+    "author": "gicmo",
+    "merged": "2021-08-17T08:42:03Z",
+    "created": "2021-07-26T08:57:09Z"
+  },
+  "755": {
+    "score": 18,
+    "title": "devices/loopback: properly open new device on retry",
+    "author": "gicmo",
+    "merged": "2021-07-30T09:12:05Z",
+    "created": "2021-07-30T08:01:54Z"
+  },
+  "756": {
+    "score": 20,
+    "title": "Loop controller improvements",
+    "author": "gicmo",
+    "merged": "2021-08-11T18:59:51Z",
+    "created": "2021-08-03T13:08:37Z"
+  },
+  "766": {
+    "score": 15,
+    "title": "Flush the loop back device buffer cache before clearing the fd",
+    "author": "gicmo",
+    "merged": "2021-08-13T15:35:32Z",
+    "created": "2021-08-13T11:33:22Z"
+  },
+  "781": {
+    "score": 17,
+    "title": "stages/kickstart: add schema for remote option",
+    "author": "gicmo",
+    "merged": "2021-08-29T14:33:07Z",
+    "created": "2021-08-29T10:51:06Z"
+  },
+  "795": {
+    "score": 18,
+    "title": "util/rhsm: Check if repositories is None before iterating",
+    "author": "croissanne",
+    "merged": "2021-09-03T18:52:17Z",
+    "created": "2021-09-03T17:35:27Z"
+  },
+  "797": {
+    "score": 18,
+    "title": "Add new `org.osbuild.tuned` stage for setting active TuneD profile",
+    "author": "thozza",
+    "merged": "2021-09-07T08:43:54Z",
+    "created": "2021-09-06T12:50:32Z"
+  },
+  "798": {
+    "score": 23,
+    "title": "Add a new `org.osbuild.dnf.config` stage for configuring DNF",
+    "author": "thozza",
+    "merged": "2021-09-07T12:10:09Z",
+    "created": "2021-09-07T09:07:03Z"
+  },
+  "802": {
+    "score": 15,
+    "title": "Add a new stage for configuring `pam_limits` module",
+    "author": "thozza",
+    "merged": "2021-09-09T13:00:30Z",
+    "created": "2021-09-08T11:11:42Z"
+  },
+  "803": {
+    "score": 15,
+    "title": "Prepare release 36",
+    "author": "diaasami",
+    "merged": "2021-09-08T17:01:53Z",
+    "created": "2021-09-08T11:55:50Z"
+  },
+  "805": {
+    "score": 20,
+    "title": "packit: Propose PRs to all Fedoras",
+    "author": "ochosi",
+    "merged": "2021-09-20T08:51:47Z",
+    "created": "2021-09-08T19:07:04Z"
+  },
+  "808": {
+    "score": 25,
+    "title": "Add support for defining variables from other variables or basic expression",
+    "author": "pypingou",
+    "merged": "2021-09-24T11:32:51Z",
+    "created": "2021-09-14T07:52:46Z"
+  },
+  "810": {
+    "score": 25,
+    "title": "tests: enable testing on RHEL-8.5 and RHEL-9.0 and switch to RHEL-8.4 GA",
+    "author": "jrusz",
+    "merged": "2021-10-12T11:29:37Z",
+    "created": "2021-09-14T16:57:54Z"
+  },
+  "818": {
+    "score": 20,
+    "title": "ci: trigger gitlab ci via workflow run event",
+    "author": "gicmo",
+    "merged": "2021-09-24T15:51:40Z",
+    "created": "2021-09-22T07:33:04Z"
+  },
+  "829": {
+    "score": 15,
+    "title": ".github: Use the workflow_run event data in trigger-gitlab",
+    "author": "croissanne",
+    "merged": "2021-09-27T14:25:46Z",
+    "created": "2021-09-27T11:17:32Z"
+  },
+  "844": {
+    "score": 20,
+    "title": "tests: enable testing on aarch64 RHEL",
+    "author": "jrusz",
+    "merged": "2021-11-29T13:46:09Z",
+    "created": "2021-10-12T11:51:17Z"
+  },
+  "845": {
+    "score": 15,
+    "title": "tech-preview: support for building rhel7 images",
+    "author": "gicmo",
+    "merged": "2021-10-29T23:54:10Z",
+    "created": "2021-10-12T21:07:00Z"
+  },
+  "846": {
+    "score": 25,
+    "title": "Switch to simple upstream releases",
+    "author": "ochosi",
+    "merged": "2021-10-19T09:21:55Z",
+    "created": "2021-10-15T15:26:54Z"
+  },
+  "847": {
+    "score": 15,
+    "title": "Transparent support for ostree deployments",
+    "author": "gicmo",
+    "merged": "2021-10-30T14:32:45Z",
+    "created": "2021-10-18T13:28:18Z"
+  },
+  "849": {
+    "score": 15,
+    "title": "Fix GitHub Action tag pattern",
+    "author": "ochosi",
+    "merged": "2021-10-25T13:13:03Z",
+    "created": "2021-10-19T09:54:34Z"
+  },
+  "855": {
+    "score": 20,
+    "title": "Support for on demand pipeline building",
+    "author": "gicmo",
+    "merged": "2021-12-02T12:51:31Z",
+    "created": "2021-10-22T12:27:33Z"
+  },
+  "857": {
+    "score": 20,
+    "title": "stages: add FDO stage",
+    "author": "runcom",
+    "merged": "2022-02-23T15:32:03Z",
+    "created": "2021-10-26T07:56:58Z"
+  },
+  "859": {
+    "score": 20,
+    "title": "tools/osbuild-mpp: add ability to embed files",
+    "author": "gicmo",
+    "merged": "2021-11-18T12:41:07Z",
+    "created": "2021-10-27T15:57:46Z"
+  },
+  "862": {
+    "score": 20,
+    "title": "stages/sshd.config: set sshd configuration",
+    "author": "teg",
+    "merged": "2021-11-03T17:32:41Z",
+    "created": "2021-10-31T16:10:31Z"
+  },
+  "865": {
+    "score": 25,
+    "title": "stages/grub2: add support for terminal and serial config",
+    "author": "ondrejbudai",
+    "merged": "2021-11-04T16:35:25Z",
+    "created": "2021-11-03T13:10:54Z"
+  },
+  "866": {
+    "score": 20,
+    "title": "New options for cloud-init: Azure datasource and reporting/logging",
+    "author": "achilleas-k",
+    "merged": "2021-11-05T11:08:39Z",
+    "created": "2021-11-03T13:48:44Z"
+  },
+  "874": {
+    "score": 25,
+    "title": "stages/yum.config: add a new stage to configure YUM langpacks plugin",
+    "author": "ondrejbudai",
+    "merged": "2021-11-08T16:17:02Z",
+    "created": "2021-11-04T20:00:50Z"
+  },
+  "878": {
+    "score": 17,
+    "title": "formats/v2: fix describe for mount without source",
+    "author": "gicmo",
+    "merged": "2021-11-08T11:26:38Z",
+    "created": "2021-11-07T23:03:01Z"
+  },
+  "879": {
+    "score": 25,
+    "title": "LUKS (v2) support",
+    "author": "gicmo",
+    "merged": "2021-12-09T00:44:22Z",
+    "created": "2021-11-07T23:05:50Z"
+  },
+  "885": {
+    "score": 15,
+    "title": "osbuild-mpp: Add mpp-if feature",
+    "author": "alexlarsson",
+    "merged": "2021-11-18T10:33:57Z",
+    "created": "2021-11-15T15:34:25Z"
+  },
+  "886": {
+    "score": 25,
+    "title": "osbuild: Add org.osbuild.gunzip stage",
+    "author": "alexlarsson",
+    "merged": "2021-11-19T00:16:04Z",
+    "created": "2021-11-15T15:43:39Z"
+  },
+  "888": {
+    "score": 25,
+    "title": "Added poll() with a time out of 10 minutes for building images.",
+    "author": "AaronH88",
+    "merged": "2021-12-03T14:29:36Z",
+    "created": "2021-11-16T13:53:20Z"
+  },
+  "890": {
+    "score": 15,
+    "title": "osbuild-mpp: Report the path of the json file when parsing fails",
+    "author": "alexlarsson",
+    "merged": "2021-11-18T20:00:14Z",
+    "created": "2021-11-18T09:12:15Z"
+  },
+  "893": {
+    "score": 25,
+    "title": "osbuild-mpp: Support loading yaml as well as json files",
+    "author": "alexlarsson",
+    "merged": "2021-11-19T12:35:12Z",
+    "created": "2021-11-18T15:06:59Z"
+  },
+  "895": {
+    "score": 20,
+    "title": "Buildroot: mask `/proc/cmdline`",
+    "author": "gicmo",
+    "merged": "2021-11-30T11:01:14Z",
+    "created": "2021-11-18T18:56:08Z"
+  },
+  "898": {
+    "score": 20,
+    "title": "Enable Sonarqube scan",
+    "author": "jrusz",
+    "merged": "2022-01-25T11:23:36Z",
+    "created": "2021-11-19T08:56:56Z"
+  },
+  "900": {
+    "score": 25,
+    "title": "osbuild-mpp: Allow importing multiple pipelines from a manifest",
+    "author": "alexlarsson",
+    "merged": "2021-11-26T11:51:43Z",
+    "created": "2021-11-22T11:41:03Z"
+  },
+  "903": {
+    "score": 15,
+    "title": "gitignore: Ignore generated man pages",
+    "author": "jelly",
+    "merged": "2021-11-26T19:39:42Z",
+    "created": "2021-11-25T17:42:50Z"
+  },
+  "904": {
+    "score": 20,
+    "title": "stages/ostree.fillvar: fill the correct var",
+    "author": "gicmo",
+    "merged": "2021-11-26T16:20:11Z",
+    "created": "2021-11-26T13:34:35Z"
+  },
+  "911": {
+    "score": 25,
+    "title": "osbuild-mpp: Add support for a pacman resolver",
+    "author": "jelly",
+    "merged": "2021-12-15T22:22:15Z",
+    "created": "2021-11-30T18:54:38Z"
+  },
+  "916": {
+    "score": 15,
+    "title": "ci: initial mergify configuration",
+    "author": "gicmo",
+    "merged": "2021-12-06T16:44:32Z",
+    "created": "2021-12-04T21:19:07Z"
+  },
+  "917": {
+    "score": 20,
+    "title": "sshd.config stage: support PermitRootLogin option",
+    "author": "thozza",
+    "merged": "2021-12-07T15:20:51Z",
+    "created": "2021-12-06T16:00:11Z"
+  },
+  "926": {
+    "score": 15,
+    "title": "build root: isolate container environment from the host and set `CONTAINER`",
+    "author": "gicmo",
+    "merged": "2021-12-09T12:14:27Z",
+    "created": "2021-12-08T11:39:17Z"
+  },
+  "928": {
+    "score": 25,
+    "title": "stages/org.osbuild.dnf.config: Edit /etc/dnf/dnf.conf",
+    "author": "croissanne",
+    "merged": "2021-12-09T14:53:57Z",
+    "created": "2021-12-08T13:50:47Z"
+  },
+  "929": {
+    "score": 15,
+    "title": "stages/users: Explicitly create a home directory",
+    "author": "jelly",
+    "merged": "2021-12-09T15:48:32Z",
+    "created": "2021-12-08T14:30:46Z"
+  },
+  "932": {
+    "score": 15,
+    "title": "Add new stage for creating YUM / DNF repo files",
+    "author": "thozza",
+    "merged": "2021-12-09T17:51:52Z",
+    "created": "2021-12-08T16:53:32Z"
+  },
+  "936": {
+    "score": 20,
+    "title": "Add new stage for configuring DNF Automatic",
+    "author": "thozza",
+    "merged": "2021-12-15T17:49:14Z",
+    "created": "2021-12-13T16:21:16Z"
+  },
+  "940": {
+    "score": 19,
+    "title": "Fix typo in tar stage schema option enum",
+    "author": "thozza",
+    "merged": "2021-12-22T10:50:09Z",
+    "created": "2021-12-22T08:15:33Z"
+  },
+  "946": {
+    "score": 15,
+    "title": "Add the option of compressing using lz4",
+    "author": "lavocatt",
+    "merged": "2022-01-11T12:20:12Z",
+    "created": "2022-01-07T15:58:00Z"
+  },
+  "947": {
+    "score": 25,
+    "title": "Add a Vagrant libvirt stage",
+    "author": "jelly",
+    "merged": "2022-06-23T09:06:12Z",
+    "created": "2022-01-15T13:55:02Z"
+  },
+  "950": {
+    "score": 15,
+    "title": "test/ci: fix sonarqube run on main",
+    "author": "jrusz",
+    "merged": "2022-01-26T11:51:18Z",
+    "created": "2022-01-25T16:29:45Z"
+  },
+  "952": {
+    "score": 25,
+    "title": "Add support for embedding containers in images",
+    "author": "alexlarsson",
+    "merged": "2022-02-10T13:43:18Z",
+    "created": "2022-01-26T09:40:57Z"
+  },
+  "955": {
+    "score": 20,
+    "title": "stages: add the ability to configure pacman repos",
+    "author": "jelly",
+    "merged": "2022-03-01T15:07:28Z",
+    "created": "2022-01-28T20:12:34Z"
+  },
+  "962": {
+    "score": 25,
+    "title": "Initial work on more reproducible builds",
+    "author": "alexlarsson",
+    "merged": "2022-02-09T08:58:49Z",
+    "created": "2022-02-04T16:16:08Z"
+  },
+  "966": {
+    "score": 20,
+    "title": "stages/sfdisk: support changing GPT partition attribute bits",
+    "author": "eballetbo",
+    "merged": "2022-03-23T23:05:33Z",
+    "created": "2022-02-09T17:40:28Z"
+  },
+  "967": {
+    "score": 15,
+    "title": "Add clevis-luks-bind and luks-remove-key stages",
+    "author": "runcom",
+    "merged": "2022-02-16T14:43:19Z",
+    "created": "2022-02-11T13:46:57Z"
+  },
+  "969": {
+    "score": 20,
+    "title": "Host.Service: add signals",
+    "author": "lavocatt",
+    "merged": "2022-02-22T09:38:44Z",
+    "created": "2022-02-15T13:59:51Z"
+  },
+  "973": {
+    "score": 17,
+    "title": "stages/oci-archive: fix creation time format",
+    "author": "gicmo",
+    "merged": "2022-02-22T10:04:09Z",
+    "created": "2022-02-21T18:05:28Z"
+  },
+  "980": {
+    "score": 15,
+    "title": "Extend firewall stage to set the default zone",
+    "author": "thozza",
+    "merged": "2022-03-02T15:43:22Z",
+    "created": "2022-02-28T15:41:42Z"
+  },
+  "990": {
+    "score": 16,
+    "title": "sources/curl: don't limit total download time",
+    "author": "teg",
+    "merged": "2022-03-16T13:48:04Z",
+    "created": "2022-03-11T15:45:50Z"
+  },
+  "993": {
+    "score": 25,
+    "title": "stages/selinux: directly call setfilecon",
+    "author": "gicmo",
+    "merged": "2022-03-18T19:36:11Z",
+    "created": "2022-03-17T15:13:48Z"
+  },
+  "995": {
+    "score": 25,
+    "title": "stages/rpm: don't verify package or header signatures when installing",
+    "author": "thozza",
+    "merged": "2022-03-22T17:41:12Z",
+    "created": "2022-03-22T09:31:12Z"
+  },
+  "996": {
+    "score": 25,
+    "title": "runners: auto detection based on best matching distro+version",
+    "author": "gicmo",
+    "merged": "2022-10-11T10:49:16Z",
+    "created": "2022-03-23T13:38:30Z"
+  },
+  "998": {
+    "score": 25,
+    "title": "sources: refactor the SourceService class",
+    "author": "lavocatt",
+    "merged": "2022-05-11T09:32:43Z",
+    "created": "2022-03-29T16:20:26Z"
+  },
+  "999": {
+    "score": 35,
+    "title": "Allow specifying subformat for the `vmdk` type in `org.osbuild.qemu` stage",
+    "author": "thozza",
+    "merged": "2022-04-05T13:01:34Z",
+    "created": "2022-04-04T15:36:20Z"
+  },
+  "1000": {
+    "score": 21,
+    "title": "Support VMDK subformat in qemu assembler",
+    "author": "thozza",
+    "merged": "2022-04-07T13:51:44Z",
+    "created": "2022-04-07T11:10:38Z"
+  },
+  "1003": {
+    "score": 20,
+    "title": "inputs: support array of objects references",
+    "author": "gicmo",
+    "merged": "2022-04-21T14:39:58Z",
+    "created": "2022-04-12T21:43:29Z"
+  },
+  "1010": {
+    "score": 20,
+    "title": "Restrict capabilities of stages",
+    "author": "gicmo",
+    "merged": "2022-04-27T22:05:12Z",
+    "created": "2022-04-22T20:06:12Z"
+  },
+  "1015": {
+    "score": 25,
+    "title": "org.osbuild.luks2.format: Support dm-integrity",
+    "author": "alexlarsson",
+    "merged": "2022-04-30T13:26:16Z",
+    "created": "2022-04-29T11:28:14Z"
+  },
+  "1022": {
+    "score": 17,
+    "title": "meta: show stage name when schema is missing",
+    "author": "supakeen",
+    "merged": "2022-05-11T15:34:12Z",
+    "created": "2022-05-11T13:16:12Z"
+  },
+  "1033": {
+    "score": 15,
+    "title": "stages: add OpenSCAP first boot remediation",
+    "author": "kingsleyzissou",
+    "merged": "2022-05-30T23:32:50Z",
+    "created": "2022-05-25T08:40:33Z"
+  },
+  "1034": {
+    "score": 21,
+    "title": "`stages/grub2.legacy`: small schema fixes",
+    "author": "gicmo",
+    "merged": "2022-05-28T16:13:17Z",
+    "created": "2022-05-28T13:26:31Z"
+  },
+  "1035": {
+    "score": 17,
+    "title": "`grub2.legacy`: stricter schema, replace `architecture` with `bios.platform` ",
+    "author": "gicmo",
+    "merged": "2022-05-29T12:02:16Z",
+    "created": "2022-05-28T18:38:53Z"
+  },
+  "1039": {
+    "score": 25,
+    "title": "main: add a --version argument",
+    "author": "supakeen",
+    "merged": "2022-07-06T07:57:24Z",
+    "created": "2022-05-30T10:10:27Z"
+  },
+  "1046": {
+    "score": 20,
+    "title": "stages/qemu: expose vpc options",
+    "author": "gicmo",
+    "merged": "2022-06-15T11:41:11Z",
+    "created": "2022-06-14T10:20:30Z"
+  },
+  "1051": {
+    "score": 15,
+    "title": "tests: Run tests on RHEL 9.1 and 8.7 nightly",
+    "author": "jrusz",
+    "merged": "2022-07-16T16:59:06Z",
+    "created": "2022-06-20T07:39:18Z"
+  },
+  "1052": {
+    "score": 35,
+    "title": "test: manifests testing on each PR",
+    "author": "lavocatt",
+    "merged": "2022-08-30T12:42:13Z",
+    "created": "2022-06-21T12:54:19Z"
+  },
+  "1057": {
+    "score": 16,
+    "title": "stages: add new org.osbuild.rpmkeys.import stage",
+    "author": "gicmo",
+    "merged": "2022-06-25T12:19:11Z",
+    "created": "2022-06-24T12:22:54Z"
+  },
+  "1059": {
+    "score": 20,
+    "title": "stages: OpenSCAP remediation at build time",
+    "author": "kingsleyzissou",
+    "merged": "2022-07-06T07:59:01Z",
+    "created": "2022-06-27T22:06:17Z"
+  },
+  "1060": {
+    "score": 25,
+    "title": "stage: add an rhsm.facts stage",
+    "author": "supakeen",
+    "merged": "2022-08-03T06:54:51Z",
+    "created": "2022-06-28T12:39:52Z"
+  },
+  "1067": {
+    "score": 20,
+    "title": "osbuild: fix current partial type annotations",
+    "author": "supakeen",
+    "merged": "2022-07-13T15:31:37Z",
+    "created": "2022-06-29T23:04:26Z"
+  },
+  "1072": {
+    "score": 35,
+    "title": "osbuild: share terminal formats between files",
+    "author": "supakeen",
+    "merged": "2022-09-09T19:43:57Z",
+    "created": "2022-07-14T08:58:53Z"
+  },
+  "1079": {
+    "score": 17,
+    "title": "schema: assorted fixes for schema formatting and handling",
+    "author": "dvdhrm",
+    "merged": "2022-07-25T14:01:48Z",
+    "created": "2022-07-25T10:44:30Z"
+  },
+  "1080": {
+    "score": 25,
+    "title": "Add org.osbuild.gcp.guest-agent.conf stage",
+    "author": "F-X64",
+    "merged": "2022-08-03T13:39:36Z",
+    "created": "2022-07-27T12:58:50Z"
+  },
+  "1083": {
+    "score": 20,
+    "title": "Check source via `autopep8`",
+    "author": "gicmo",
+    "merged": "2022-08-05T07:41:06Z",
+    "created": "2022-08-04T16:00:56Z"
+  },
+  "1084": {
+    "score": 20,
+    "title": "osbuild-mpp: Allow use of mpp-* operations for stages",
+    "author": "alexlarsson",
+    "merged": "2022-08-08T12:21:13Z",
+    "created": "2022-08-04T16:03:52Z"
+  },
+  "1085": {
+    "score": 23,
+    "title": "Ability to mark installation as `ostree-booted`",
+    "author": "gicmo",
+    "merged": "2022-08-13T18:21:52Z",
+    "created": "2022-08-09T16:56:57Z"
+  },
+  "1086": {
+    "score": 20,
+    "title": "Add greenboot configuration management via osbuild",
+    "author": "runcom",
+    "merged": "2022-08-23T14:53:56Z",
+    "created": "2022-08-11T13:30:16Z"
+  },
+  "1087": {
+    "score": 25,
+    "title": "Use isort to sort all imports",
+    "author": "supakeen",
+    "merged": "2022-09-12T11:32:52Z",
+    "created": "2022-08-11T18:56:06Z"
+  },
+  "1091": {
+    "score": 15,
+    "title": "New `ostree.encapsulate` for \\\"native ostree containers\\\"",
+    "author": "gicmo",
+    "merged": "2022-12-15T10:13:20Z",
+    "created": "2022-08-13T12:07:48Z"
+  },
+  "1093": {
+    "score": 20,
+    "title": "test: run mypy in test-src not in GH actions",
+    "author": "supakeen",
+    "merged": "2022-09-09T16:51:58Z",
+    "created": "2022-08-17T09:40:28Z"
+  },
+  "1094": {
+    "score": 25,
+    "title": "osbuild: pylint version fixes",
+    "author": "supakeen",
+    "merged": "2022-09-12T08:52:09Z",
+    "created": "2022-08-18T07:20:52Z"
+  },
+  "1098": {
+    "score": 20,
+    "title": "pipeline: include mounts in stage checksum",
+    "author": "gicmo",
+    "merged": "2022-08-23T18:29:33Z",
+    "created": "2022-08-22T17:27:30Z"
+  },
+  "1106": {
+    "score": 25,
+    "title": "test/src: improve file enumeration",
+    "author": "dvdhrm",
+    "merged": "2022-09-23T10:08:11Z",
+    "created": "2022-09-09T09:07:04Z"
+  },
+  "1112": {
+    "score": 15,
+    "title": "osbuild-mpp: fix minor issues and coding-style",
+    "author": "dvdhrm",
+    "merged": "2022-09-13T15:41:28Z",
+    "created": "2022-09-13T11:00:19Z"
+  },
+  "1124": {
+    "score": 30,
+    "title": "manifest-db: propage the osbuild SHA on manifest-db",
+    "author": "lavocatt",
+    "merged": "2022-09-23T12:18:39Z",
+    "created": "2022-09-15T13:29:18Z"
+  },
+  "1130": {
+    "score": 35,
+    "title": "cache: provide FsCache utility for concurrent caches",
+    "author": "dvdhrm",
+    "merged": "2022-12-06T08:48:39Z",
+    "created": "2022-09-28T14:28:40Z"
+  },
+  "1136": {
+    "score": 25,
+    "title": "stages/vagrant: add virtualbox support (COMPOSER-2503)",
+    "author": "jelly",
+    "merged": "2025-07-04T12:09:48Z",
+    "created": "2022-10-07T21:15:11Z"
+  },
+  "1138": {
+    "score": 20,
+    "title": "sources/ostree: pull from remote using rhsm mTLS certs",
+    "author": "croissanne",
+    "merged": "2022-10-11T14:49:45Z",
+    "created": "2022-10-10T15:29:42Z"
+  },
+  "1140": {
+    "score": 25,
+    "title": "sources/ostree: set contenturl when pulling from remote",
+    "author": "croissanne",
+    "merged": "2022-10-14T10:04:55Z",
+    "created": "2022-10-11T16:59:27Z"
+  },
+  "1143": {
+    "score": 25,
+    "title": "stages: add systemd-journald stage",
+    "author": "7flying",
+    "merged": "2022-10-21T07:04:52Z",
+    "created": "2022-10-13T14:05:33Z"
+  },
+  "1147": {
+    "score": 25,
+    "title": "ci(lint): add shell linter - Differential ShellCheck",
+    "author": "jamacku",
+    "merged": "2022-10-26T14:45:10Z",
+    "created": "2022-10-17T08:52:16Z"
+  },
+  "1152": {
+    "score": 35,
+    "title": "osbuild-dev: a new tool to help with manifests",
+    "author": "supakeen",
+    "merged": "2022-11-02T16:55:14Z",
+    "created": "2022-10-19T09:18:27Z"
+  },
+  "1155": {
+    "score": 22,
+    "title": "schutzfile: update manifest-db ref 2022-10-20",
+    "author": "schutzbot",
+    "merged": "2022-10-20T09:07:02Z",
+    "created": "2022-10-20T02:19:43Z"
+  },
+  "1157": {
+    "score": 20,
+    "title": "Extend firewall stage to add sources (continues from PR #1137)",
+    "author": "7flying",
+    "merged": "2022-10-26T10:07:21Z",
+    "created": "2022-10-21T14:38:24Z"
+  },
+  "1162": {
+    "score": 20,
+    "title": "Update test runners for 8.8 & 9.2 nightly",
+    "author": "atodorov",
+    "merged": "2023-05-03T09:00:35Z",
+    "created": "2022-10-31T12:57:37Z"
+  },
+  "1164": {
+    "score": 15,
+    "title": "stages: add new cpio.out stage",
+    "author": "gicmo",
+    "merged": "2022-11-03T16:26:44Z",
+    "created": "2022-11-01T16:50:16Z"
+  },
+  "1167": {
+    "score": 20,
+    "title": "UKI: Add support for building unified kernel images",
+    "author": "gicmo",
+    "merged": "2022-11-14T19:11:00Z",
+    "created": "2022-11-04T17:11:21Z"
+  },
+  "1168": {
+    "score": 30,
+    "title": "osbuild-mpp: recognize manifest without mediaType and with manifests fields as a list",
+    "author": "ygalblum",
+    "merged": "2022-11-08T10:25:25Z",
+    "created": "2022-11-06T10:11:21Z"
+  },
+  "1173": {
+    "score": 25,
+    "title": "`stages/containers.storage.conf`: ability to specify a base file ",
+    "author": "gicmo",
+    "merged": "2022-11-15T10:34:16Z",
+    "created": "2022-11-09T18:25:25Z"
+  },
+  "1175": {
+    "score": 20,
+    "title": "grub2.iso: add timeout option",
+    "author": "runcom",
+    "merged": "2022-11-11T16:22:14Z",
+    "created": "2022-11-11T11:03:37Z"
+  },
+  "1181": {
+    "score": 15,
+    "title": "devices: tolerate existing device nodes",
+    "author": "gicmo",
+    "merged": "2022-11-22T17:28:39Z",
+    "created": "2022-11-22T14:03:32Z"
+  },
+  "1182": {
+    "score": 25,
+    "title": "mounts: use the options object for mountopts",
+    "author": "lavocatt",
+    "merged": "2022-11-30T13:21:10Z",
+    "created": "2022-11-24T10:04:56Z"
+  },
+  "1187": {
+    "score": 25,
+    "title": "\\ud83d\\uddc4Write and read metadata from the store and integrate `FsCache` into `ObjectStore`",
+    "author": "gicmo",
+    "merged": "2022-12-09T11:03:40Z",
+    "created": "2022-11-28T18:50:20Z"
+  },
+  "1188": {
+    "score": 20,
+    "title": "stages/users: accept identical uid for existing users",
+    "author": "gicmo",
+    "merged": "2022-12-07T16:25:30Z",
+    "created": "2022-11-29T16:04:58Z"
+  },
+  "1194": {
+    "score": 17,
+    "title": "schutzfile: update manifest-db ref 2022-12-05",
+    "author": "schutzbot",
+    "merged": "2022-12-05T13:47:46Z",
+    "created": "2022-12-05T01:21:32Z"
+  },
+  "1198": {
+    "score": 25,
+    "title": "[v2] util/fscache: introduce versioning",
+    "author": "dvdhrm",
+    "merged": "2022-12-15T07:55:39Z",
+    "created": "2022-12-09T08:08:50Z"
+  },
+  "1207": {
+    "score": 20,
+    "title": "Clamp mtime to `source-epoch` if specified",
+    "author": "gicmo",
+    "merged": "2022-12-15T13:10:36Z",
+    "created": "2022-12-14T17:16:37Z"
+  },
+  "1216": {
+    "score": 25,
+    "title": "runners: add Fedora Asahi runner",
+    "author": "ericcurtin",
+    "merged": "2022-12-25T10:13:01Z",
+    "created": "2022-12-22T22:56:36Z"
+  },
+  "1220": {
+    "score": 20,
+    "title": "stages/rhsm.facts: create facts file in /etc",
+    "author": "achilleas-k",
+    "merged": "2023-01-03T08:27:13Z",
+    "created": "2023-01-02T19:11:03Z"
+  },
+  "1225": {
+    "score": 20,
+    "title": "CI deploy script and SSH keys cleanup",
+    "author": "thozza",
+    "merged": "2023-01-19T09:05:20Z",
+    "created": "2023-01-18T10:56:35Z"
+  },
+  "1228": {
+    "score": 25,
+    "title": "Add org.osbuild.chown stage ",
+    "author": "miyunari",
+    "merged": "2023-02-07T11:14:01Z",
+    "created": "2023-01-24T15:02:13Z"
+  },
+  "1229": {
+    "score": 25,
+    "title": "mounts: accept a wider set of mount options",
+    "author": "lavocatt",
+    "merged": "2023-02-01T11:29:58Z",
+    "created": "2023-01-25T16:34:43Z"
+  },
+  "1234": {
+    "score": 20,
+    "title": "New stage: org.osbuild.shell.init",
+    "author": "achilleas-k",
+    "merged": "2023-02-08T12:30:40Z",
+    "created": "2023-02-07T19:59:19Z"
+  },
+  "1238": {
+    "score": 20,
+    "title": "mounts: add the norecovery option for xfs and ext4",
+    "author": "lavocatt",
+    "merged": "2023-02-10T13:09:04Z",
+    "created": "2023-02-09T16:12:23Z"
+  },
+  "1239": {
+    "score": 20,
+    "title": "stages/shell.init: add pattern for env var names",
+    "author": "achilleas-k",
+    "merged": "2023-02-15T17:14:01Z",
+    "created": "2023-02-14T15:50:31Z"
+  },
+  "1241": {
+    "score": 25,
+    "title": "stages/copy: add option to remove destination before copying",
+    "author": "thozza",
+    "merged": "2023-02-20T09:31:07Z",
+    "created": "2023-02-15T14:57:39Z"
+  },
+  "1242": {
+    "score": 21,
+    "title": "ci: update manifest tests",
+    "author": "lavocatt",
+    "merged": "2023-03-15T09:34:10Z",
+    "created": "2023-02-15T15:15:01Z"
+  },
+  "1244": {
+    "score": 20,
+    "title": "org.osbuild.rpm: Add some context to rpmkeys failure",
+    "author": "bcl",
+    "merged": "2023-07-18T16:42:47Z",
+    "created": "2023-02-17T00:50:26Z"
+  },
+  "1249": {
+    "score": 20,
+    "title": "stages/ignition: support multi kargs in network kcmdline",
+    "author": "runcom",
+    "merged": "2023-02-27T16:39:15Z",
+    "created": "2023-02-27T11:29:29Z"
+  },
+  "1252": {
+    "score": 35,
+    "title": "Preserve manifest list digest when embedding containers",
+    "author": "achilleas-k",
+    "merged": "2023-03-31T12:57:27Z",
+    "created": "2023-03-02T16:54:06Z"
+  },
+  "1253": {
+    "score": 25,
+    "title": "loop: use LOOP_CONFIGURE when available",
+    "author": "lavocatt",
+    "merged": "2023-05-05T13:42:48Z",
+    "created": "2023-03-03T13:51:07Z"
+  },
+  "1260": {
+    "score": 19,
+    "title": "schutzfile: update manifest-db ref 2023-03-20",
+    "author": "schutzbot",
+    "merged": "2023-03-31T11:28:33Z",
+    "created": "2023-03-20T01:23:39Z"
+  },
+  "1262": {
+    "score": 20,
+    "title": "ci: add tox",
+    "author": "supakeen",
+    "merged": "2023-08-01T13:01:13Z",
+    "created": "2023-03-20T10:56:42Z"
+  },
+  "1266": {
+    "score": 25,
+    "title": "stages: add ovf stage",
+    "author": "croissanne",
+    "merged": "2023-03-28T21:07:38Z",
+    "created": "2023-03-20T14:23:02Z"
+  },
+  "1269": {
+    "score": 25,
+    "title": "stage/systemd: be able to write a preset file",
+    "author": "supakeen",
+    "merged": "2023-04-05T12:34:39Z",
+    "created": "2023-03-21T15:06:40Z"
+  },
+  "1276": {
+    "score": 15,
+    "title": "stages/org.osbuild.ovf: support older python3 versions",
+    "author": "croissanne",
+    "merged": "2023-04-04T18:35:58Z",
+    "created": "2023-04-04T09:08:28Z"
+  },
+  "1278": {
+    "score": 15,
+    "title": "WSL conf stage",
+    "author": "croissanne",
+    "merged": "2023-04-11T08:11:08Z",
+    "created": "2023-04-04T15:29:55Z"
+  },
+  "1279": {
+    "score": 15,
+    "title": ".gitlab-ci: remove RHEL 8.6/9.0 ga runners",
+    "author": "croissanne",
+    "merged": "2023-04-05T16:03:48Z",
+    "created": "2023-04-04T21:54:53Z"
+  },
+  "1287": {
+    "score": 20,
+    "title": "Test: skip test cases if the tested filesystem is not supported on the platform",
+    "author": "thozza",
+    "merged": "2023-04-21T15:13:11Z",
+    "created": "2023-04-17T15:38:37Z"
+  },
+  "1294": {
+    "score": 15,
+    "title": "Python 3.6 compatibility fixes",
+    "author": "thozza",
+    "merged": "2023-04-26T09:43:13Z",
+    "created": "2023-04-25T10:13:43Z"
+  },
+  "1296": {
+    "score": 20,
+    "title": "Support GPT partition attribute bits when creating images",
+    "author": "eric-ch",
+    "merged": "2023-05-25T12:57:28Z",
+    "created": "2023-04-27T19:11:12Z"
+  },
+  "1298": {
+    "score": 20,
+    "title": "stages/yum.repo: add `sslverify` field",
+    "author": "kingsleyzissou",
+    "merged": "2023-05-03T18:53:53Z",
+    "created": "2023-05-02T16:47:14Z"
+  },
+  "1301": {
+    "score": 15,
+    "title": "COMPOSER-1959: Also test on RHEL 8.9 and 9.3 nightly",
+    "author": "atodorov",
+    "merged": "2023-06-21T07:57:35Z",
+    "created": "2023-05-04T13:54:00Z"
+  },
+  "1307": {
+    "score": 25,
+    "title": "runners: add fedora-38 specific logic for SHA1 key support",
+    "author": "michael131468",
+    "merged": "2023-05-16T11:19:45Z",
+    "created": "2023-05-10T09:07:03Z"
+  },
+  "1310": {
+    "score": 15,
+    "title": "org.osbuild.mkfs.ext4: Add verity option to",
+    "author": "alexlarsson",
+    "merged": "2023-05-15T22:03:16Z",
+    "created": "2023-05-15T09:27:47Z"
+  },
+  "1311": {
+    "score": 15,
+    "title": "add livesys stage",
+    "author": "supakeen",
+    "merged": "2023-05-31T07:30:56Z",
+    "created": "2023-05-17T09:43:16Z"
+  },
+  "1312": {
+    "score": 20,
+    "title": "Add support for btrfs subvolumes, metadata profiles and compression",
+    "author": "ondrejbudai",
+    "merged": "2023-08-25T10:35:57Z",
+    "created": "2023-05-18T10:57:16Z"
+  },
+  "1313": {
+    "score": 19,
+    "title": "schutzfile: update manifest-db ref 2023-05-20",
+    "author": "schutzbot",
+    "merged": "2023-05-23T09:52:12Z",
+    "created": "2023-05-20T01:14:06Z"
+  },
+  "1316": {
+    "score": 20,
+    "title": "stages/sgdisk: option to not quote partition names passed to sgdisk",
+    "author": "thozza",
+    "merged": "2023-05-26T06:43:53Z",
+    "created": "2023-05-25T11:25:34Z"
+  },
+  "1317": {
+    "score": 15,
+    "title": "Test: make partitioning tools stage tests pass on RHEL-8 + add unit test for `sfdisk` stage",
+    "author": "thozza",
+    "merged": "2023-05-30T10:05:34Z",
+    "created": "2023-05-25T13:42:32Z"
+  },
+  "1320": {
+    "score": 15,
+    "title": "stage: anaconda, allow access to more config",
+    "author": "supakeen",
+    "merged": "2023-07-18T11:41:05Z",
+    "created": "2023-05-31T12:53:15Z"
+  },
+  "1323": {
+    "score": 17,
+    "title": "schutzfile: update manifest-db ref 2023-06-05",
+    "author": "schutzbot",
+    "merged": "2023-06-05T09:11:55Z",
+    "created": "2023-06-05T01:37:30Z"
+  },
+  "1333": {
+    "score": 25,
+    "title": "dnf4.mark: mark packages in DNF state database",
+    "author": "supakeen",
+    "merged": "2023-08-14T22:37:06Z",
+    "created": "2023-06-27T12:43:55Z"
+  },
+  "1336": {
+    "score": 15,
+    "title": "stages: add openscap autotailor stage",
+    "author": "kingsleyzissou",
+    "merged": "2023-07-18T22:29:13Z",
+    "created": "2023-06-30T18:09:46Z"
+  },
+  "1342": {
+    "score": 25,
+    "title": "stages/rpm: chmod `machine-id` to 0444",
+    "author": "ondrejbudai",
+    "merged": "2023-07-12T08:53:32Z",
+    "created": "2023-07-10T13:21:47Z"
+  },
+  "1343": {
+    "score": 25,
+    "title": "stages: Add stages to support ostree signatures and composefs",
+    "author": "alexlarsson",
+    "merged": "2023-11-22T15:39:04Z",
+    "created": "2023-07-11T09:48:24Z"
+  },
+  "1345": {
+    "score": 15,
+    "title": "Expand `sysconfig` stage with `livesys` and `desktop`",
+    "author": "supakeen",
+    "merged": "2023-07-17T10:15:12Z",
+    "created": "2023-07-13T12:49:25Z"
+  },
+  "1348": {
+    "score": 20,
+    "title": "tools: `osbuild-dev` quality of life",
+    "author": "supakeen",
+    "merged": "2023-07-20T13:29:36Z",
+    "created": "2023-07-18T06:44:33Z"
+  },
+  "1351": {
+    "score": 35,
+    "title": "Refactor Fedora test manifests v2 and update them to F38",
+    "author": "ondrejbudai",
+    "merged": "2023-08-08T10:41:17Z",
+    "created": "2023-07-27T19:08:31Z"
+  },
+  "1358": {
+    "score": 20,
+    "title": "osbuild: add `--checkpoint` can now use globs",
+    "author": "supakeen",
+    "merged": "2023-08-04T17:59:11Z",
+    "created": "2023-08-04T10:32:19Z"
+  },
+  "1362": {
+    "score": 20,
+    "title": "Improve the linting setup",
+    "author": "ondrejbudai",
+    "merged": "2023-08-15T01:11:40Z",
+    "created": "2023-08-07T15:00:02Z"
+  },
+  "1363": {
+    "score": 25,
+    "title": "extend org.osbuild.systemd.unit stage ability to update user units",
+    "author": "say-paul",
+    "merged": "2023-08-16T11:23:16Z",
+    "created": "2023-08-07T17:40:57Z"
+  },
+  "1367": {
+    "score": 15,
+    "title": "Add a tool script to help check for unused runners",
+    "author": "bcl",
+    "merged": "2023-11-03T15:02:17Z",
+    "created": "2023-08-10T23:06:09Z"
+  },
+  "1386": {
+    "score": 25,
+    "title": "stages/org.osbuild.users: support multiple SSH keys",
+    "author": "michael131468",
+    "merged": "2023-10-16T16:05:28Z",
+    "created": "2023-09-14T13:40:21Z"
+  },
+  "1389": {
+    "score": 15,
+    "title": "osbuild/util: hoist container handling code from skopeo stage into util/containers",
+    "author": "dustymabe",
+    "merged": "2023-09-30T00:29:05Z",
+    "created": "2023-09-26T02:28:44Z"
+  },
+  "1390": {
+    "score": 21,
+    "title": "stages/ostree.deploy: switch to v2 schema",
+    "author": "dustymabe",
+    "merged": "2023-09-28T19:38:58Z",
+    "created": "2023-09-26T02:43:01Z"
+  },
+  "1391": {
+    "score": 20,
+    "title": "Support FAT FS Geometry Options",
+    "author": "mripard",
+    "merged": "2023-10-05T18:17:41Z",
+    "created": "2023-09-27T13:50:36Z"
+  },
+  "1393": {
+    "score": 20,
+    "title": "refactor ostree stages; add inputs to ostree.deploy stage",
+    "author": "dustymabe",
+    "merged": "2023-10-06T13:55:26Z",
+    "created": "2023-09-29T19:21:14Z"
+  },
+  "1395": {
+    "score": 25,
+    "title": "stages/oscap.remediation: Properly utilize offline capabilities",
+    "author": "evgenyz",
+    "merged": "2023-10-19T10:43:58Z",
+    "created": "2023-10-02T12:15:39Z"
+  },
+  "1396": {
+    "score": 20,
+    "title": "depsolve: import `dnf-json`",
+    "author": "supakeen",
+    "merged": "2023-10-16T18:47:17Z",
+    "created": "2023-10-04T14:20:04Z"
+  },
+  "1399": {
+    "score": 25,
+    "title": "tools/osbuild-mpp: add mpp-resolve-ostree-commits helper",
+    "author": "dustymabe",
+    "merged": "2023-10-16T18:26:11Z",
+    "created": "2023-10-09T17:09:31Z"
+  },
+  "1401": {
+    "score": 20,
+    "title": "tools/osbuild-mpp: include container tag in default name",
+    "author": "dustymabe",
+    "merged": "2023-10-18T17:55:26Z",
+    "created": "2023-10-12T19:23:11Z"
+  },
+  "1402": {
+    "score": 25,
+    "title": "stages/ostree.deploy.container: allow deploying from container",
+    "author": "dustymabe",
+    "merged": "2023-10-24T17:46:11Z",
+    "created": "2023-10-12T20:07:37Z"
+  },
+  "1406": {
+    "score": 20,
+    "title": "test/stages/users: make test data date agnostic",
+    "author": "michael131468",
+    "merged": "2023-10-18T11:56:20Z",
+    "created": "2023-10-18T09:56:08Z"
+  },
+  "1407": {
+    "score": 25,
+    "title": "stages:oscap.autotailor: add key/value overrides",
+    "author": "kingsleyzissou",
+    "merged": "2023-12-04T07:49:47Z",
+    "created": "2023-10-19T16:20:05Z"
+  },
+  "1408": {
+    "score": 30,
+    "title": "manifests/fedora-vars: bump snapshot date",
+    "author": "dustymabe",
+    "merged": "2023-10-21T05:34:32Z",
+    "created": "2023-10-19T16:34:06Z"
+  },
+  "1409": {
+    "score": 35,
+    "title": "stages/mkdir: fix its schema",
+    "author": "ondrejbudai",
+    "merged": "2023-10-30T12:31:15Z",
+    "created": "2023-10-20T12:27:18Z"
+  },
+  "1410": {
+    "score": 25,
+    "title": "objectstore: also mount /etc/containers for \\\"host\\\" buildroot",
+    "author": "dustymabe",
+    "merged": "2023-10-25T20:05:55Z",
+    "created": "2023-10-24T18:30:31Z"
+  },
+  "1412": {
+    "score": 15,
+    "title": "depsolve-dnf: helpful exception for repo",
+    "author": "supakeen",
+    "merged": "2023-10-26T13:53:47Z",
+    "created": "2023-10-26T06:39:45Z"
+  },
+  "1415": {
+    "score": 15,
+    "title": "Add selinux-label-version to the org.osbuild.ostree.commit stage",
+    "author": "alexlarsson",
+    "merged": "2023-10-28T19:37:56Z",
+    "created": "2023-10-27T09:48:56Z"
+  },
+  "1416": {
+    "score": 20,
+    "title": ":package: Packit configuration enhancements",
+    "author": "thozza",
+    "merged": "2023-10-31T08:21:02Z",
+    "created": "2023-10-30T10:03:36Z"
+  },
+  "1424": {
+    "score": 18,
+    "title": "stages(kickstart): add options \\\"lang\\\", \\\"keyboard\\\", \\\"timezone\\\"",
+    "author": "mvo5",
+    "merged": "2023-11-03T12:29:04Z",
+    "created": "2023-11-02T19:01:17Z"
+  },
+  "1425": {
+    "score": 25,
+    "title": "stages: add new unit test for kickstart stage",
+    "author": "mvo5",
+    "merged": "2023-11-07T14:12:08Z",
+    "created": "2023-11-03T14:59:27Z"
+  },
+  "1426": {
+    "score": 25,
+    "title": "kickstart: add support for \\\"zerombr\\\",\\\"clearpart\\\"",
+    "author": "mvo5",
+    "merged": "2023-11-07T13:05:45Z",
+    "created": "2023-11-03T16:37:25Z"
+  },
+  "1429": {
+    "score": 20,
+    "title": "stages: add kernel-cmdline.bls-append stage",
+    "author": "dustymabe",
+    "merged": "2023-11-14T22:58:09Z",
+    "created": "2023-11-07T02:10:59Z"
+  },
+  "1430": {
+    "score": 20,
+    "title": "stages(kickstart): add unittest test for zerombr/clearpart",
+    "author": "mvo5",
+    "merged": "2023-11-09T08:41:45Z",
+    "created": "2023-11-07T16:16:05Z"
+  },
+  "1432": {
+    "score": 25,
+    "title": "stages(kickstart): add test for schema validation",
+    "author": "mvo5",
+    "merged": "2023-11-09T10:45:11Z",
+    "created": "2023-11-07T20:22:45Z"
+  },
+  "1434": {
+    "score": 25,
+    "title": "stages(kickstart): run ksvalidator as part of the tests",
+    "author": "mvo5",
+    "merged": "2023-11-08T17:49:35Z",
+    "created": "2023-11-08T10:16:38Z"
+  },
+  "1435": {
+    "score": 25,
+    "title": "stages(kickstart): implement \\\"reboot\\\" option",
+    "author": "mvo5",
+    "merged": "2023-11-10T08:23:34Z",
+    "created": "2023-11-09T11:08:15Z"
+  },
+  "1437": {
+    "score": 25,
+    "title": "stages(erofs): add org.osbuild.erofs",
+    "author": "mvo5",
+    "merged": "2023-12-01T09:36:06Z",
+    "created": "2023-11-09T17:57:17Z"
+  },
+  "1438": {
+    "score": 15,
+    "title": "stage/test: skip kickstart validate test if no ksvalidator",
+    "author": "supakeen",
+    "merged": "2023-11-10T11:03:23Z",
+    "created": "2023-11-10T06:49:03Z"
+  },
+  "1440": {
+    "score": 26,
+    "title": "stages(kickstart): ensure test inputs pass schema validation",
+    "author": "mvo5",
+    "merged": "2023-11-10T13:44:59Z",
+    "created": "2023-11-10T08:32:46Z"
+  },
+  "1441": {
+    "score": 30,
+    "title": "tests: finish the conversion to the parametrized Fedora v2 manifest",
+    "author": "mvo5",
+    "merged": "2023-11-14T18:45:45Z",
+    "created": "2023-11-10T13:02:59Z"
+  },
+  "1442": {
+    "score": 15,
+    "title": "stages(kickstart): implement \\\"display_mode\\\" option and tiny test addition",
+    "author": "mvo5",
+    "merged": "2023-11-15T08:34:49Z",
+    "created": "2023-11-10T14:20:59Z"
+  },
+  "1443": {
+    "score": 20,
+    "title": "stages: add `org.osbuild.update-crypto-policies` stage",
+    "author": "mmartinv",
+    "merged": "2023-11-15T16:15:11Z",
+    "created": "2023-11-10T16:46:54Z"
+  },
+  "1445": {
+    "score": 25,
+    "title": "Add stages to sign ostree commits",
+    "author": "alexlarsson",
+    "merged": "2023-11-14T12:49:39Z",
+    "created": "2023-11-13T11:07:47Z"
+  },
+  "1446": {
+    "score": 25,
+    "title": "Consolidate functions used by runners",
+    "author": "mmartinv",
+    "merged": "2023-11-20T17:02:12Z",
+    "created": "2023-11-13T18:06:46Z"
+  },
+  "1447": {
+    "score": 15,
+    "title": "tools: tweak `gen-stage-test-diff` to fix defaults for max-size and allow running from a git checkout",
+    "author": "mvo5",
+    "merged": "2023-11-14T19:34:51Z",
+    "created": "2023-11-14T07:32:07Z"
+  },
+  "1448": {
+    "score": 18,
+    "title": "RPM stage: link /proc/self/fd to /dev/fd",
+    "author": "mmartinv",
+    "merged": "2023-11-15T12:25:03Z",
+    "created": "2023-11-14T11:42:17Z"
+  },
+  "1450": {
+    "score": 20,
+    "title": "tox: move to pylint 3.0.2 for py312 support",
+    "author": "mvo5",
+    "merged": "2023-11-15T17:31:56Z",
+    "created": "2023-11-15T09:42:47Z"
+  },
+  "1451": {
+    "score": 20,
+    "title": "stages(kickstart): add `network` support to kickstart",
+    "author": "mvo5",
+    "merged": "2023-11-27T14:10:30Z",
+    "created": "2023-11-15T15:18:48Z"
+  },
+  "1452": {
+    "score": 25,
+    "title": "stages(machine-id): add a new \\\"machine-id\\\"  stage",
+    "author": "mvo5",
+    "merged": "2023-11-30T12:30:32Z",
+    "created": "2023-11-15T18:05:37Z"
+  },
+  "1453": {
+    "score": 20,
+    "title": "osbuild/util/fscache: calculate actual size of files",
+    "author": "dustymabe",
+    "merged": "2023-11-22T09:28:08Z",
+    "created": "2023-11-15T21:50:26Z"
+  },
+  "1458": {
+    "score": 15,
+    "title": "Create fake `machine-id` and cleanup before exiting",
+    "author": "mmartinv",
+    "merged": "2023-11-28T10:50:31Z",
+    "created": "2023-11-21T07:47:17Z"
+  },
+  "1459": {
+    "score": 25,
+    "title": "stage(oscap.remediation): link /proc/self/fd to /dev/fd",
+    "author": "mlibanori",
+    "merged": "2023-11-23T16:56:19Z",
+    "created": "2023-11-21T17:48:56Z"
+  },
+  "1468": {
+    "score": 18,
+    "title": "osbuild: ensure loop.Loop() has the required device node",
+    "author": "mvo5",
+    "merged": "2023-11-24T15:05:53Z",
+    "created": "2023-11-23T15:01:12Z"
+  },
+  "1475": {
+    "score": 25,
+    "title": "create org.osbuild.ostree.aleph stage",
+    "author": "dustymabe",
+    "merged": "2023-12-19T16:58:39Z",
+    "created": "2023-11-27T22:15:13Z"
+  },
+  "1476": {
+    "score": 20,
+    "title": "osbuild: add \\\"mypy-strict\\\" check",
+    "author": "mvo5",
+    "merged": "2024-01-23T11:01:46Z",
+    "created": "2023-11-28T08:20:58Z"
+  },
+  "1478": {
+    "score": 20,
+    "title": "osbuild-mpp: conditional losetup",
+    "author": "supakeen",
+    "merged": "2023-11-30T13:16:58Z",
+    "created": "2023-11-30T10:41:55Z"
+  },
+  "1480": {
+    "score": 18,
+    "title": "Update snapshots to 20231201",
+    "author": "schutzbot",
+    "merged": "2023-12-13T16:12:54Z",
+    "created": "2023-12-01T05:35:39Z"
+  },
+  "1487": {
+    "score": 15,
+    "title": "Update containers storage conf stage",
+    "author": "alexlarsson",
+    "merged": "2023-12-12T08:54:38Z",
+    "created": "2023-12-05T14:35:35Z"
+  },
+  "1488": {
+    "score": 15,
+    "title": "stages(kickstart): add `ostreecontainer`",
+    "author": "supakeen",
+    "merged": "2023-12-08T13:29:52Z",
+    "created": "2023-12-07T09:40:02Z"
+  },
+  "1489": {
+    "score": 25,
+    "title": "HMS-3235 sources/skopeo: check containers-storage",
+    "author": "kingsleyzissou",
+    "merged": "2023-12-12T22:09:10Z",
+    "created": "2023-12-07T16:04:08Z"
+  },
+  "1490": {
+    "score": 25,
+    "title": "test,util: fix mount and add test that ensures mount output is part of the exception",
+    "author": "mvo5",
+    "merged": "2023-12-11T10:24:18Z",
+    "created": "2023-12-08T12:58:36Z"
+  },
+  "1493": {
+    "score": 25,
+    "title": "fix for inaccurate mountinfo inside bwrap env",
+    "author": "dustymabe",
+    "merged": "2023-12-15T14:54:29Z",
+    "created": "2023-12-08T18:27:57Z"
+  },
+  "1494": {
+    "score": 15,
+    "title": "stages/skopeo: destinations",
+    "author": "supakeen",
+    "merged": "2023-12-12T22:08:20Z",
+    "created": "2023-12-11T10:47:40Z"
+  },
+  "1497": {
+    "score": 15,
+    "title": "osbuild: include std{out,err} in FileSystemMountService.mount() errors",
+    "author": "mvo5",
+    "merged": "2023-12-12T15:25:35Z",
+    "created": "2023-12-12T10:37:15Z"
+  },
+  "1498": {
+    "score": 25,
+    "title": "fscache: implement \\\"last_used()\\\" helper",
+    "author": "mvo5",
+    "merged": "2023-12-12T21:57:22Z",
+    "created": "2023-12-12T15:00:38Z"
+  },
+  "1501": {
+    "score": 25,
+    "title": "mounts: support mounting partitions",
+    "author": "dustymabe",
+    "merged": "2023-12-22T15:18:30Z",
+    "created": "2023-12-13T14:28:53Z"
+  },
+  "1503": {
+    "score": 25,
+    "title": "fscache: do LRU cache removal when the cache is full on store()",
+    "author": "mvo5",
+    "merged": "2024-02-06T16:16:48Z",
+    "created": "2023-12-13T16:53:07Z"
+  },
+  "1504": {
+    "score": 15,
+    "title": "HMS-3235: Skopeo source storage location",
+    "author": "kingsleyzissou",
+    "merged": "2024-01-05T15:42:52Z",
+    "created": "2023-12-13T21:39:47Z"
+  },
+  "1505": {
+    "score": 20,
+    "title": "org.osbuild.systemd: Support masking generators",
+    "author": "alexlarsson",
+    "merged": "2023-12-15T18:01:00Z",
+    "created": "2023-12-14T12:49:39Z"
+  },
+  "1509": {
+    "score": 15,
+    "title": "stages: add new `org.osbuild.container-deploy` stage",
+    "author": "mvo5",
+    "merged": "2024-01-03T19:25:48Z",
+    "created": "2023-12-19T10:44:02Z"
+  },
+  "1511": {
+    "score": 20,
+    "title": "osbuild: test OSBUILD_EXPORT_FORCE_NO_PRESERVE_OWNER",
+    "author": "mvo5",
+    "merged": "2024-01-10T10:24:01Z",
+    "created": "2023-12-19T18:00:08Z"
+  },
+  "1516": {
+    "score": 25,
+    "title": "osbuild: error when {Device,Mount} is modified after creation",
+    "author": "mvo5",
+    "merged": "2024-01-19T01:54:26Z",
+    "created": "2023-12-21T18:08:35Z"
+  },
+  "1519": {
+    "score": 25,
+    "title": "create org.osbuild.bootupd stage",
+    "author": "dustymabe",
+    "merged": "2024-01-10T00:15:19Z",
+    "created": "2023-12-22T16:39:37Z"
+  },
+  "1528": {
+    "score": 17,
+    "title": "tools/osbuild-mpp: run _process_format() for mpp-embed dict",
+    "author": "dustymabe",
+    "merged": "2024-01-05T17:57:43Z",
+    "created": "2024-01-05T05:59:25Z"
+  },
+  "1529": {
+    "score": 20,
+    "title": "stages(grub2): allow pulling efi binaries from alternative efi roots",
+    "author": "mvo5",
+    "merged": "2024-01-09T18:43:01Z",
+    "created": "2024-01-05T11:47:01Z"
+  },
+  "1530": {
+    "score": 20,
+    "title": "osbuild-depsolve-dnf5: Add libdnf5 based depsolving for Fedora 40",
+    "author": "bcl",
+    "merged": "2024-01-24T17:55:49Z",
+    "created": "2024-01-05T17:21:39Z"
+  },
+  "1532": {
+    "score": 20,
+    "title": "add --break for requesting a debug shell",
+    "author": "dustymabe",
+    "merged": "2024-01-10T16:39:28Z",
+    "created": "2024-01-09T04:29:36Z"
+  },
+  "1533": {
+    "score": 19,
+    "title": "minor updates for fedora-coreos-container manifest",
+    "author": "dustymabe",
+    "merged": "2024-01-15T10:53:21Z",
+    "created": "2024-01-10T22:19:09Z"
+  },
+  "1535": {
+    "score": 25,
+    "title": "Add chattr stage; support stacked ostree.deployment mounts",
+    "author": "dustymabe",
+    "merged": "2024-01-31T21:46:02Z",
+    "created": "2024-01-15T16:29:57Z"
+  },
+  "1538": {
+    "score": 20,
+    "title": "stages/org.osbuild.mkfs.ext4: add ext4 options",
+    "author": "lukewarmtemp",
+    "merged": "2024-01-22T18:00:52Z",
+    "created": "2024-01-16T13:58:38Z"
+  },
+  "1539": {
+    "score": 25,
+    "title": "test: export schemas in testing_libdir_fixture",
+    "author": "mvo5",
+    "merged": "2024-01-18T07:44:07Z",
+    "created": "2024-01-17T07:47:06Z"
+  },
+  "1542": {
+    "score": 23,
+    "title": "test: fix test_schema_validation_containers_storage_conf",
+    "author": "mvo5",
+    "merged": "2024-01-17T12:58:22Z",
+    "created": "2024-01-17T08:47:46Z"
+  },
+  "1543": {
+    "score": 17,
+    "title": "test: add new testutil.assert_jsonschema_error_contains() helper",
+    "author": "mvo5",
+    "merged": "2024-01-23T11:01:00Z",
+    "created": "2024-01-17T13:14:15Z"
+  },
+  "1545": {
+    "score": 20,
+    "title": "many: jsonseq based progress reporting for osbuild (HMS-3258)",
+    "author": "mvo5",
+    "merged": "2024-03-12T15:44:12Z",
+    "created": "2024-01-17T15:18:39Z"
+  },
+  "1547": {
+    "score": 25,
+    "title": "stages: add new `org.osbuild.bootc.install-to-filesystem`",
+    "author": "mvo5",
+    "merged": "2024-02-09T11:03:10Z",
+    "created": "2024-01-19T11:48:53Z"
+  },
+  "1548": {
+    "score": 20,
+    "title": "stages/ostree.aleph: don't manipulate image name from origin",
+    "author": "dustymabe",
+    "merged": "2024-01-19T22:15:23Z",
+    "created": "2024-01-19T18:09:41Z"
+  },
+  "1550": {
+    "score": 25,
+    "title": "sources,util: add containers-storage source",
+    "author": "kingsleyzissou",
+    "merged": "2024-02-21T16:55:37Z",
+    "created": "2024-01-23T11:06:02Z"
+  },
+  "1552": {
+    "score": 18,
+    "title": "stages(container-deploy): add new `exclude` option",
+    "author": "mvo5",
+    "merged": "2024-01-24T17:32:25Z",
+    "created": "2024-01-24T12:28:03Z"
+  },
+  "1553": {
+    "score": 25,
+    "title": "ostree: add convenience function for using default OSTree deployment",
+    "author": "dustymabe",
+    "merged": "2024-02-07T23:50:38Z",
+    "created": "2024-01-25T19:02:38Z"
+  },
+  "1556": {
+    "score": 35,
+    "title": "stages/org.osbuild.cloud-init: fix dump format of `datasource_list` key",
+    "author": "thozza",
+    "merged": "2024-01-31T16:18:52Z",
+    "created": "2024-01-26T20:15:07Z"
+  },
+  "1558": {
+    "score": 25,
+    "title": "stages(zipl.inst): support appending kernel options",
+    "author": "nikita-dubrovskii",
+    "merged": "2024-02-07T23:08:45Z",
+    "created": "2024-01-30T08:52:51Z"
+  },
+  "1560": {
+    "score": 25,
+    "title": "stages(kickstart): Add missing rootpw, initlabel, nohome",
+    "author": "ldjebran",
+    "merged": "2024-02-02T17:42:58Z",
+    "created": "2024-01-30T15:27:06Z"
+  },
+  "1561": {
+    "score": 20,
+    "title": "stages(tar): add paths option",
+    "author": "croissanne",
+    "merged": "2024-02-06T11:43:53Z",
+    "created": "2024-01-30T16:36:32Z"
+  },
+  "1564": {
+    "score": 18,
+    "title": "test: drop `-k` from `-k stages/test` test matrix",
+    "author": "mvo5",
+    "merged": "2024-01-31T08:25:00Z",
+    "created": "2024-01-30T17:49:02Z"
+  },
+  "1565": {
+    "score": 25,
+    "title": "support user-defined partition numbers for GPT disks",
+    "author": "dustymabe",
+    "merged": "2024-02-06T16:44:31Z",
+    "created": "2024-01-30T21:19:07Z"
+  },
+  "1567": {
+    "score": 25,
+    "title": "stages(copy): allow copying from a mount or the tree",
+    "author": "dustymabe",
+    "merged": "2024-02-07T23:38:03Z",
+    "created": "2024-02-02T04:21:17Z"
+  },
+  "1568": {
+    "score": 25,
+    "title": "README: Add OSBuild's principles",
+    "author": "ochosi",
+    "merged": "2024-02-09T12:59:58Z",
+    "created": "2024-02-03T14:13:52Z"
+  },
+  "1572": {
+    "score": 20,
+    "title": "Add new org.osbuild.bootupd.gen-metadata stage",
+    "author": "achilleas-k",
+    "merged": "2024-02-07T11:10:01Z",
+    "created": "2024-02-06T15:59:35Z"
+  },
+  "1573": {
+    "score": 25,
+    "title": "sources(curl): download multiple URLs with the same curl command",
+    "author": "mvo5",
+    "merged": "2024-07-04T09:53:41Z",
+    "created": "2024-02-06T17:29:14Z"
+  },
+  "1574": {
+    "score": 15,
+    "title": "stages/org.osbuild.qemu: make qcow2 compression optional",
+    "author": "lukewarmtemp",
+    "merged": "2024-02-08T01:31:10Z",
+    "created": "2024-02-07T13:46:28Z"
+  },
+  "1578": {
+    "score": 25,
+    "title": "Systemd unit creation stage",
+    "author": "say-paul",
+    "merged": "2024-02-16T10:55:12Z",
+    "created": "2024-02-08T07:28:57Z"
+  },
+  "1579": {
+    "score": 15,
+    "title": "stages,testutil: add test/tweak for podman mount errror handling",
+    "author": "mvo5",
+    "merged": "2024-02-13T01:41:21Z",
+    "created": "2024-02-08T08:54:31Z"
+  },
+  "1585": {
+    "score": 25,
+    "title": "CI: Add testing based on Centos containers (COMPOSER-2125)",
+    "author": "elkoniu",
+    "merged": "2024-06-24T18:25:04Z",
+    "created": "2024-02-12T20:31:40Z"
+  },
+  "1586": {
+    "score": 25,
+    "title": "stages/dracut: Add functionality to build initoverlayfs with dracut",
+    "author": "ericcurtin",
+    "merged": "2024-02-21T10:53:49Z",
+    "created": "2024-02-14T10:48:57Z"
+  },
+  "1589": {
+    "score": 25,
+    "title": "Add coreos.platforms stage",
+    "author": "ravanelli",
+    "merged": "2024-02-26T15:02:28Z",
+    "created": "2024-02-14T19:35:04Z"
+  },
+  "1596": {
+    "score": 15,
+    "title": "stages(org.osbuild.systemd.unit.create): add small unit test",
+    "author": "mvo5",
+    "merged": "2024-02-19T14:12:55Z",
+    "created": "2024-02-16T14:29:25Z"
+  },
+  "1605": {
+    "score": 15,
+    "title": "stages/ostree-container-deploy: make sure `/var/tmp` exists",
+    "author": "kingsleyzissou",
+    "merged": "2024-02-22T10:58:54Z",
+    "created": "2024-02-21T10:39:49Z"
+  },
+  "1609": {
+    "score": 20,
+    "title": "many: tweak `containers-storage` implementation",
+    "author": "mvo5",
+    "merged": "2024-02-27T14:07:43Z",
+    "created": "2024-02-21T17:18:17Z"
+  },
+  "1614": {
+    "score": 15,
+    "title": "stages/org.osbuild.tar: add sparse option",
+    "author": "lukewarmtemp",
+    "merged": "2024-02-27T21:46:19Z",
+    "created": "2024-02-26T21:13:42Z"
+  },
+  "1615": {
+    "score": 25,
+    "title": "util: Consolidate parse functions into util",
+    "author": "ravanelli",
+    "merged": "2024-03-25T17:26:54Z",
+    "created": "2024-02-27T16:31:47Z"
+  },
+  "1618": {
+    "score": 25,
+    "title": "osbuild: first step towards stage separation - allow meta.json for stages",
+    "author": "mvo5",
+    "merged": "2024-03-14T12:37:57Z",
+    "created": "2024-02-28T12:05:47Z"
+  },
+  "1620": {
+    "score": 20,
+    "title": "stage/systemd-unit-create: parametrize file location",
+    "author": "say-paul",
+    "merged": "2024-03-07T12:04:00Z",
+    "created": "2024-03-01T11:51:33Z"
+  },
+  "1621": {
+    "score": 15,
+    "title": "actions/test: Only test assemblers in Python 3.6 (HMS-3697)",
+    "author": "ochosi",
+    "merged": "2024-03-04T13:39:50Z",
+    "created": "2024-03-04T09:34:20Z"
+  },
+  "1622": {
+    "score": 30,
+    "title": "tests: migrate manifest tests",
+    "author": "tkoscieln",
+    "merged": "2024-03-21T14:46:48Z",
+    "created": "2024-03-04T09:39:07Z"
+  },
+  "1629": {
+    "score": 15,
+    "title": "tests: improve the gitlab tests (HMS-3697)",
+    "author": "ondrejbudai",
+    "merged": "2024-03-05T10:49:21Z",
+    "created": "2024-03-04T14:34:13Z"
+  },
+  "1640": {
+    "score": 23,
+    "title": "tests/manifest: Don't retain image-info artifacts (HMS-3697)",
+    "author": "ochosi",
+    "merged": "2024-03-06T12:06:10Z",
+    "created": "2024-03-06T09:57:23Z"
+  },
+  "1643": {
+    "score": 20,
+    "title": "utils/mnt: fix mount permissions",
+    "author": "kingsleyzissou",
+    "merged": "2024-03-07T13:01:47Z",
+    "created": "2024-03-06T11:29:29Z"
+  },
+  "1644": {
+    "score": 20,
+    "title": "sources/curl: add org.osbuild.mtls secrets support",
+    "author": "croissanne",
+    "merged": "2024-03-11T10:09:37Z",
+    "created": "2024-03-06T13:41:13Z"
+  },
+  "1648": {
+    "score": 25,
+    "title": "stages/org.osbuild.users: add expire date",
+    "author": "andremarianiello",
+    "merged": "2024-03-12T06:38:31Z",
+    "created": "2024-03-06T18:16:57Z"
+  },
+  "1649": {
+    "score": 15,
+    "title": "osbuild: ensure a usable /var/tmp is available inside the buildroot",
+    "author": "mvo5",
+    "merged": "2024-03-11T12:09:28Z",
+    "created": "2024-03-07T09:56:21Z"
+  },
+  "1651": {
+    "score": 25,
+    "title": "Remount containers-store bind mount as `rw`",
+    "author": "kingsleyzissou",
+    "merged": "2024-03-11T16:15:24Z",
+    "created": "2024-03-08T15:16:24Z"
+  },
+  "1653": {
+    "score": 20,
+    "title": "test: use `del os.environ[]` instead of `os.unsetenv` (thanks Simon)",
+    "author": "mvo5",
+    "merged": "2024-03-11T13:20:27Z",
+    "created": "2024-03-08T16:53:40Z"
+  },
+  "1657": {
+    "score": 15,
+    "title": "test: return container_id in `make_container`",
+    "author": "mvo5",
+    "merged": "2024-03-18T19:36:19Z",
+    "created": "2024-03-11T19:52:22Z"
+  },
+  "1658": {
+    "score": 20,
+    "title": "stages: add support for  options to bootc-install-to-fs",
+    "author": "mvo5",
+    "merged": "2024-03-14T14:07:05Z",
+    "created": "2024-03-12T11:21:33Z"
+  },
+  "1660": {
+    "score": 15,
+    "title": "test: Add stage test trigger to makefile",
+    "author": "elkoniu",
+    "merged": "2024-03-25T17:39:09Z",
+    "created": "2024-03-13T11:51:16Z"
+  },
+  "1663": {
+    "score": 30,
+    "title": "stages: convert schemas to external",
+    "author": "supakeen",
+    "merged": "2024-03-19T14:32:46Z",
+    "created": "2024-03-14T12:41:08Z"
+  },
+  "1664": {
+    "score": 15,
+    "title": "stages: add functional user expiredate tests",
+    "author": "mvo5",
+    "merged": "2024-03-18T19:37:22Z",
+    "created": "2024-03-14T14:29:52Z"
+  },
+  "1667": {
+    "score": 15,
+    "title": "sources: transform() is only used in the curl sources, remove  from ABC and rename",
+    "author": "mvo5",
+    "merged": "2024-03-19T13:21:57Z",
+    "created": "2024-03-18T14:27:16Z"
+  },
+  "1670": {
+    "score": 20,
+    "title": "stages(selinux): add option exclude_paths",
+    "author": "mvo5",
+    "merged": "2024-03-20T17:05:51Z",
+    "created": "2024-03-19T10:39:24Z"
+  },
+  "1673": {
+    "score": 20,
+    "title": "osbuild: ensure /var/tmp is a real directory",
+    "author": "mvo5",
+    "merged": "2024-03-20T19:36:27Z",
+    "created": "2024-03-20T12:40:58Z"
+  },
+  "1674": {
+    "score": 25,
+    "title": "osbuild-depsolve-dnf: support loading repositories from a root dir",
+    "author": "achilleas-k",
+    "merged": "2024-04-10T23:22:13Z",
+    "created": "2024-03-20T15:17:21Z"
+  },
+  "1677": {
+    "score": 20,
+    "title": "Tests: Add unit tests for org.osbuild.mkfs.fat stage",
+    "author": "elkoniu",
+    "merged": "2024-05-14T07:34:40Z",
+    "created": "2024-03-20T21:14:44Z"
+  },
+  "1678": {
+    "score": 20,
+    "title": "Tests: Add unit tests for org.osbuild.mkfs.xfs stage",
+    "author": "elkoniu",
+    "merged": "2024-04-09T21:56:07Z",
+    "created": "2024-03-21T00:46:31Z"
+  },
+  "1681": {
+    "score": 15,
+    "title": "Tests: Add unit tests for org.osbuild.mkfs.btrfs stage",
+    "author": "elkoniu",
+    "merged": "2024-04-09T07:39:12Z",
+    "created": "2024-03-21T22:21:34Z"
+  },
+  "1682": {
+    "score": 25,
+    "title": "stages: allow bootc.install-to-filesystem work without selinux (HMS-3453)",
+    "author": "mvo5",
+    "merged": "2024-03-26T11:55:12Z",
+    "created": "2024-03-22T08:21:16Z"
+  },
+  "1684": {
+    "score": 20,
+    "title": "systemd.unit.create: Add Environment and EnvironmentFile options (HMS-3814)",
+    "author": "achilleas-k",
+    "merged": "2024-04-04T08:36:04Z",
+    "created": "2024-03-22T14:54:41Z"
+  },
+  "1685": {
+    "score": 15,
+    "title": "inputs,sources: add new `{inputs,sources}_service` fixtures",
+    "author": "mvo5",
+    "merged": "2024-04-03T09:36:02Z",
+    "created": "2024-03-25T09:16:41Z"
+  },
+  "1687": {
+    "score": 19,
+    "title": "Reformat all JSON files for consistency",
+    "author": "achilleas-k",
+    "merged": "2024-03-26T00:20:37Z",
+    "created": "2024-03-25T17:11:34Z"
+  },
+  "1688": {
+    "score": 30,
+    "title": "osbuild-mpp: Expand information in PkgInfo",
+    "author": "pypingou",
+    "merged": "2024-04-03T08:29:50Z",
+    "created": "2024-03-26T09:30:36Z"
+  },
+  "1689": {
+    "score": 25,
+    "title": "Tests: Add unit tests for org.osbuild.gunzip stage",
+    "author": "elkoniu",
+    "merged": "2024-08-02T06:48:07Z",
+    "created": "2024-03-27T00:08:12Z"
+  },
+  "1692": {
+    "score": 20,
+    "title": "stages: add org.osbuild.zip",
+    "author": "lukewarmtemp",
+    "merged": "2024-04-04T11:54:34Z",
+    "created": "2024-03-28T14:29:40Z"
+  },
+  "1697": {
+    "score": 19,
+    "title": "Stage: Schema migration to separated JSON files",
+    "author": "elkoniu",
+    "merged": "2024-03-30T10:03:29Z",
+    "created": "2024-03-29T21:46:44Z"
+  },
+  "1699": {
+    "score": 15,
+    "title": "sources: add regression test for issue#1693",
+    "author": "mvo5",
+    "merged": "2024-04-03T11:55:00Z",
+    "created": "2024-04-02T13:48:16Z"
+  },
+  "1703": {
+    "score": 15,
+    "title": "source: add curl test in preparation for #1573",
+    "author": "mvo5",
+    "merged": "2024-04-05T14:42:08Z",
+    "created": "2024-04-03T16:12:56Z"
+  },
+  "1705": {
+    "score": 20,
+    "title": "stages: move users/selinux to v2 and add devices/mounts support",
+    "author": "mvo5",
+    "merged": "2024-04-05T14:13:42Z",
+    "created": "2024-04-05T08:36:44Z"
+  },
+  "1708": {
+    "score": 20,
+    "title": "sources(curl): set HTTP proxy through the environment",
+    "author": "croissanne",
+    "merged": "2024-04-08T09:56:05Z",
+    "created": "2024-04-05T15:32:05Z"
+  },
+  "1710": {
+    "score": 15,
+    "title": "curl: test that OSBUILD_SOURCES_CURL_PROXY works correctly",
+    "author": "mvo5",
+    "merged": "2024-04-10T23:13:12Z",
+    "created": "2024-04-08T10:26:05Z"
+  },
+  "1711": {
+    "score": 25,
+    "title": "mounts: implement new `org.osbuild.bind` mount",
+    "author": "mvo5",
+    "merged": "2024-04-11T15:40:21Z",
+    "created": "2024-04-09T09:54:18Z"
+  },
+  "1716": {
+    "score": 15,
+    "title": "tools: extract common _test_depsolve_both_dnf_dnf5 helper.",
+    "author": "mvo5",
+    "merged": "2024-04-22T09:08:35Z",
+    "created": "2024-04-11T07:52:37Z"
+  },
+  "1718": {
+    "score": 15,
+    "title": "test: tiny tweaks for the output handling in the test_depsolve.py ",
+    "author": "mvo5",
+    "merged": "2024-04-12T22:14:55Z",
+    "created": "2024-04-11T08:16:26Z"
+  },
+  "1723": {
+    "score": 20,
+    "title": "osbuild: fix newline issue with final output \\ud83d\\udc40 ",
+    "author": "kingsleyzissou",
+    "merged": "2024-04-12T11:41:04Z",
+    "created": "2024-04-11T11:43:49Z"
+  },
+  "1727": {
+    "score": 25,
+    "title": "meta: automatically allow `devices` as input in the stages schemas",
+    "author": "mvo5",
+    "merged": "2024-04-16T06:04:44Z",
+    "created": "2024-04-15T09:05:43Z"
+  },
+  "1729": {
+    "score": 18,
+    "title": "Stages/cloud-init: support additional datasources (COMPOSER-2060)",
+    "author": "thozza",
+    "merged": "2024-04-16T05:50:09Z",
+    "created": "2024-04-15T15:57:44Z"
+  },
+  "1731": {
+    "score": 20,
+    "title": "Enable unit tests for osbuild-depsolve-dnf(5)",
+    "author": "achilleas-k",
+    "merged": "2024-04-16T05:38:18Z",
+    "created": "2024-04-15T18:13:44Z"
+  },
+  "1733": {
+    "score": 30,
+    "title": "stages: remove redundant entries of devices/mounts in schemas",
+    "author": "mvo5",
+    "merged": "2024-05-03T09:26:22Z",
+    "created": "2024-04-16T07:05:32Z"
+  },
+  "1734": {
+    "score": 15,
+    "title": "Makefile: make sure that `make test-all` really runs all tests",
+    "author": "mvo5",
+    "merged": "2024-04-18T06:35:05Z",
+    "created": "2024-04-16T08:14:37Z"
+  },
+  "1735": {
+    "score": 20,
+    "title": "tox,workflow: run all tests in the GH worfklow",
+    "author": "mvo5",
+    "merged": "2024-04-16T13:16:49Z",
+    "created": "2024-04-16T09:15:17Z"
+  },
+  "1737": {
+    "score": 25,
+    "title": "Stages/SELinux: force auto-relabel of full contexts",
+    "author": "thozza",
+    "merged": "2024-04-22T14:34:00Z",
+    "created": "2024-04-16T10:47:32Z"
+  },
+  "1740": {
+    "score": 20,
+    "title": "stages: add support for `--target-imgref` to bootc install to-filesystem",
+    "author": "mvo5",
+    "merged": "2024-04-17T13:06:33Z",
+    "created": "2024-04-16T16:59:04Z"
+  },
+  "1741": {
+    "score": 25,
+    "title": "systemd.unit.create: support the After option in the Unit section (HMS-3814)",
+    "author": "achilleas-k",
+    "merged": "2024-04-18T15:20:58Z",
+    "created": "2024-04-16T19:02:52Z"
+  },
+  "1744": {
+    "score": 25,
+    "title": "Enable osbuild-depsolve-dnf5 testing and fix a bug",
+    "author": "bcl",
+    "merged": "2024-04-23T05:42:09Z",
+    "created": "2024-04-19T21:09:12Z"
+  },
+  "1747": {
+    "score": 25,
+    "title": "stages: new bootc.install.config stage",
+    "author": "achilleas-k",
+    "merged": "2024-05-06T12:09:48Z",
+    "created": "2024-04-22T13:14:52Z"
+  },
+  "1748": {
+    "score": 25,
+    "title": "stages/systemd.unit.create: update schema to support [Mount]",
+    "author": "achilleas-k",
+    "merged": "2024-05-17T12:26:15Z",
+    "created": "2024-04-22T14:28:21Z"
+  },
+  "1752": {
+    "score": 25,
+    "title": "stages: add support for destination {dir,oci-archive} to the skopeo stage",
+    "author": "schuellerf",
+    "merged": "2024-04-26T13:51:00Z",
+    "created": "2024-04-24T08:31:59Z"
+  },
+  "1759": {
+    "score": 15,
+    "title": "workflow: bump osbuild-ci container to include podman, et al.",
+    "author": "mvo5",
+    "merged": "2024-05-02T10:09:44Z",
+    "created": "2024-04-25T20:13:30Z"
+  },
+  "1760": {
+    "score": 15,
+    "title": "test_clamp_mtime: avoid clashing with chrony",
+    "author": "schuellerf",
+    "merged": "2024-04-26T22:00:11Z",
+    "created": "2024-04-26T09:44:22Z"
+  },
+  "1763": {
+    "score": 20,
+    "title": "stages/skopeo:  Fix the remove-signatures option",
+    "author": "ondrejbudai",
+    "merged": "2024-04-30T22:23:02Z",
+    "created": "2024-04-29T11:08:19Z"
+  },
+  "1764": {
+    "score": 15,
+    "title": "stages/kickstart: add support for the dir transport",
+    "author": "ondrejbudai",
+    "merged": "2024-05-03T09:13:44Z",
+    "created": "2024-04-29T12:25:10Z"
+  },
+  "1775": {
+    "score": 25,
+    "title": "tools/osbuild-depsolve-dnf: enable loading of optional metadata",
+    "author": "achilleas-k",
+    "merged": "2024-05-28T23:39:05Z",
+    "created": "2024-05-07T20:21:05Z"
+  },
+  "1776": {
+    "score": 25,
+    "title": "osbuild-depsolve-dnf: refactor into osbuild.solver module",
+    "author": "bcl",
+    "merged": "2024-08-01T06:57:31Z",
+    "created": "2024-05-07T20:26:02Z"
+  },
+  "1777": {
+    "score": 20,
+    "title": "Implement OpenSCAP JSON tailoring support (HMS-3825)",
+    "author": "kingsleyzissou",
+    "merged": "2024-05-31T18:51:47Z",
+    "created": "2024-05-09T14:51:01Z"
+  },
+  "1778": {
+    "score": 15,
+    "title": "Add user force password reset",
+    "author": "andremarianiello",
+    "merged": "2024-05-20T21:13:57Z",
+    "created": "2024-05-09T17:29:41Z"
+  },
+  "1781": {
+    "score": 15,
+    "title": "test: tweak test_osbuild_mount_failure_msg() for tmt/fc40",
+    "author": "mvo5",
+    "merged": "2024-05-23T12:56:42Z",
+    "created": "2024-05-13T07:34:40Z"
+  },
+  "1788": {
+    "score": 25,
+    "title": "runners: revert \\\"runners: clean up temp files before exiting the runner\\\"",
+    "author": "mvo5",
+    "merged": "2024-05-20T18:55:24Z",
+    "created": "2024-05-15T18:06:01Z"
+  },
+  "1792": {
+    "score": 25,
+    "title": "mpp: Allow container-storage image resolution",
+    "author": "telemaco",
+    "merged": "2024-07-23T14:01:33Z",
+    "created": "2024-05-28T09:02:49Z"
+  },
+  "1794": {
+    "score": 25,
+    "title": "Make `tailored_profile_id` required for `json` autotailoring",
+    "author": "kingsleyzissou",
+    "merged": "2024-07-17T11:14:48Z",
+    "created": "2024-05-29T10:15:59Z"
+  },
+  "1796": {
+    "score": 21,
+    "title": "Test/manifests: use SHA256 signed GPG key for c9s",
+    "author": "thozza",
+    "merged": "2024-05-30T18:56:33Z",
+    "created": "2024-05-30T11:58:13Z"
+  },
+  "1797": {
+    "score": 15,
+    "title": "Packit: build RPMs in COPR for c10s and c9s on all arches",
+    "author": "thozza",
+    "merged": "2024-06-17T09:43:40Z",
+    "created": "2024-05-31T13:22:58Z"
+  },
+  "1799": {
+    "score": 25,
+    "title": "Start building RPMs on CentOS Stream 10 for testing (COMPOSER-2161)",
+    "author": "atodorov",
+    "merged": "2024-07-16T09:30:14Z",
+    "created": "2024-06-04T07:06:18Z"
+  },
+  "1801": {
+    "score": 25,
+    "title": "test/cases: fix users stage",
+    "author": "kingsleyzissou",
+    "merged": "2024-06-06T13:48:32Z",
+    "created": "2024-06-06T10:47:34Z"
+  },
+  "1805": {
+    "score": 15,
+    "title": "osbuild/monitor.py: improve naming of progress",
+    "author": "schuellerf",
+    "merged": "2024-06-18T14:00:56Z",
+    "created": "2024-06-18T08:24:48Z"
+  },
+  "1806": {
+    "score": 25,
+    "title": "stages: add stage for creating dm-verity partitions",
+    "author": "nikita-dubrovskii",
+    "merged": "2024-07-03T14:54:33Z",
+    "created": "2024-06-20T17:12:54Z"
+  },
+  "1808": {
+    "score": 35,
+    "title": "Test/assemblers: update manifest to use Fedora 40 + update manifests testing",
+    "author": "thozza",
+    "merged": "2024-07-02T07:46:46Z",
+    "created": "2024-06-26T16:51:31Z"
+  },
+  "1814": {
+    "score": 15,
+    "title": "stages/oscap.remediation: small import adjustment",
+    "author": "kingsleyzissou",
+    "merged": "2024-07-11T10:26:13Z",
+    "created": "2024-07-10T12:33:37Z"
+  },
+  "1815": {
+    "score": 15,
+    "title": "test: add new `https_serve_directory()` and test certs",
+    "author": "mvo5",
+    "merged": "2024-07-29T14:51:48Z",
+    "created": "2024-07-11T08:41:16Z"
+  },
+  "1818": {
+    "score": 25,
+    "title": "Add initial support for generating SPDX SBOM documents (COMPOSER-2274)",
+    "author": "thozza",
+    "merged": "2024-09-18T10:26:36Z",
+    "created": "2024-07-11T15:34:03Z"
+  },
+  "1819": {
+    "score": 25,
+    "title": "sources(curl): use `--next` for each url in curl config",
+    "author": "mvo5",
+    "merged": "2024-08-28T05:46:37Z",
+    "created": "2024-07-11T16:46:59Z"
+  },
+  "1820": {
+    "score": 19,
+    "title": "Tests: force checkout manifest-db",
+    "author": "thozza",
+    "merged": "2024-07-15T09:06:10Z",
+    "created": "2024-07-12T13:55:00Z"
+  },
+  "1821": {
+    "score": 25,
+    "title": "Test/manifests: start testing on c10s and el10.0-nightly (COMPOSER-2161)",
+    "author": "thozza",
+    "merged": "2024-07-24T10:24:43Z",
+    "created": "2024-07-16T10:44:28Z"
+  },
+  "1822": {
+    "score": 15,
+    "title": "CI: build RPMs for RHEL-10.0-nightly (COMPOSER-2161)",
+    "author": "thozza",
+    "merged": "2024-07-19T07:27:31Z",
+    "created": "2024-07-17T14:29:21Z"
+  },
+  "1823": {
+    "score": 25,
+    "title": "stages/autotailor: fix stage schema",
+    "author": "kingsleyzissou",
+    "merged": "2024-07-25T09:56:07Z",
+    "created": "2024-07-24T10:11:26Z"
+  },
+  "1825": {
+    "score": 20,
+    "title": "Fix dnf4 mark stage test",
+    "author": "thozza",
+    "merged": "2024-07-29T13:01:13Z",
+    "created": "2024-07-29T08:24:24Z"
+  },
+  "1826": {
+    "score": 18,
+    "title": "main,monitor: fix total steps in progress reporting",
+    "author": "mvo5",
+    "merged": "2024-07-31T21:00:33Z",
+    "created": "2024-07-30T09:50:45Z"
+  },
+  "1828": {
+    "score": 15,
+    "title": "stages: fix some documentation typos to prepare for spellchecking",
+    "author": "schuellerf",
+    "merged": "2024-09-04T10:17:58Z",
+    "created": "2024-07-31T17:27:52Z"
+  },
+  "1831": {
+    "score": 25,
+    "title": "monitor: include result in jsonseq monitor streaming (COMPOSER-2393)",
+    "author": "mvo5",
+    "merged": "2025-01-14T13:33:28Z",
+    "created": "2024-08-05T11:16:02Z"
+  },
+  "1832": {
+    "score": 20,
+    "title": "osbuild add new `-q`, `--quiet` option",
+    "author": "mvo5",
+    "merged": "2024-09-10T01:07:54Z",
+    "created": "2024-08-05T14:01:03Z"
+  },
+  "1834": {
+    "score": 20,
+    "title": "osbuild-depsolve-dnf: fix some bugs and extend test coverage",
+    "author": "thozza",
+    "merged": "2024-08-08T07:58:42Z",
+    "created": "2024-08-06T20:30:31Z"
+  },
+  "1836": {
+    "score": 25,
+    "title": "osbuild: make `inputs` `map()` function use fd for reply as well",
+    "author": "mvo5",
+    "merged": "2024-08-13T11:13:24Z",
+    "created": "2024-08-07T10:37:26Z"
+  },
+  "1838": {
+    "score": 20,
+    "title": "jsoncomm: transparently handle huge messages via fds",
+    "author": "mvo5",
+    "merged": "2024-09-17T17:27:03Z",
+    "created": "2024-08-07T16:21:46Z"
+  },
+  "1842": {
+    "score": 20,
+    "title": "devices/loopback: add read-only option",
+    "author": "jlebon",
+    "merged": "2024-09-18T06:54:34Z",
+    "created": "2024-08-13T16:43:00Z"
+  },
+  "1843": {
+    "score": 15,
+    "title": "tools/osbuild-mpp: hash mpp-embed urls from stream",
+    "author": "jlebon",
+    "merged": "2024-09-18T23:53:18Z",
+    "created": "2024-08-13T16:43:05Z"
+  },
+  "1845": {
+    "score": 20,
+    "title": "stages/dmverity: make device objects more generic",
+    "author": "jlebon",
+    "merged": "2024-09-10T18:11:17Z",
+    "created": "2024-08-14T15:02:07Z"
+  },
+  "1846": {
+    "score": 20,
+    "title": "Stages/`org.osbuild.dracut`: fix runtime environment for dracut (COMPOSER-2193)",
+    "author": "thozza",
+    "merged": "2024-08-15T17:56:20Z",
+    "created": "2024-08-14T20:07:34Z"
+  },
+  "1849": {
+    "score": 25,
+    "title": "osbuild: add \\\"Conflicts\\\"/\\\"Provides\\\" to avoid breaking composer",
+    "author": "mvo5",
+    "merged": "2024-08-21T15:17:25Z",
+    "created": "2024-08-15T13:25:26Z"
+  },
+  "1851": {
+    "score": 25,
+    "title": "Add toml utility module that wraps every toml Python module ever created",
+    "author": "achilleas-k",
+    "merged": "2024-08-21T17:26:31Z",
+    "created": "2024-08-15T17:19:56Z"
+  },
+  "1852": {
+    "score": 15,
+    "title": "test/depsolve: use strings for pytest.skip()",
+    "author": "achilleas-k",
+    "merged": "2024-08-20T17:47:37Z",
+    "created": "2024-08-15T17:57:22Z"
+  },
+  "1854": {
+    "score": 25,
+    "title": "stages: add org.osbuild.pki.update-ca-trust (HMS-4839)",
+    "author": "lzap",
+    "merged": "2024-09-10T17:10:06Z",
+    "created": "2024-08-16T09:27:40Z"
+  },
+  "1859": {
+    "score": 15,
+    "title": "CI: update terraform hash",
+    "author": "achilleas-k",
+    "merged": "2024-08-20T15:34:18Z",
+    "created": "2024-08-20T13:25:41Z"
+  },
+  "1860": {
+    "score": 25,
+    "title": "New utility module: chroot",
+    "author": "achilleas-k",
+    "merged": "2024-08-21T16:50:05Z",
+    "created": "2024-08-21T11:05:09Z"
+  },
+  "1862": {
+    "score": 20,
+    "title": "devices: create `/dev/mapper/<logical-volume>` as well",
+    "author": "mvo5",
+    "merged": "2024-08-27T11:53:00Z",
+    "created": "2024-08-21T15:27:37Z"
+  },
+  "1863": {
+    "score": 25,
+    "title": "Some chroot context improvements",
+    "author": "achilleas-k",
+    "merged": "2024-08-28T23:45:49Z",
+    "created": "2024-08-21T17:08:39Z"
+  },
+  "1864": {
+    "score": 15,
+    "title": "general: Fix linter issues across the codebase",
+    "author": "elkoniu",
+    "merged": "2024-08-26T18:59:47Z",
+    "created": "2024-08-22T08:44:41Z"
+  },
+  "1867": {
+    "score": 20,
+    "title": "devices: add new `vg_partition` parameter",
+    "author": "mvo5",
+    "merged": "2024-08-26T12:16:01Z",
+    "created": "2024-08-26T08:09:39Z"
+  },
+  "1872": {
+    "score": 25,
+    "title": "stages: add a new mkswap stage",
+    "author": "ondrejbudai",
+    "merged": "2024-09-02T13:27:33Z",
+    "created": "2024-08-28T11:27:17Z"
+  },
+  "1875": {
+    "score": 20,
+    "title": "test: checkpoint \\\"build\\\" stage too during `test_stages.py`",
+    "author": "mvo5",
+    "merged": "2024-09-05T16:17:57Z",
+    "created": "2024-09-05T06:52:58Z"
+  },
+  "1876": {
+    "score": 15,
+    "title": "osbuild: also print what export is availalble when one is not found",
+    "author": "mvo5",
+    "merged": "2024-09-10T17:49:18Z",
+    "created": "2024-09-06T11:57:34Z"
+  },
+  "1881": {
+    "score": 25,
+    "title": "util: use non-absolute paths for chroot/mount/umount and add test",
+    "author": "mvo5",
+    "merged": "2024-10-24T08:06:46Z",
+    "created": "2024-09-11T09:14:38Z"
+  },
+  "1886": {
+    "score": 20,
+    "title": "stages(tar): expose new `transform` option to tar stage",
+    "author": "mvo5",
+    "merged": "2024-09-25T10:57:00Z",
+    "created": "2024-09-17T11:22:48Z"
+  },
+  "1887": {
+    "score": 20,
+    "title": "Add support for creating quadlet and systemd socket units",
+    "author": "alexlarsson",
+    "merged": "2024-09-19T08:37:28Z",
+    "created": "2024-09-17T11:59:37Z"
+  },
+  "1889": {
+    "score": 20,
+    "title": "stages/selinux: don't require file_contexts if labels passed",
+    "author": "dustymabe",
+    "merged": "2024-09-25T07:17:35Z",
+    "created": "2024-09-17T16:25:19Z"
+  },
+  "1892": {
+    "score": 20,
+    "title": "sources: MTLS and proxy support for ostree (HMS-4773)",
+    "author": "lzap",
+    "merged": "2024-10-22T20:16:35Z",
+    "created": "2024-09-19T13:44:52Z"
+  },
+  "1894": {
+    "score": 20,
+    "title": "spec: use python3-libdnf5 in RHEL 11 and ELN",
+    "author": "yselkowitz",
+    "merged": "2024-09-25T10:44:19Z",
+    "created": "2024-09-19T18:38:55Z"
+  },
+  "1899": {
+    "score": 18,
+    "title": "CI: Update excluded tests list",
+    "author": "elkoniu",
+    "merged": "2024-10-10T00:41:02Z",
+    "created": "2024-10-04T10:37:19Z"
+  },
+  "1900": {
+    "score": 35,
+    "title": "schema: `metadata` at the top level",
+    "author": "supakeen",
+    "merged": "2024-10-29T07:24:33Z",
+    "created": "2024-10-10T16:25:02Z"
+  },
+  "1904": {
+    "score": 20,
+    "title": "org.osbuild.mkdir: support creating dirs on mounts",
+    "author": "nikita-dubrovskii",
+    "merged": "2024-10-25T14:22:19Z",
+    "created": "2024-10-16T11:43:31Z"
+  },
+  "1905": {
+    "score": 25,
+    "title": "Test embedding containers with device nodes in ostree commits (RHEL-59716)",
+    "author": "achilleas-k",
+    "merged": "2025-01-17T09:10:48Z",
+    "created": "2024-10-16T16:13:57Z"
+  },
+  "1906": {
+    "score": 20,
+    "title": "feat: add remove-signatures option to container-deploy stage",
+    "author": "mmartinv",
+    "merged": "2024-10-29T13:23:02Z",
+    "created": "2024-10-18T10:56:16Z"
+  },
+  "1909": {
+    "score": 25,
+    "title": "stages/org.osbuild.tar: implement disk-full test (RHEL-4653)",
+    "author": "schuellerf",
+    "merged": "2024-10-26T18:04:37Z",
+    "created": "2024-10-22T16:27:41Z"
+  },
+  "1910": {
+    "score": 25,
+    "title": "sources: MTLS and proxy support for ostree (HMS-4773)",
+    "author": "lzap",
+    "merged": "2024-11-04T15:35:53Z",
+    "created": "2024-10-23T08:45:32Z"
+  },
+  "1911": {
+    "score": 25,
+    "title": "org.osbuild.selinux: support working on mounts",
+    "author": "nikita-dubrovskii",
+    "merged": "2024-11-14T16:49:26Z",
+    "created": "2024-10-23T10:43:27Z"
+  },
+  "1915": {
+    "score": 20,
+    "title": "README: document test prerequisites",
+    "author": "schuellerf",
+    "merged": "2024-10-25T21:06:06Z",
+    "created": "2024-10-24T18:05:38Z"
+  },
+  "1917": {
+    "score": 25,
+    "title": "util/chroot: Add support for custom directory bind mounts",
+    "author": "ravanelli",
+    "merged": "2024-12-03T14:22:41Z",
+    "created": "2024-10-31T17:20:42Z"
+  },
+  "1918": {
+    "score": 15,
+    "title": "CODEOWNERS: Assign ownership for CoreOS-related files",
+    "author": "ravanelli",
+    "merged": "2024-12-05T08:28:59Z",
+    "created": "2024-10-31T18:04:49Z"
+  },
+  "1923": {
+    "score": 15,
+    "title": "Build RPMs on 9.6 nightly (COMPOSER-2384)",
+    "author": "tkoscieln",
+    "merged": "2024-11-12T11:46:57Z",
+    "created": "2024-11-07T14:55:04Z"
+  },
+  "1926": {
+    "score": 23,
+    "title": "osbuild-mpp: Allow using formating in the mpp-resolve-images handling",
+    "author": "alexlarsson",
+    "merged": "2024-11-13T10:22:16Z",
+    "created": "2024-11-12T15:04:21Z"
+  },
+  "1927": {
+    "score": 20,
+    "title": "util/osrelease.py:  improve quote stripping",
+    "author": "ravanelli",
+    "merged": "2024-12-04T19:54:01Z",
+    "created": "2024-11-12T18:15:33Z"
+  },
+  "1929": {
+    "score": 20,
+    "title": "osbuild-mpp: Fix error on python < 3.11",
+    "author": "alexlarsson",
+    "merged": "2024-11-26T23:06:08Z",
+    "created": "2024-11-18T16:12:53Z"
+  },
+  "1931": {
+    "score": 20,
+    "title": "test: regenerate X509 test certs",
+    "author": "lzap",
+    "merged": "2024-11-22T09:15:50Z",
+    "created": "2024-11-20T21:26:51Z"
+  },
+  "1932": {
+    "score": 35,
+    "title": "Update `osbuild-ci*` images and testing manifests to Fedora 41",
+    "author": "thozza",
+    "merged": "2024-11-28T12:29:13Z",
+    "created": "2024-11-21T11:01:15Z"
+  },
+  "1933": {
+    "score": 25,
+    "title": "modularity: depsolving (COMPOSER-2365)",
+    "author": "supakeen",
+    "merged": "2025-01-22T17:03:22Z",
+    "created": "2024-11-22T08:44:43Z"
+  },
+  "1936": {
+    "score": 15,
+    "title": "Stages/users: use Chroot from osbuild.util.chroot",
+    "author": "thozza",
+    "merged": "2024-11-25T17:05:55Z",
+    "created": "2024-11-22T15:47:20Z"
+  },
+  "1940": {
+    "score": 20,
+    "title": "Use the Chroot context in all stages that require chroot",
+    "author": "achilleas-k",
+    "merged": "2024-11-26T11:13:44Z",
+    "created": "2024-11-22T17:04:22Z"
+  },
+  "1943": {
+    "score": 20,
+    "title": "workflow: add smoke test that runs unit tests as user",
+    "author": "mvo5",
+    "merged": "2024-11-28T19:06:51Z",
+    "created": "2024-11-25T10:14:42Z"
+  },
+  "1944": {
+    "score": 20,
+    "title": "osbuild/remoteloop: add more loop device options",
+    "author": "dustymabe",
+    "merged": "2024-12-04T15:30:55Z",
+    "created": "2024-11-25T21:41:19Z"
+  },
+  "1945": {
+    "score": 25,
+    "title": "stages: run useradd, usermod, and passwd with --root",
+    "author": "achilleas-k",
+    "merged": "2024-11-26T22:35:04Z",
+    "created": "2024-11-26T11:08:28Z"
+  },
+  "1946": {
+    "score": 20,
+    "title": "Make an iso9660 eltorito image",
+    "author": "bcl",
+    "merged": "2025-01-13T21:53:02Z",
+    "created": "2024-11-26T22:44:18Z"
+  },
+  "1947": {
+    "score": 25,
+    "title": "stages: add `coreos.live-artifacts.mono` stage",
+    "author": "dustymabe",
+    "merged": "2024-12-18T16:09:29Z",
+    "created": "2024-11-27T21:51:16Z"
+  },
+  "1948": {
+    "score": 19,
+    "title": "test/data/manifests/fedora-coreos-container: fix CI",
+    "author": "dustymabe",
+    "merged": "2024-11-28T10:53:57Z",
+    "created": "2024-11-27T21:56:08Z"
+  },
+  "1949": {
+    "score": 20,
+    "title": "Bump RHEL 10 from beta to nightly",
+    "author": "tkoscieln",
+    "merged": "2024-11-29T13:47:46Z",
+    "created": "2024-11-28T09:50:45Z"
+  },
+  "1955": {
+    "score": 20,
+    "title": "org.osbuild.grub2.iso.legacy: Add grub2 setup for booting BIOS ISO",
+    "author": "bcl",
+    "merged": "2024-12-12T08:29:26Z",
+    "created": "2024-12-04T19:52:04Z"
+  },
+  "1956": {
+    "score": 15,
+    "title": "org.osbuild.xorriso: Add support for grub2 bootable iso",
+    "author": "bcl",
+    "merged": "2025-01-06T20:23:24Z",
+    "created": "2024-12-07T00:11:13Z"
+  },
+  "1959": {
+    "score": 20,
+    "title": "github/actions: Enable /jira-epic slash commands (HMS-5161)",
+    "author": "ochosi",
+    "merged": "2024-12-16T10:02:34Z",
+    "created": "2024-12-11T22:08:35Z"
+  },
+  "1960": {
+    "score": 20,
+    "title": "stages: add test for the new org.grub2.iso.legacy stage",
+    "author": "mvo5",
+    "merged": "2025-01-30T07:29:43Z",
+    "created": "2024-12-12T08:31:20Z"
+  },
+  "1961": {
+    "score": 15,
+    "title": "Add `org.osbuild.dnf5.sbom.spdx` stage (COMPOSER-2361)",
+    "author": "thozza",
+    "merged": "2024-12-18T04:46:45Z",
+    "created": "2024-12-12T12:50:57Z"
+  },
+  "1963": {
+    "score": 25,
+    "title": "Move `image-info` from manifest-db to osbuild as `osbuild-image-info` (HMS-5210)",
+    "author": "thozza",
+    "merged": "2024-12-18T11:50:32Z",
+    "created": "2024-12-17T10:32:14Z"
+  },
+  "1968": {
+    "score": 15,
+    "title": "Don't use f-strings for path construction in `tuned` and `dnf*.sbom.spdx` stages",
+    "author": "thozza",
+    "merged": "2025-01-06T19:53:46Z",
+    "created": "2024-12-20T12:24:25Z"
+  },
+  "1974": {
+    "score": 25,
+    "title": "sources: add an org.osbuild.librepo source",
+    "author": "mvo5",
+    "merged": "2025-01-14T07:19:16Z",
+    "created": "2025-01-06T16:40:10Z"
+  },
+  "1975": {
+    "score": 20,
+    "title": "osbuild-image-info: support swap partitions and btrfs subvolumes",
+    "author": "achilleas-k",
+    "merged": "2025-01-10T16:18:06Z",
+    "created": "2025-01-07T18:35:02Z"
+  },
+  "1980": {
+    "score": 25,
+    "title": "stages/mkfs.ext4: disable lazy_itable_init",
+    "author": "aesteve-rh",
+    "merged": "2025-01-17T18:11:39Z",
+    "created": "2025-01-15T14:54:56Z"
+  },
+  "1981": {
+    "score": 25,
+    "title": "osbuild-image-info: rework analyse_iso() (HMS-5376)",
+    "author": "thozza",
+    "merged": "2025-02-05T11:00:21Z",
+    "created": "2025-01-16T11:36:34Z"
+  },
+  "1983": {
+    "score": 35,
+    "title": "Manifest tests: replace `manifest-db` with `images` CI cache (HMS-5360)",
+    "author": "thozza",
+    "merged": "2025-01-31T09:18:15Z",
+    "created": "2025-01-20T11:49:43Z"
+  },
+  "1985": {
+    "score": 20,
+    "title": "Add `--cache` flag as an alias for `--store`",
+    "author": "achilleas-k",
+    "merged": "2025-01-21T10:35:17Z",
+    "created": "2025-01-20T19:56:45Z"
+  },
+  "1986": {
+    "score": 15,
+    "title": "stages: add tests to org.osbuild.ovf",
+    "author": "mvo5",
+    "merged": "2025-02-12T10:24:47Z",
+    "created": "2025-01-21T13:00:43Z"
+  },
+  "1993": {
+    "score": 20,
+    "title": "tools: add test that ensures we notice if the solver api breaks",
+    "author": "mvo5",
+    "merged": "2025-01-24T10:56:03Z",
+    "created": "2025-01-24T07:57:53Z"
+  },
+  "1996": {
+    "score": 18,
+    "title": "osbuild: add a mutex to the _jsonseq() writer",
+    "author": "mvo5",
+    "merged": "2025-01-30T19:08:53Z",
+    "created": "2025-01-30T12:34:39Z"
+  },
+  "1998": {
+    "score": 20,
+    "title": "Update snapshots to 20250201",
+    "author": "schutzbot",
+    "merged": "2025-02-12T06:05:29Z",
+    "created": "2025-02-01T05:29:23Z"
+  },
+  "2000": {
+    "score": 20,
+    "title": "stages: Where is mandatory in systemd.unit.create",
+    "author": "achilleas-k",
+    "merged": "2025-02-04T21:24:02Z",
+    "created": "2025-02-04T13:57:15Z"
+  },
+  "2002": {
+    "score": 25,
+    "title": "stages/coreos.live-artifacts: add erofs support",
+    "author": "nikita-dubrovskii",
+    "merged": "2025-02-11T22:41:36Z",
+    "created": "2025-02-05T12:39:18Z"
+  },
+  "2003": {
+    "score": 25,
+    "title": "ostree: introduce optional subpath feature (HMS-5451)",
+    "author": "lzap",
+    "merged": "2025-02-10T19:17:37Z",
+    "created": "2025-02-06T07:38:52Z"
+  },
+  "2005": {
+    "score": 20,
+    "title": "kernel-cmdline: add size check",
+    "author": "aesteve-rh",
+    "merged": "2025-02-07T14:18:45Z",
+    "created": "2025-02-07T09:22:49Z"
+  },
+  "2006": {
+    "score": 25,
+    "title": "stages/kernel-cmdline: add max cmdline option",
+    "author": "aesteve-rh",
+    "merged": "2025-02-11T09:16:18Z",
+    "created": "2025-02-07T14:21:12Z"
+  },
+  "2008": {
+    "score": 20,
+    "title": "stages: replace \\\"logger\\\" binary in the dracut chroot",
+    "author": "mvo5",
+    "merged": "2025-02-12T15:44:05Z",
+    "created": "2025-02-10T17:33:07Z"
+  },
+  "2010": {
+    "score": 15,
+    "title": "Revert \\\"ostree: introduce optional subpath feature\\\" (HMS-5451)",
+    "author": "supakeen",
+    "merged": "2025-02-11T16:39:46Z",
+    "created": "2025-02-11T11:43:49Z"
+  },
+  "2011": {
+    "score": 15,
+    "title": "stages/coreos.live-artifacts: update comments/names to reflect erofs related changes",
+    "author": "nikita-dubrovskii",
+    "merged": "2025-02-13T12:40:20Z",
+    "created": "2025-02-12T07:00:59Z"
+  },
+  "2016": {
+    "score": 20,
+    "title": "Rework `osbuild-depsolve-dnf` tests (HMS-5509)",
+    "author": "thozza",
+    "merged": "2025-02-18T09:50:19Z",
+    "created": "2025-02-14T13:22:06Z"
+  },
+  "2017": {
+    "score": 20,
+    "title": "stages: add more options to qemu vmdk disk type",
+    "author": "dustymabe",
+    "merged": "2025-02-17T08:41:11Z",
+    "created": "2025-02-14T14:06:48Z"
+  },
+  "2023": {
+    "score": 25,
+    "title": "Make sure that SBOM license fields contain valid SPDX license expressions (HMS-5524)",
+    "author": "thozza",
+    "merged": "2025-02-27T12:31:19Z",
+    "created": "2025-02-17T13:36:54Z"
+  },
+  "2030": {
+    "score": 20,
+    "title": "stages: add insights-client config stage (HMS-5568)",
+    "author": "rverdile",
+    "merged": "2025-03-17T18:34:16Z",
+    "created": "2025-02-25T21:29:48Z"
+  },
+  "2038": {
+    "score": 30,
+    "title": "stages/grub2.inst: fix format for non-x86_64 image",
+    "author": "achilleas-k",
+    "merged": "2025-03-08T01:30:32Z",
+    "created": "2025-03-04T16:05:04Z"
+  },
+  "2042": {
+    "score": 20,
+    "title": "tools: support zstd in `image-info`",
+    "author": "supakeen",
+    "merged": "2025-03-07T15:00:58Z",
+    "created": "2025-03-07T11:07:31Z"
+  },
+  "2045": {
+    "score": 20,
+    "title": "stages/rpm: add new kernel_install_env options (HMS-5635)",
+    "author": "achilleas-k",
+    "merged": "2025-03-13T12:47:44Z",
+    "created": "2025-03-12T14:35:51Z"
+  },
+  "2049": {
+    "score": 20,
+    "title": "stages/coreos.live-artifacts: loosen requirements on modules dir",
+    "author": "dustymabe",
+    "merged": "2025-03-19T21:25:59Z",
+    "created": "2025-03-18T12:42:57Z"
+  },
+  "2054": {
+    "score": 15,
+    "title": "stages: fix description for org.osbuild.containers.unit.create",
+    "author": "luizademelo",
+    "merged": "2025-04-03T00:25:31Z",
+    "created": "2025-03-27T19:00:31Z"
+  },
+  "2055": {
+    "score": 25,
+    "title": "New stage: org.osbuild.hmac (HMS-5826)",
+    "author": "achilleas-k",
+    "merged": "2025-04-02T11:06:47Z",
+    "created": "2025-03-28T16:17:51Z"
+  },
+  "2064": {
+    "score": 25,
+    "title": "osbuild/solver/dnf.py: Add support for DNF variables for osbuild repos",
+    "author": "josuedhg",
+    "merged": "2025-08-13T13:42:01Z",
+    "created": "2025-04-01T19:44:08Z"
+  },
+  "2068": {
+    "score": 20,
+    "title": "stages/chrony: support specifying refclocks (RHEL-79065)",
+    "author": "achilleas-k",
+    "merged": "2025-04-11T07:00:43Z",
+    "created": "2025-04-08T16:56:53Z"
+  },
+  "2072": {
+    "score": 19,
+    "title": "Stages/rhsm: add unit test for the stage schema",
+    "author": "thozza",
+    "merged": "2025-04-11T13:39:20Z",
+    "created": "2025-04-11T12:17:52Z"
+  },
+  "2075": {
+    "score": 20,
+    "title": " In Fedora 41+, depend on typer-slim rather than typer",
+    "author": "musicinmybrain",
+    "merged": "2025-04-28T12:38:58Z",
+    "created": "2025-04-17T11:04:53Z"
+  },
+  "2077": {
+    "score": 25,
+    "title": "stages/coreos.live-artifacts: fix kernel and initrd paths in s390x ISO",
+    "author": "nikita-dubrovskii",
+    "merged": "2025-04-23T06:01:11Z",
+    "created": "2025-04-17T12:51:23Z"
+  },
+  "2081": {
+    "score": 20,
+    "title": "solver: Use load_repos instead of update_and_load_enabled_repos",
+    "author": "bcl",
+    "merged": "2025-04-26T00:16:13Z",
+    "created": "2025-04-23T18:46:43Z"
+  },
+  "2087": {
+    "score": 20,
+    "title": "[RFC] tools: drop requirement for `module_platform_id` from request",
+    "author": "mvo5",
+    "merged": "2025-05-07T08:28:47Z",
+    "created": "2025-05-06T10:52:58Z"
+  },
+  "2091": {
+    "score": 15,
+    "title": "github: drop Fedora 40, add Fedora 42",
+    "author": "achilleas-k",
+    "merged": "2025-05-16T14:56:15Z",
+    "created": "2025-05-12T18:52:10Z"
+  },
+  "2094": {
+    "score": 20,
+    "title": "stages/kickstart: post-installation scripts",
+    "author": "achilleas-k",
+    "merged": "2025-05-14T07:06:40Z",
+    "created": "2025-05-13T11:29:38Z"
+  },
+  "2097": {
+    "score": 20,
+    "title": "Test/stages/rpm: add compatibility with RPM 6.0",
+    "author": "thozza",
+    "merged": "2025-05-20T07:33:41Z",
+    "created": "2025-05-19T11:10:57Z"
+  },
+  "2098": {
+    "score": 20,
+    "title": "stages/tar: allow chosen compression (HMS-8573, HMS-6116)",
+    "author": "supakeen",
+    "merged": "2025-06-03T16:18:23Z",
+    "created": "2025-05-22T06:58:24Z"
+  },
+  "2099": {
+    "score": 20,
+    "title": "test: simplify git clone command",
+    "author": "supakeen",
+    "merged": "2025-06-02T14:00:25Z",
+    "created": "2025-05-22T10:37:43Z"
+  },
+  "2103": {
+    "score": 25,
+    "title": "Add support for runtime-cleanup.tmpl",
+    "author": "bcl",
+    "merged": "2025-09-04T15:54:21Z",
+    "created": "2025-06-04T21:06:51Z"
+  },
+  "2104": {
+    "score": 25,
+    "title": "stages/grub2: set template vars to empty strings when missing (HMS-8646)",
+    "author": "achilleas-k",
+    "merged": "2025-06-13T12:14:57Z",
+    "created": "2025-06-05T14:49:34Z"
+  },
+  "2106": {
+    "score": 15,
+    "title": "Add the ability to exclude files and directories from squashfs and erofs images",
+    "author": "bcl",
+    "merged": "2025-06-11T18:22:23Z",
+    "created": "2025-06-05T23:25:41Z"
+  },
+  "2108": {
+    "score": 25,
+    "title": "compatibility: Fedora 43 is now using python 3.14",
+    "author": "bcl",
+    "merged": "2025-06-17T07:21:21Z",
+    "created": "2025-06-11T20:54:23Z"
+  },
+  "2111": {
+    "score": 25,
+    "title": "stages/{containers,systemd}: skip validation of keys by configparser",
+    "author": "supakeen",
+    "merged": "2025-06-12T13:31:34Z",
+    "created": "2025-06-12T07:28:56Z"
+  },
+  "2112": {
+    "score": 15,
+    "title": "compat: `ast.Str` -> `ast.Constant`",
+    "author": "supakeen",
+    "merged": "2025-06-16T10:26:15Z",
+    "created": "2025-06-12T09:04:47Z"
+  },
+  "2115": {
+    "score": 20,
+    "title": "Avoid the multiprocessing forkserver method",
+    "author": "befeleme",
+    "merged": "2025-06-16T10:06:34Z",
+    "created": "2025-06-12T10:23:56Z"
+  },
+  "2116": {
+    "score": 25,
+    "title": "Run tests in Fedora RPM build",
+    "author": "befeleme",
+    "merged": "2025-10-14T15:39:36Z",
+    "created": "2025-06-12T12:18:30Z"
+  },
+  "2119": {
+    "score": 15,
+    "title": "Adjust tests to work better in downstream environments",
+    "author": "befeleme",
+    "merged": "2025-06-23T17:51:29Z",
+    "created": "2025-06-13T14:10:57Z"
+  },
+  "2123": {
+    "score": 20,
+    "title": "stages: Add org.osbuild.write-device stage",
+    "author": "alexlarsson",
+    "merged": "2025-06-25T09:12:26Z",
+    "created": "2025-06-17T09:48:10Z"
+  },
+  "2132": {
+    "score": 25,
+    "title": "stages/ovf: write virtualbox metadata (COMPOSER-2503)",
+    "author": "supakeen",
+    "merged": "2025-07-01T13:16:35Z",
+    "created": "2025-06-30T07:20:46Z"
+  },
+  "2135": {
+    "score": 20,
+    "title": "Add org.osbuild.dnf4.versionlock stage [HMS-8771]",
+    "author": "achilleas-k",
+    "merged": "2025-07-07T15:19:25Z",
+    "created": "2025-07-02T16:02:30Z"
+  },
+  "2140": {
+    "score": 30,
+    "title": "New script: update test manifests",
+    "author": "achilleas-k",
+    "merged": "2025-07-30T22:53:54Z",
+    "created": "2025-07-04T11:49:09Z"
+  },
+  "2143": {
+    "score": 15,
+    "title": "stages/vagrant: allow configuring synced folders (HMS-6116)",
+    "author": "supakeen",
+    "merged": "2025-07-11T15:13:49Z",
+    "created": "2025-07-10T08:55:23Z"
+  },
+  "2148": {
+    "score": 18,
+    "title": "org.osbuild.coreos.live-artifacts.mono: read os name from /usr/lib/os-release",
+    "author": "PeaceRebel",
+    "merged": "2025-07-16T12:43:18Z",
+    "created": "2025-07-16T11:09:39Z"
+  },
+  "2149": {
+    "score": 20,
+    "title": "stages/ignition: parametrize the path to boot",
+    "author": "jbtrystram",
+    "merged": "2025-07-28T19:14:02Z",
+    "created": "2025-07-17T14:04:01Z"
+  },
+  "2152": {
+    "score": 15,
+    "title": "stages/bootc.install-to-filesystem: add more knobs",
+    "author": "jbtrystram",
+    "merged": "2025-08-15T11:01:44Z",
+    "created": "2025-07-21T18:36:08Z"
+  },
+  "2153": {
+    "score": 15,
+    "title": "Add support for optional fips menu",
+    "author": "bcl",
+    "merged": "2025-07-25T20:52:20Z",
+    "created": "2025-07-21T23:57:15Z"
+  },
+  "2154": {
+    "score": 25,
+    "title": "readme/monitor: add development info / fix monitor and add duration",
+    "author": "lzap",
+    "merged": "2025-08-22T07:26:51Z",
+    "created": "2025-07-22T15:47:26Z"
+  },
+  "2169": {
+    "score": 20,
+    "title": "stages/coreos.live-artifacts: rework volume ID handling",
+    "author": "jlebon",
+    "merged": "2025-08-21T23:55:45Z",
+    "created": "2025-08-20T20:13:49Z"
+  },
+  "2175": {
+    "score": 35,
+    "title": "docs: introduce manifest guide",
+    "author": "achilleas-k",
+    "merged": "2026-01-12T12:08:32Z",
+    "created": "2025-08-26T13:03:03Z"
+  },
+  "2176": {
+    "score": 15,
+    "title": "github: merge CODEOWNERS files",
+    "author": "achilleas-k",
+    "merged": "2025-09-01T06:43:04Z",
+    "created": "2025-08-27T09:06:42Z"
+  },
+  "2183": {
+    "score": 20,
+    "title": "gitlab: build RPMs for Fedora 43",
+    "author": "achilleas-k",
+    "merged": "2025-10-16T09:16:33Z",
+    "created": "2025-09-02T14:16:45Z"
+  },
+  "2184": {
+    "score": 20,
+    "title": "osbuild-mpp: Automatically add extended partition as needed for MBR",
+    "author": "alexlarsson",
+    "merged": "2025-09-09T09:57:04Z",
+    "created": "2025-09-04T08:19:47Z"
+  },
+  "2187": {
+    "score": 25,
+    "title": "Allow building bootc images in unprivileged containers",
+    "author": "alexlarsson",
+    "merged": "2025-09-29T09:28:36Z",
+    "created": "2025-09-11T07:46:47Z"
+  },
+  "2189": {
+    "score": 25,
+    "title": "stages/systemd-repart: introduce systemd-repart",
+    "author": "supakeen",
+    "merged": "2025-09-12T17:37:02Z",
+    "created": "2025-09-12T05:53:04Z"
+  },
+  "2192": {
+    "score": 25,
+    "title": "Added new org.osbuild.systemd-sysuser stage",
+    "author": "engelmi",
+    "merged": "2025-09-26T10:20:28Z",
+    "created": "2025-09-12T11:43:59Z"
+  },
+  "2195": {
+    "score": 25,
+    "title": "selinux: Add osbuild_container_t domain for using osbuild in a container",
+    "author": "alexlarsson",
+    "merged": "2025-09-26T11:57:08Z",
+    "created": "2025-09-16T13:44:16Z"
+  },
+  "2197": {
+    "score": 20,
+    "title": "osbuild: handle exception from the _message() in BaseAPI()",
+    "author": "mvo5",
+    "merged": "2025-09-22T16:09:27Z",
+    "created": "2025-09-19T10:09:42Z"
+  },
+  "2198": {
+    "score": 35,
+    "title": "schema/metadata: `exports`",
+    "author": "supakeen",
+    "merged": "2025-10-07T13:05:44Z",
+    "created": "2025-09-19T10:22:00Z"
+  },
+  "2200": {
+    "score": 25,
+    "title": "org.osbuild.treeinfo: new stage to create .treeinfo files",
+    "author": "lzap",
+    "merged": "2025-11-04T18:29:01Z",
+    "created": "2025-09-22T11:21:30Z"
+  },
+  "2202": {
+    "score": 20,
+    "title": "stages: add `efi_src_dir` config to grub2.iso stage",
+    "author": "mvo5",
+    "merged": "2025-09-26T08:12:09Z",
+    "created": "2025-09-24T10:01:57Z"
+  },
+  "2222": {
+    "score": 20,
+    "title": "move container_mount into library; support mpp-resolve for org.osbuild.containers-storage",
+    "author": "dustymabe",
+    "merged": "2025-10-23T08:18:55Z",
+    "created": "2025-10-15T20:37:41Z"
+  },
+  "2223": {
+    "score": 20,
+    "title": "Update images dependency ref to latest",
+    "author": "schutzbot",
+    "merged": "2025-10-23T06:16:15Z",
+    "created": "2025-10-20T08:30:30Z"
+  },
+  "2226": {
+    "score": 25,
+    "title": "stages: add new ln stage",
+    "author": "jbtrystram",
+    "merged": "2025-10-28T20:18:47Z",
+    "created": "2025-10-21T14:46:41Z"
+  },
+  "2228": {
+    "score": 25,
+    "title": "Support building pipelines in a VM",
+    "author": "alexlarsson",
+    "merged": "2025-10-31T16:08:26Z",
+    "created": "2025-10-22T16:20:31Z"
+  },
+  "2236": {
+    "score": 25,
+    "title": "tools/test/depsolve: refactor tests to prepare for testing multiple API versions (HMS-9656)",
+    "author": "thozza",
+    "merged": "2025-11-10T11:16:14Z",
+    "created": "2025-11-03T09:18:46Z"
+  },
+  "2238": {
+    "score": 20,
+    "title": "Add rhivos runner",
+    "author": "mwperina",
+    "merged": "2025-11-12T09:35:14Z",
+    "created": "2025-11-07T14:51:37Z"
+  },
+  "2239": {
+    "score": 15,
+    "title": "Update images dependency ref to latest",
+    "author": "schutzbot",
+    "merged": "2025-11-11T10:55:35Z",
+    "created": "2025-11-10T08:34:34Z"
+  },
+  "2241": {
+    "score": 20,
+    "title": "stages/mkfs.xfs: support setting agcount",
+    "author": "dustymabe",
+    "merged": "2025-11-13T10:53:19Z",
+    "created": "2025-11-12T03:27:59Z"
+  },
+  "2242": {
+    "score": 20,
+    "title": "org.osbuild.kickstart: add bootc support (HMS-9732)",
+    "author": "ondrejbudai",
+    "merged": "2025-11-25T14:01:18Z",
+    "created": "2025-11-12T12:49:28Z"
+  },
+  "2244": {
+    "score": 20,
+    "title": "monitor: add module options to JSON logger",
+    "author": "aesteve-rh",
+    "merged": "2025-11-20T21:23:44Z",
+    "created": "2025-11-14T08:51:39Z"
+  },
+  "2246": {
+    "score": 25,
+    "title": "Refactor Solver API to Support Versioning (HMS-9062)",
+    "author": "thozza",
+    "merged": "2025-11-26T06:36:02Z",
+    "created": "2025-11-14T10:36:41Z"
+  },
+  "2251": {
+    "score": 20,
+    "title": "Stage changes to help support bootc PXE images",
+    "author": "bcl",
+    "merged": "2025-11-26T06:17:18Z",
+    "created": "2025-11-17T19:17:23Z"
+  },
+  "2254": {
+    "score": 25,
+    "title": "manifest-tests-install-deps: make unzip quiet",
+    "author": "ondrejbudai",
+    "merged": "2025-11-24T15:45:27Z",
+    "created": "2025-11-21T10:33:44Z"
+  },
+  "2258": {
+    "score": 25,
+    "title": "Solver: prepare for V2 API with per-transaction depsolve results (HMS-9062)",
+    "author": "thozza",
+    "merged": "2025-12-04T07:51:35Z",
+    "created": "2025-11-28T12:31:09Z"
+  },
+  "2265": {
+    "score": 25,
+    "title": "Fix RHSM podman secrets and rhc configuration (HMS-9811 and HMS-9606)",
+    "author": "lzap",
+    "merged": "2025-12-11T08:05:07Z",
+    "created": "2025-12-02T13:50:16Z"
+  },
+  "2266": {
+    "score": 25,
+    "title": "stages: extend to find EFI under `usr/lib/efi`",
+    "author": "HuijingHei",
+    "merged": "2025-12-05T00:24:52Z",
+    "created": "2025-12-02T14:09:09Z"
+  },
+  "2269": {
+    "score": 15,
+    "title": "stages/xorrisofs: allow setting more fields",
+    "author": "supakeen",
+    "merged": "2025-12-15T09:06:43Z",
+    "created": "2025-12-04T13:51:33Z"
+  },
+  "2270": {
+    "score": 35,
+    "title": "stages/ostree.{aleph,deploy.container}: support more imgref formats; make aleph stage more reliable",
+    "author": "dustymabe",
+    "merged": "2025-12-09T13:18:33Z",
+    "created": "2025-12-04T15:13:03Z"
+  },
+  "2271": {
+    "score": 15,
+    "title": "Various fixes for --in-vm",
+    "author": "alexlarsson",
+    "merged": "2025-12-08T11:49:48Z",
+    "created": "2025-12-05T10:57:38Z"
+  },
+  "2273": {
+    "score": 20,
+    "title": "Update images dependency ref to latest",
+    "author": "schutzbot",
+    "merged": "2025-12-15T09:01:47Z",
+    "created": "2025-12-08T08:35:52Z"
+  },
+  "2287": {
+    "score": 25,
+    "title": "Add V2 Solver API with complete package metadata, per-transaction results, and RHSM secrets discovery (HMS-10029)",
+    "author": "thozza",
+    "merged": "2026-01-21T10:43:22Z",
+    "created": "2025-12-15T20:07:48Z"
+  },
+  "2289": {
+    "score": 16,
+    "title": "GHA: add workflow to update osbuild-ci container image references",
+    "author": "thozza",
+    "merged": "2025-12-17T09:43:25Z",
+    "created": "2025-12-16T18:40:12Z"
+  },
+  "2292": {
+    "score": 25,
+    "title": "Improve robustness of --in-vm support",
+    "author": "alexlarsson",
+    "merged": "2026-01-22T21:44:29Z",
+    "created": "2025-12-19T14:47:55Z"
+  },
+  "2293": {
+    "score": 25,
+    "title": "monitor: deep copy stage options in JSONSeqMonitor",
+    "author": "achilleas-k",
+    "merged": "2026-01-06T19:26:49Z",
+    "created": "2025-12-19T16:56:13Z"
+  },
+  "2301": {
+    "score": 20,
+    "title": "stages/rpm: add option to ignore key import errors (HMS-9986)",
+    "author": "croissanne",
+    "merged": "2026-01-07T18:17:45Z",
+    "created": "2026-01-07T12:37:45Z"
+  },
+  "2303": {
+    "score": 15,
+    "title": "stages/rpm: add support for setting the rpmkeys binary",
+    "author": "croissanne",
+    "merged": "2026-01-13T23:27:19Z",
+    "created": "2026-01-08T16:34:26Z"
+  },
+  "2312": {
+    "score": 23,
+    "title": "Update snapshots to 20260118",
+    "author": "schutzbot",
+    "merged": "2026-01-19T13:54:28Z",
+    "created": "2026-01-18T07:04:33Z"
+  },
+  "2316": {
+    "score": 23,
+    "title": "test: add one-block tolerance to fscache test",
+    "author": "lzap",
+    "merged": "2026-01-19T13:53:29Z",
+    "created": "2026-01-19T11:12:39Z"
+  },
+  "2317": {
+    "score": 20,
+    "title": "grub2.iso: configurable entries (HMS-10018, HMS-10015)",
+    "author": "supakeen",
+    "merged": "2026-01-26T16:41:11Z",
+    "created": "2026-01-20T07:48:41Z"
+  },
+  "2318": {
+    "score": 20,
+    "title": "test_objectstore: add time.sleep(0.1) to solve flaky tests",
+    "author": "lzap",
+    "merged": "2026-02-05T12:26:15Z",
+    "created": "2026-01-20T11:06:10Z"
+  },
+  "2319": {
+    "score": 18,
+    "title": "bootc.install.config: add ostree.bls-append-except-default option",
+    "author": "joelcapitao",
+    "merged": "2026-01-27T08:25:41Z",
+    "created": "2026-01-22T16:18:33Z"
+  },
+  "2328": {
+    "score": 23,
+    "title": "Support running bootc-image-builder with --in-vm",
+    "author": "alexlarsson",
+    "merged": "2026-01-27T12:00:35Z",
+    "created": "2026-01-26T16:21:45Z"
+  },
+  "2331": {
+    "score": 25,
+    "title": "osbuild-mpp: Refactor to use osbuild.solver module",
+    "author": "mkemel",
+    "merged": "2026-02-04T13:02:52Z",
+    "created": "2026-02-01T19:29:04Z"
+  },
+  "2338": {
+    "score": 18,
+    "title": "SPEC: disable tests that tend to fail during rpmbuild in Koji (HMS-9796)",
+    "author": "thozza",
+    "merged": "2026-02-10T09:24:12Z",
+    "created": "2026-02-09T07:39:59Z"
+  },
+  "2344": {
+    "score": 15,
+    "title": "stages/module-config: postfix with `.module`",
+    "author": "supakeen",
+    "merged": "2026-02-10T09:58:50Z",
+    "created": "2026-02-09T14:48:10Z"
+  },
+  "2345": {
+    "score": 20,
+    "title": "stages/bootc.install-to-fs: add bootupd-skip-boot-uuid option",
+    "author": "jbtrystram",
+    "merged": "2026-02-17T10:44:46Z",
+    "created": "2026-02-10T15:54:28Z"
+  },
+  "2347": {
+    "score": 25,
+    "title": "Fix packaging conflict in initrd directory causing downgrade failures",
+    "author": "thozza",
+    "merged": "2026-02-12T14:04:03Z",
+    "created": "2026-02-11T20:30:23Z"
+  },
+  "2349": {
+    "score": 25,
+    "title": "stages: add coreos.bfb for NVIDIA BlueField DPUs",
+    "author": "szigmon",
+    "merged": "2026-03-10T10:39:35Z",
+    "created": "2026-02-15T13:27:54Z"
+  },
+  "2351": {
+    "score": 20,
+    "title": "CI: run tests on 9.7+10.1 GA and 9.8+10.2 nightly (HMS-9794)",
+    "author": "thozza",
+    "merged": "2026-03-09T09:31:09Z",
+    "created": "2026-02-17T10:14:34Z"
+  },
+  "2359": {
+    "score": 20,
+    "title": "stages/erofs: quiet stdout",
+    "author": "supakeen",
+    "merged": "2026-02-19T14:50:57Z",
+    "created": "2026-02-18T18:12:28Z"
+  },
+  "2362": {
+    "score": 25,
+    "title": "Update snapshots to 20260222",
+    "author": "schutzbot",
+    "merged": "2026-02-27T12:46:06Z",
+    "created": "2026-02-22T08:15:21Z"
+  },
+  "2364": {
+    "score": 15,
+    "title": "tools/osbuild-store: do stuff with sources and store (HMS-10238)",
+    "author": "croissanne",
+    "merged": "2026-03-11T21:02:13Z",
+    "created": "2026-02-24T16:40:58Z"
+  },
+  "2365": {
+    "score": 25,
+    "title": "spec: require proper selinux policy version",
+    "author": "lzap",
+    "merged": "2026-03-05T19:10:06Z",
+    "created": "2026-02-26T07:19:02Z"
+  },
+  "2366": {
+    "score": 25,
+    "title": "runners: always enable SHA1 support",
+    "author": "croissanne",
+    "merged": "2026-02-27T12:31:11Z",
+    "created": "2026-02-26T16:24:55Z"
+  },
+  "2372": {
+    "score": 20,
+    "title": "stage/xorrisofs: support excluding files (HMS-9966)",
+    "author": "supakeen",
+    "merged": "2026-03-04T08:17:04Z",
+    "created": "2026-03-02T18:37:11Z"
+  },
+  "2377": {
+    "score": 20,
+    "title": "Stage changes to support building ppc64le isos (HMS-9968)",
+    "author": "bcl",
+    "merged": "2026-03-12T11:15:11Z",
+    "created": "2026-03-04T18:22:56Z"
+  },
+  "2378": {
+    "score": 20,
+    "title": "Revert \\\"schutzbot: update libsemanage before installing osbuild\\\"",
+    "author": "croissanne",
+    "merged": "2026-03-09T19:55:00Z",
+    "created": "2026-03-05T11:22:57Z"
+  },
+  "2379": {
+    "score": 20,
+    "title": "Solver: fix `repo_ids` to restrict all dependency resolution, not just top-level packages (HMS-10314)",
+    "author": "thozza",
+    "merged": "2026-03-09T08:50:54Z",
+    "created": "2026-03-05T20:57:40Z"
+  },
+  "2380": {
+    "score": 16,
+    "title": "solver: add cost field to Repository model",
+    "author": "mkemel",
+    "merged": "2026-03-06T11:20:05Z",
+    "created": "2026-03-05T23:34:29Z"
+  },
+  "2385": {
+    "score": 19,
+    "title": "docs: shift manifest guide headings one level down",
+    "author": "achilleas-k",
+    "merged": "2026-03-09T19:49:16Z",
+    "created": "2026-03-09T14:32:57Z"
+  },
+  "2387": {
+    "score": 25,
+    "title": "stages/rpm: add nodeps option for `rpm install --nodeps`",
+    "author": "dustymabe",
+    "merged": "2026-03-11T03:24:58Z",
+    "created": "2026-03-10T12:54:27Z"
+  },
+  "2388": {
+    "score": 25,
+    "title": "cli: Print checkpoint cache status",
+    "author": "larskarlitski",
+    "merged": "2026-03-16T20:05:12Z",
+    "created": "2026-03-11T20:00:02Z"
+  },
+  "2390": {
+    "score": 25,
+    "title": "Add stages used for building s390x isos (HMS-9967)",
+    "author": "bcl",
+    "merged": "2026-03-17T15:00:31Z",
+    "created": "2026-03-12T23:23:47Z"
+  },
+  "2395": {
+    "score": 25,
+    "title": "buildroot: Use bwrap's --drop-cap ALL",
+    "author": "larskarlitski",
+    "merged": "2026-03-19T10:06:21Z",
+    "created": "2026-03-18T14:47:22Z"
+  },
+  "2400": {
+    "score": 25,
+    "title": "stage: flatpak.build-import-bundle.oci (HMS-10170)",
+    "author": "supakeen",
+    "merged": "2026-03-27T12:30:40Z",
+    "created": "2026-03-24T09:15:18Z"
+  },
+  "2405": {
+    "score": 15,
+    "title": "Support uri encoded urls",
+    "author": "jlsherrill",
+    "merged": "2026-04-01T00:57:12Z",
+    "created": "2026-03-30T18:04:02Z"
+  },
+  "2409": {
+    "score": 25,
+    "title": "osbuild.spec: add osbuild-in-vm",
+    "author": "avitova",
+    "merged": "2026-04-09T10:12:12Z",
+    "created": "2026-04-01T14:09:25Z"
+  },
+  "2414": {
+    "score": 15,
+    "title": "CI: update runners for 9.9 and 10.3 nightlies",
+    "author": "jlsherrill",
+    "merged": "2026-04-14T09:13:24Z",
+    "created": "2026-04-10T19:26:51Z"
+  },
+  "3": {
+    "score": 20,
+    "title": "introduce testing script",
+    "author": "msehnout",
+    "merged": null,
+    "created": "2019-06-28T11:56:34Z"
+  },
+  "8": {
+    "score": 15,
+    "title": "osbuild.py: add Assembler and Stage classes",
+    "author": "teg",
+    "merged": null,
+    "created": "2019-07-08T15:31:41Z"
+  },
+  "48": {
+    "score": 20,
+    "title": "introduce custamization stage",
+    "author": "msehnout",
+    "merged": null,
+    "created": "2019-07-31T08:10:30Z"
+  },
+  "58": {
+    "score": 25,
+    "title": "introduce stage for user management",
+    "author": "msehnout",
+    "merged": null,
+    "created": "2019-08-02T07:54:24Z"
+  },
+  "60": {
+    "score": 20,
+    "title": "Add flag to preserve build tree for interactive inspection",
+    "author": "msehnout",
+    "merged": null,
+    "created": "2019-08-05T08:30:48Z"
+  },
+  "63": {
+    "score": 25,
+    "title": "Improve packaging and deployment",
+    "author": "4383",
+    "merged": null,
+    "created": "2019-08-05T16:30:55Z"
+  },
+  "66": {
+    "score": 15,
+    "title": "Introduce sshkey stage",
+    "author": "msehnout",
+    "merged": null,
+    "created": "2019-08-07T10:43:55Z"
+  },
+  "80": {
+    "score": 25,
+    "title": "Update from downstream branch 'master'",
+    "author": "msehnout",
+    "merged": null,
+    "created": "2019-08-30T09:49:51Z"
+  },
+  "83": {
+    "score": 25,
+    "title": "reintroduce web server test with firewall enabled",
+    "author": "msehnout",
+    "merged": null,
+    "created": "2019-09-02T10:16:39Z"
+  },
+  "98": {
+    "score": 20,
+    "title": "remove custom tarball command from packit configuration",
+    "author": "msehnout",
+    "merged": null,
+    "created": "2019-09-13T14:15:19Z"
+  },
+  "102": {
+    "score": 25,
+    "title": "Tree diff tests",
+    "author": "ondrejbudai",
+    "merged": null,
+    "created": "2019-09-18T17:47:24Z"
+  },
+  "138": {
+    "score": 16,
+    "title": "osbuild: add --version",
+    "author": "larskarlitski",
+    "merged": null,
+    "created": "2019-10-12T15:07:18Z"
+  },
+  "153": {
+    "score": 25,
+    "title": "buildroot: configure nspawn's stdio setup, if needed",
+    "author": "gicmo",
+    "merged": null,
+    "created": "2019-10-22T15:28:45Z"
+  },
+  "154": {
+    "score": 20,
+    "title": "buildroot: configure nspawn's stdio setup, if needed",
+    "author": "teg",
+    "merged": null,
+    "created": "2019-10-23T12:45:43Z"
+  },
+  "173": {
+    "score": 25,
+    "title": "WIP: Add support for building a UEFI bootable disk image",
+    "author": "bcl",
+    "merged": null,
+    "created": "2019-12-06T00:41:45Z"
+  },
+  "174": {
+    "score": 16,
+    "title": "Add proxy support to dnf and yum stages",
+    "author": "bcl",
+    "merged": null,
+    "created": "2019-12-06T00:49:53Z"
+  },
+  "194": {
+    "score": 25,
+    "title": "stage: add a dracut stage to re-create the initrd",
+    "author": "gicmo",
+    "merged": null,
+    "created": "2019-12-18T18:23:54Z"
+  },
+  "213": {
+    "score": 16,
+    "title": "Move installation of the osbuild files into setup.py",
+    "author": "bcl",
+    "merged": null,
+    "created": "2020-01-22T20:13:41Z"
+  },
+  "277": {
+    "score": 30,
+    "title": "WIP: add a osbuild-manifest tool to work with manifest files",
+    "author": "gicmo",
+    "merged": null,
+    "created": "2020-03-14T10:08:05Z"
+  },
+  "310": {
+    "score": 35,
+    "title": "[WIP] Utility Classes for the Cache Rework",
+    "author": "dvdhrm",
+    "merged": null,
+    "created": "2020-04-01T15:50:43Z"
+  },
+  "358": {
+    "score": 19,
+    "title": "fscache: preparations for cache rework",
+    "author": "dvdhrm",
+    "merged": null,
+    "created": "2020-04-27T13:04:40Z"
+  },
+  "367": {
+    "score": 30,
+    "title": "Minimal Parallel File System Cache",
+    "author": "dvdhrm",
+    "merged": null,
+    "created": "2020-04-29T16:09:51Z"
+  },
+  "368": {
+    "score": 20,
+    "title": "spec: pretrans script to remove osbuild dirs",
+    "author": "gicmo",
+    "merged": null,
+    "created": "2020-04-29T19:53:20Z"
+  },
+  "372": {
+    "score": 19,
+    "title": "buildroot: use PYTHONPATH and `/usr/bin/python3` for runners",
+    "author": "dvdhrm",
+    "merged": null,
+    "created": "2020-05-04T07:51:04Z"
+  },
+  "383": {
+    "score": 25,
+    "title": "objectstore: drop bind-mounts",
+    "author": "dvdhrm",
+    "merged": null,
+    "created": "2020-05-08T09:00:35Z"
+  },
+  "385": {
+    "score": 16,
+    "title": "pipeline: use stage output if no assembler is set",
+    "author": "dvdhrm",
+    "merged": null,
+    "created": "2020-05-11T09:58:27Z"
+  },
+  "386": {
+    "score": 23,
+    "title": "docs: add osbuild-api man-page",
+    "author": "dvdhrm",
+    "merged": null,
+    "created": "2020-05-11T10:58:31Z"
+  },
+  "409": {
+    "score": 25,
+    "title": "stages/rpm: drop GPG signature verification",
+    "author": "teg",
+    "merged": null,
+    "created": "2020-05-20T12:49:58Z"
+  },
+  "451": {
+    "score": 20,
+    "title": "Deploy and test using scripts from osbuild-composer",
+    "author": "major",
+    "merged": null,
+    "created": "2020-06-16T12:28:44Z"
+  },
+  "464": {
+    "score": 30,
+    "title": "org.osbuild.qemu: use subformat=fixed for vhdx",
+    "author": "major",
+    "merged": null,
+    "created": "2020-07-06T15:27:10Z"
+  },
+  "469": {
+    "score": 30,
+    "title": "Add support for format options and compression to qemu assembler",
+    "author": "ondrejbudai",
+    "merged": null,
+    "created": "2020-07-09T14:52:13Z"
+  },
+  "473": {
+    "score": 19,
+    "title": "monitoring: add JSON lines streaming ",
+    "author": "gicmo",
+    "merged": null,
+    "created": "2020-07-15T11:34:16Z"
+  },
+  "512": {
+    "score": 26,
+    "title": "Patches to add ability to embed file contents into manifest and copy to the final tree",
+    "author": "bcl",
+    "merged": null,
+    "created": "2020-09-23T23:58:14Z"
+  },
+  "526": {
+    "score": 21,
+    "title": "test/data/manifests: use snapshots",
+    "author": "teg",
+    "merged": null,
+    "created": "2020-10-17T12:00:01Z"
+  },
+  "602": {
+    "score": 18,
+    "title": "Drop Fedora 32 support",
+    "author": "ondrejbudai",
+    "merged": null,
+    "created": "2021-03-07T10:04:14Z"
+  },
+  "641": {
+    "score": 20,
+    "title": "New stages: chmod, chown, nginx.conf",
+    "author": "achilleas-k",
+    "merged": null,
+    "created": "2021-04-30T17:14:50Z"
+  },
+  "647": {
+    "score": 15,
+    "title": "Introduce host services convert inputs",
+    "author": "gicmo",
+    "merged": null,
+    "created": "2021-05-28T18:18:34Z"
+  },
+  "734": {
+    "score": 17,
+    "title": "format/v2: add an option to specify mounts as an array",
+    "author": "ondrejbudai",
+    "merged": null,
+    "created": "2021-07-16T12:50:50Z"
+  },
+  "750": {
+    "score": 20,
+    "title": "RELEASING: Add documentation on how to release",
+    "author": "ochosi",
+    "merged": null,
+    "created": "2021-07-22T20:37:15Z"
+  },
+  "754": {
+    "score": 25,
+    "title": "Add proxy support to org.osbuild.curl",
+    "author": "bcl",
+    "merged": null,
+    "created": "2021-07-29T15:56:37Z"
+  },
+  "758": {
+    "score": 15,
+    "title": "org.osbuild.curl: Don't load secrets if not needed",
+    "author": "alexlarsson",
+    "merged": null,
+    "created": "2021-08-04T14:42:55Z"
+  },
+  "793": {
+    "score": 25,
+    "title": "packit: Drop the COPR jobs",
+    "author": "ochosi",
+    "merged": null,
+    "created": "2021-09-02T13:31:31Z"
+  },
+  "809": {
+    "score": 25,
+    "title": "Add a mechanism to easily embed local files when preprocessing an mpp file",
+    "author": "pypingou",
+    "merged": null,
+    "created": "2021-09-14T07:53:21Z"
+  },
+  "813": {
+    "score": 15,
+    "title": "RHEL 8.5 backports from main: subscription fallback, ostree.config bootloader option",
+    "author": "gicmo",
+    "merged": null,
+    "created": "2021-09-16T17:33:41Z"
+  },
+  "828": {
+    "score": 15,
+    "title": "schutzbot: Update terraform sha",
+    "author": "croissanne",
+    "merged": null,
+    "created": "2021-09-24T16:50:05Z"
+  },
+  "833": {
+    "score": 15,
+    "title": "schutzbot: Update terraform sha",
+    "author": "croissanne",
+    "merged": null,
+    "created": "2021-09-30T08:49:55Z"
+  },
+  "842": {
+    "score": 25,
+    "title": "New selinux type to restrict access rights.",
+    "author": "AaronH88",
+    "merged": null,
+    "created": "2021-10-11T13:18:49Z"
+  },
+  "852": {
+    "score": 25,
+    "title": "mpp: improve vars input (cli and environ)",
+    "author": "telemaco",
+    "merged": null,
+    "created": "2021-10-20T16:06:02Z"
+  },
+  "934": {
+    "score": 25,
+    "title": "osbuild: Added check to see what capabilities are needed to run a giv\\u2026",
+    "author": "AaronH88",
+    "merged": null,
+    "created": "2021-12-10T16:43:10Z"
+  },
+  "949": {
+    "score": 20,
+    "title": "osbuild: Add a new progress mode for --json output",
+    "author": "lavocatt",
+    "merged": null,
+    "created": "2022-01-20T11:11:48Z"
+  },
+  "960": {
+    "score": 25,
+    "title": "stages/rpm: support systemd-first-boot",
+    "author": "teg",
+    "merged": null,
+    "created": "2022-02-03T18:12:18Z"
+  },
+  "961": {
+    "score": 25,
+    "title": "Make source gathering subprocesses able to give feedback",
+    "author": "lavocatt",
+    "merged": null,
+    "created": "2022-02-04T15:36:40Z"
+  },
+  "971": {
+    "score": 20,
+    "title": "tests: add image-info",
+    "author": "teg",
+    "merged": null,
+    "created": "2022-02-20T20:12:17Z"
+  },
+  "1023": {
+    "score": 20,
+    "title": "sources/httpx: add a httpx event-loop based source",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2022-05-12T10:34:23Z"
+  },
+  "1028": {
+    "score": 15,
+    "title": "fmt: separate manifest validation from result fmt",
+    "author": "lavocatt",
+    "merged": null,
+    "created": "2022-05-18T14:18:10Z"
+  },
+  "1030": {
+    "score": 15,
+    "title": "Add rhel-9.0-ga test runner for a couple of test jobs",
+    "author": "atodorov",
+    "merged": null,
+    "created": "2022-05-23T08:06:52Z"
+  },
+  "1038": {
+    "score": 25,
+    "title": "stages: add a `sudoers` stage",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2022-05-30T09:35:08Z"
+  },
+  "1041": {
+    "score": 25,
+    "title": "image info tests",
+    "author": "lavocatt",
+    "merged": null,
+    "created": "2022-05-31T09:12:41Z"
+  },
+  "1042": {
+    "score": 21,
+    "title": "stages: add a `manifest` stage",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2022-06-01T10:57:42Z"
+  },
+  "1065": {
+    "score": 25,
+    "title": "osbuild: use `black` for formatting Python code",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2022-06-29T22:59:58Z"
+  },
+  "1073": {
+    "score": 23,
+    "title": "osbuild: fetch manifest over http",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2022-07-15T11:40:29Z"
+  },
+  "1082": {
+    "score": 15,
+    "title": "Add greenboot configuration management via osbuild",
+    "author": "say-paul",
+    "merged": null,
+    "created": "2022-08-04T13:28:26Z"
+  },
+  "1109": {
+    "score": 20,
+    "title": "stages/ostree.remotes: add support for ostree remote add-cookie",
+    "author": "croissanne",
+    "merged": null,
+    "created": "2022-09-12T15:20:30Z"
+  },
+  "1116": {
+    "score": 19,
+    "title": "schutzfile: update manifest-db ref",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2022-09-14T14:58:18Z"
+  },
+  "1122": {
+    "score": 17,
+    "title": "schutzfile: update manifest-db ref 2022-09-15 11:M",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2022-09-15T11:37:26Z"
+  },
+  "1123": {
+    "score": 15,
+    "title": "schutzfile: update manifest-db ref 2022-09-15",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2022-09-15T11:44:27Z"
+  },
+  "1125": {
+    "score": 17,
+    "title": "schutzfile: update manifest-db ref 2022-09-20",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2022-09-20T08:07:15Z"
+  },
+  "1126": {
+    "score": 17,
+    "title": "schutzfile: update manifest-db ref 2022-09-21",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2022-09-21T07:55:00Z"
+  },
+  "1133": {
+    "score": 25,
+    "title": "osbuild: all modules have a default `main`",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2022-10-03T07:48:16Z"
+  },
+  "1137": {
+    "score": 20,
+    "title": "Extend firewall stage to add sources",
+    "author": "runcom",
+    "merged": null,
+    "created": "2022-10-10T08:07:22Z"
+  },
+  "1153": {
+    "score": 20,
+    "title": "stages: add anaconda interactive defaults",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2022-10-19T12:56:47Z"
+  },
+  "1170": {
+    "score": 20,
+    "title": "stage: anaconda stage expanded",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2022-11-08T10:16:39Z"
+  },
+  "1180": {
+    "score": 30,
+    "title": "schutzfile: update manifest-db ref 2022-11-20",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2022-11-20T01:49:28Z"
+  },
+  "1186": {
+    "score": 20,
+    "title": "\\ud83d\\uddc4 write and read metadata from the store",
+    "author": "gicmo",
+    "merged": null,
+    "created": "2022-11-25T15:55:42Z"
+  },
+  "1190": {
+    "score": 20,
+    "title": "library: the first oxidization of osbuild",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2022-12-01T07:56:28Z"
+  },
+  "1195": {
+    "score": 25,
+    "title": "ci: Add CodeQL workflow for GitHub code scanning",
+    "author": "lgtm-com",
+    "merged": null,
+    "created": "2022-12-07T11:19:54Z"
+  },
+  "1202": {
+    "score": 25,
+    "title": "spec: split out containers sub-package",
+    "author": "gicmo",
+    "merged": null,
+    "created": "2022-12-12T14:46:59Z"
+  },
+  "1203": {
+    "score": 25,
+    "title": "btrfs: support for subvolumes",
+    "author": "gicmo",
+    "merged": null,
+    "created": "2022-12-13T14:16:00Z"
+  },
+  "1213": {
+    "score": 20,
+    "title": "util/fscache: introduce cache maintenance",
+    "author": "dvdhrm",
+    "merged": null,
+    "created": "2022-12-21T13:54:43Z"
+  },
+  "1245": {
+    "score": 22,
+    "title": "schutzfile: update manifest-db ref 2023-02-20",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2023-02-20T01:26:05Z"
+  },
+  "1246": {
+    "score": 20,
+    "title": "Add stage that sets IMAGE_ID in os-release",
+    "author": "shaded-enmity",
+    "merged": null,
+    "created": "2023-02-20T12:28:44Z"
+  },
+  "1254": {
+    "score": 22,
+    "title": "schutzfile: update manifest-db ref 2023-03-05",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2023-03-05T01:44:33Z"
+  },
+  "1264": {
+    "score": 25,
+    "title": "lint: ruff replaces pylint, autopep8, and isort",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2023-03-20T12:17:48Z"
+  },
+  "1270": {
+    "score": 18,
+    "title": "stages/ostree.preptree: add recommends argument",
+    "author": "runcom",
+    "merged": null,
+    "created": "2023-03-23T12:11:44Z"
+  },
+  "1277": {
+    "score": 20,
+    "title": "add new zstd stage",
+    "author": "runcom",
+    "merged": null,
+    "created": "2023-04-04T09:54:25Z"
+  },
+  "1302": {
+    "score": 15,
+    "title": "schutzfile: update manifest-db ref 2023-05-05",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2023-05-05T01:09:02Z"
+  },
+  "1303": {
+    "score": 20,
+    "title": "jsoncomm: gzip messages",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2023-05-05T09:48:52Z"
+  },
+  "1304": {
+    "score": 20,
+    "title": "sources: add an org.osbuild.librepo source",
+    "author": "bcl",
+    "merged": null,
+    "created": "2023-05-05T18:59:18Z"
+  },
+  "1352": {
+    "score": 25,
+    "title": "lint: the blackening",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2023-07-28T09:49:47Z"
+  },
+  "1353": {
+    "score": 20,
+    "title": "feat:ability to add user presets",
+    "author": "say-paul",
+    "merged": null,
+    "created": "2023-07-28T11:57:15Z"
+  },
+  "1357": {
+    "score": 25,
+    "title": "osbuild: package layout reorganisation",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2023-08-04T08:21:59Z"
+  },
+  "1379": {
+    "score": 25,
+    "title": "add org.osbuild.erofs stage",
+    "author": "ondrejbudai",
+    "merged": null,
+    "created": "2023-09-01T11:17:31Z"
+  },
+  "1380": {
+    "score": 28,
+    "title": "Finish the conversion to the parametrized Fedora v2 manifests",
+    "author": "ondrejbudai",
+    "merged": null,
+    "created": "2023-09-01T14:02:45Z"
+  },
+  "1418": {
+    "score": 25,
+    "title": "Add support for building anaconda ISOs with ostree native containers",
+    "author": "ondrejbudai",
+    "merged": null,
+    "created": "2023-10-31T17:05:57Z"
+  },
+  "1420": {
+    "score": 20,
+    "title": "stages/ostree.preptree: Add compression option",
+    "author": "ericcurtin",
+    "merged": null,
+    "created": "2023-11-01T11:10:08Z"
+  },
+  "1423": {
+    "score": 25,
+    "title": "stages: add `org.osbuild.fips-mode-setup` stage",
+    "author": "mmartinv",
+    "merged": null,
+    "created": "2023-11-02T15:21:22Z"
+  },
+  "1433": {
+    "score": 16,
+    "title": "stages/systemd: Add scope option",
+    "author": "telemaco",
+    "merged": null,
+    "created": "2023-11-08T09:17:18Z"
+  },
+  "1439": {
+    "score": 15,
+    "title": "stage/test: add anaconda test",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2023-11-10T07:15:16Z"
+  },
+  "1454": {
+    "score": 25,
+    "title": "stage(kickstart): implement sudo support for `users` setting",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2023-11-16T16:40:41Z"
+  },
+  "1460": {
+    "score": 20,
+    "title": "osbuild: first step towards stage separation - allow `meta.json` for stages",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2023-11-21T21:19:07Z"
+  },
+  "1484": {
+    "score": 15,
+    "title": "Mount `/proc/` `/sys` and `/dev` in oscap.remediation and dracut stages",
+    "author": "mmartinv",
+    "merged": null,
+    "created": "2023-12-05T07:11:48Z"
+  },
+  "1500": {
+    "score": 25,
+    "title": "start partition indexing at 1",
+    "author": "dustymabe",
+    "merged": null,
+    "created": "2023-12-12T18:49:53Z"
+  },
+  "1506": {
+    "score": 20,
+    "title": "Add regenerate all support in org.osbuild.dracut",
+    "author": "tobias-urdin",
+    "merged": null,
+    "created": "2023-12-14T19:25:38Z"
+  },
+  "1507": {
+    "score": 15,
+    "title": "Add glob support to org.osbuild.copy from path",
+    "author": "tobias-urdin",
+    "merged": null,
+    "created": "2023-12-14T20:15:20Z"
+  },
+  "1524": {
+    "score": 16,
+    "title": "osbuild.spec: depsolve-dnf obsoletes composer-dnf-json",
+    "author": "diaasami",
+    "merged": null,
+    "created": "2024-01-03T19:43:53Z"
+  },
+  "1527": {
+    "score": 25,
+    "title": "osbuild/util/ostree: optimize deployment_path()",
+    "author": "dustymabe",
+    "merged": null,
+    "created": "2024-01-04T16:25:34Z"
+  },
+  "1551": {
+    "score": 30,
+    "title": "manifests/fedora-coreos-container: add config for s390x",
+    "author": "nikita-dubrovskii",
+    "merged": null,
+    "created": "2024-01-23T14:44:06Z"
+  },
+  "1555": {
+    "score": 16,
+    "title": "osbuild-mpp: support user-defined partition numbers for GPT disks",
+    "author": "nikita-dubrovskii",
+    "merged": null,
+    "created": "2024-01-26T13:46:17Z"
+  },
+  "1583": {
+    "score": 20,
+    "title": "osbuild-depsolve-dnf5: Don't install weak deps after 1st transaction",
+    "author": "bcl",
+    "merged": null,
+    "created": "2024-02-10T17:43:02Z"
+  },
+  "1624": {
+    "score": 17,
+    "title": "workflow: only re-generate the manifests if any of the inputs changed",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-03-04T11:14:13Z"
+  },
+  "1633": {
+    "score": 30,
+    "title": "schutzbot: add manual caching to manifest_tests.sh (HMS-3697)",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-03-05T10:08:11Z"
+  },
+  "1645": {
+    "score": 20,
+    "title": "gitlab-ci: drop fc37 (HMS-3697)",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-03-06T15:02:48Z"
+  },
+  "1652": {
+    "score": 18,
+    "title": "linux: add new mount/umount2 libc6 wrappers",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-03-08T16:37:06Z"
+  },
+  "1656": {
+    "score": 20,
+    "title": "Revert \\\"Remount containers-store bind mount as `rw`\\\"",
+    "author": "kingsleyzissou",
+    "merged": null,
+    "created": "2024-03-11T16:24:33Z"
+  },
+  "1676": {
+    "score": 15,
+    "title": "workflow: set TEST_WORKER/OSBUILD_TEST_STORE for runner",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-03-20T18:57:37Z"
+  },
+  "1680": {
+    "score": 16,
+    "title": "Fix parallel run",
+    "author": "schuellerf",
+    "merged": null,
+    "created": "2024-03-21T13:19:31Z"
+  },
+  "1695": {
+    "score": 25,
+    "title": "stages/org.osbuild.users: Add password changed date",
+    "author": "andremarianiello",
+    "merged": null,
+    "created": "2024-03-28T20:11:57Z"
+  },
+  "1704": {
+    "score": 25,
+    "title": "Makefile: implement \\\"fully source containers\\\" HMS-3883",
+    "author": "schuellerf",
+    "merged": null,
+    "created": "2024-04-04T15:18:57Z"
+  },
+  "1706": {
+    "score": 25,
+    "title": "stages: add new `alt_root` option to users/selinux stages",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-04-05T09:47:37Z"
+  },
+  "1721": {
+    "score": 25,
+    "title": "tools: merge osbuild-depsolve-dnf{,5} into a single file",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-04-11T10:52:01Z"
+  },
+  "1730": {
+    "score": 15,
+    "title": "tools/osbuild-depsolve-dnf(5): don't use str.removeprefix()",
+    "author": "achilleas-k",
+    "merged": null,
+    "created": "2024-04-15T17:26:13Z"
+  },
+  "1736": {
+    "score": 25,
+    "title": "github: update osbuild-ci container image",
+    "author": "achilleas-k",
+    "merged": null,
+    "created": "2024-04-16T10:32:30Z"
+  },
+  "1751": {
+    "score": 25,
+    "title": "stages: Add new stage parameter to org.osbuild.ovf",
+    "author": "elkoniu",
+    "merged": null,
+    "created": "2024-04-23T21:11:18Z"
+  },
+  "1756": {
+    "score": 25,
+    "title": "workflow,pytest: add new `--error-on-skip` for pytest",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-04-25T10:41:53Z"
+  },
+  "1765": {
+    "score": 25,
+    "title": "sources/curl: pretend to be libdnf in the user agent",
+    "author": "ondrejbudai",
+    "merged": null,
+    "created": "2024-04-29T14:50:51Z"
+  },
+  "1772": {
+    "score": 25,
+    "title": "stages: ensure we do not allow \\\\n in the ssh key or anaconda breaks",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-05-06T14:07:08Z"
+  },
+  "1773": {
+    "score": 25,
+    "title": "source/curl: retry on error with curl features",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2024-05-07T05:17:06Z"
+  },
+  "1785": {
+    "score": 25,
+    "title": "CompletedBuild: separate `stdout` and `stderr` content",
+    "author": "thozza",
+    "merged": null,
+    "created": "2024-05-14T20:53:54Z"
+  },
+  "1789": {
+    "score": 21,
+    "title": "[RFC] stages: run \\\"ksvalidator\\\" optionally when generating kickstarts",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-05-16T14:50:36Z"
+  },
+  "1790": {
+    "score": 25,
+    "title": "buildroot: support OSTree trees as buildroots",
+    "author": "dustymabe",
+    "merged": null,
+    "created": "2024-05-17T01:42:21Z"
+  },
+  "1793": {
+    "score": 16,
+    "title": "Inspect tailoring file for profile_id when oscap tailoring is set",
+    "author": "kingsleyzissou",
+    "merged": null,
+    "created": "2024-05-28T18:18:15Z"
+  },
+  "1803": {
+    "score": 15,
+    "title": "Start testing on RHEL 9.5",
+    "author": "atodorov",
+    "merged": null,
+    "created": "2024-06-07T08:36:31Z"
+  },
+  "1812": {
+    "score": 18,
+    "title": "sources(curl): rework parallel support",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-07-09T07:46:20Z"
+  },
+  "1813": {
+    "score": 25,
+    "title": "[Snyk] Security upgrade zipp from 3.15.0 to 3.19.1",
+    "author": "atodorov",
+    "merged": null,
+    "created": "2024-07-10T07:24:24Z"
+  },
+  "1833": {
+    "score": 25,
+    "title": "jsoncom: gracefully deal with EMSGSIZE errors",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-08-06T09:47:04Z"
+  },
+  "1841": {
+    "score": 20,
+    "title": "[RFC] have a single DispatchMixin instead of multiple (subtly differnt) dispatch()",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-08-13T15:20:15Z"
+  },
+  "1844": {
+    "score": 25,
+    "title": "stages: add `coreos.live-iso` stage",
+    "author": "jlebon",
+    "merged": null,
+    "created": "2024-08-13T16:46:59Z"
+  },
+  "1850": {
+    "score": 20,
+    "title": "osbuild: support multiple dirs in `--libdir` via PATH like \\\":\\\" separator",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-08-15T15:55:26Z"
+  },
+  "1855": {
+    "score": 20,
+    "title": "stages/update-crypto-policies: mountinfo in tree",
+    "author": "achilleas-k",
+    "merged": null,
+    "created": "2024-08-19T14:20:14Z"
+  },
+  "1861": {
+    "score": 23,
+    "title": "devices: add `detectpv` option to lvm2.lv to auto-discover PV",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-08-21T14:57:26Z"
+  },
+  "1878": {
+    "score": 18,
+    "title": "test: move (parts of) the stage tests to pytest",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-09-10T15:41:33Z"
+  },
+  "1879": {
+    "score": 20,
+    "title": "utils: Add local copy of tomli_w module",
+    "author": "elkoniu",
+    "merged": null,
+    "created": "2024-09-10T21:05:30Z"
+  },
+  "1885": {
+    "score": 21,
+    "title": "osbuild: experimentally switch to fastjsonschema",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-09-17T10:54:48Z"
+  },
+  "1898": {
+    "score": 25,
+    "title": "osbuild/solver: provide pacman depsolver",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2024-10-03T09:51:04Z"
+  },
+  "1907": {
+    "score": 25,
+    "title": "osbuild: add new `\\\"build\\\":\\\"container:...\\\"` support",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-10-20T07:49:49Z"
+  },
+  "1916": {
+    "score": 25,
+    "title": "workflow,pytest: add new `--error-on-skip` for pytest",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2024-10-25T10:03:29Z"
+  },
+  "1930": {
+    "score": 35,
+    "title": "schema/metadata: exports",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2024-11-20T14:35:48Z"
+  },
+  "1970": {
+    "score": 20,
+    "title": "Install osbuild-image-info into /usr/sbin (HMS-5229)",
+    "author": "thozza",
+    "merged": null,
+    "created": "2024-12-31T05:55:54Z"
+  },
+  "1989": {
+    "score": 20,
+    "title": "depsolve: remove nevra field",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2025-01-23T10:18:10Z"
+  },
+  "2025": {
+    "score": 20,
+    "title": "discuss differences in coreos versus OSBuild vmware template",
+    "author": "dustymabe",
+    "merged": null,
+    "created": "2025-02-20T19:35:25Z"
+  },
+  "2041": {
+    "score": 25,
+    "title": "util/toml: add a TOML writer",
+    "author": "mz-pdm",
+    "merged": null,
+    "created": "2025-03-06T09:22:30Z"
+  },
+  "2113": {
+    "score": 16,
+    "title": "ci: drop python 3.6?",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2025-06-12T09:18:23Z"
+  },
+  "2133": {
+    "score": 20,
+    "title": "Update images dependency ref to latest",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2025-06-30T08:32:09Z"
+  },
+  "2136": {
+    "score": 20,
+    "title": "grub2.iso: Default to booting the iso test",
+    "author": "bcl",
+    "merged": null,
+    "created": "2025-07-02T19:05:32Z"
+  },
+  "2147": {
+    "score": 25,
+    "title": "Update images dependency ref to latest",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2025-07-14T08:35:08Z"
+  },
+  "2168": {
+    "score": 25,
+    "title": "stages/rpm: include RSA header in metadata (HMS-9076)",
+    "author": "achilleas-k",
+    "merged": null,
+    "created": "2025-08-18T14:51:51Z"
+  },
+  "2188": {
+    "score": 25,
+    "title": "test: add test for new less-privileged support from pr#2187",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2025-09-11T10:08:54Z"
+  },
+  "2190": {
+    "score": 20,
+    "title": "test: add test for /dev/loop-control bind mounts",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2025-09-12T10:49:14Z"
+  },
+  "2191": {
+    "score": 25,
+    "title": "Add support for .meta.yaml",
+    "author": "lzap",
+    "merged": null,
+    "created": "2025-09-12T10:59:15Z"
+  },
+  "2204": {
+    "score": 20,
+    "title": "stages: tweak grub2.iso option to support `efi_src_dirs` (plural)",
+    "author": "mvo5",
+    "merged": null,
+    "created": "2025-09-26T10:57:45Z"
+  },
+  "2206": {
+    "score": 20,
+    "title": "spec: Running lorax scripts requires mako",
+    "author": "bcl",
+    "merged": null,
+    "created": "2025-09-26T18:07:14Z"
+  },
+  "2209": {
+    "score": 20,
+    "title": "org.osbuild.systemd.unit.create: add ExecStartPost option",
+    "author": "lzap",
+    "merged": null,
+    "created": "2025-09-30T14:44:03Z"
+  },
+  "2218": {
+    "score": 25,
+    "title": "Allow loopback device to mount files from other pipelines (HMS-9563)",
+    "author": "bcl",
+    "merged": null,
+    "created": "2025-10-09T17:40:29Z"
+  },
+  "2274": {
+    "score": 25,
+    "title": "stages: search for files two levels below` EFI/`",
+    "author": "HuijingHei",
+    "merged": null,
+    "created": "2025-12-09T02:46:30Z"
+  },
+  "2275": {
+    "score": 15,
+    "title": "stages: add condition for PowerPC system",
+    "author": "joelcapitao",
+    "merged": null,
+    "created": "2025-12-09T11:54:49Z"
+  },
+  "2321": {
+    "score": 25,
+    "title": "bootc.install: add destination option",
+    "author": "joelcapitao",
+    "merged": null,
+    "created": "2026-01-23T14:53:46Z"
+  },
+  "2324": {
+    "score": 25,
+    "title": "osbuild-mpp: Add support for using host-configured repos in depsolve",
+    "author": "mkemel",
+    "merged": null,
+    "created": "2026-01-25T13:22:51Z"
+  },
+  "2348": {
+    "score": 23,
+    "title": "Update snapshots to 20260215",
+    "author": "schutzbot",
+    "merged": null,
+    "created": "2026-02-15T08:15:41Z"
+  },
+  "2352": {
+    "score": 25,
+    "title": "stage/xorrisofs: accept efi-image input (HMS-9966)",
+    "author": "supakeen",
+    "merged": null,
+    "created": "2026-02-17T12:45:14Z"
+  },
+  "2370": {
+    "score": 19,
+    "title": "osbuild/monitor: add error flag",
+    "author": "lzap",
+    "merged": null,
+    "created": "2026-03-02T10:19:36Z"
+  },
+  "2326": {
+    "score": 25,
+    "title": "stages/org.osbuild.rpm: importing GPG keys from input",
+    "author": "lzap",
+    "merged": null,
+    "created": "2026-01-26T13:49:49Z"
+  },
+  "2355": {
+    "score": 25,
+    "title": "Add native RHUI support for building images on cloud instances",
+    "author": "brandonrc",
+    "merged": null,
+    "created": "2026-02-17T16:50:42Z"
+  },
+  "2396": {
+    "score": 25,
+    "title": "Preparatory cleanups for rootless osbuild",
+    "author": "larskarlitski",
+    "merged": null,
+    "created": "2026-03-21T14:20:48Z"
+  }
+}

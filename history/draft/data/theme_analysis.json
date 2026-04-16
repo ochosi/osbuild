@@ -1,0 +1,71 @@
+{
+  "current": {
+    "testing": 22,
+    "dnf": 48,
+    "isolation": 22,
+    "assemblers": 17,
+    "stages": 6,
+    "performance": 6,
+    "architecture": 22,
+    "api": 4,
+    "security": 3,
+    "sources": 2
+  },
+  "modern-features": {
+    "isolation": 152,
+    "architecture": 204,
+    "dnf": 318,
+    "testing": 136,
+    "api": 92,
+    "assemblers": 161,
+    "stages": 110,
+    "performance": 45,
+    "security": 33,
+    "sources": 53
+  },
+  "maturation": {
+    "isolation": 97,
+    "testing": 107,
+    "architecture": 356,
+    "assemblers": 220,
+    "performance": 51,
+    "api": 70,
+    "stages": 175,
+    "dnf": 128,
+    "security": 24,
+    "sources": 40
+  },
+  "production-scale": {
+    "testing": 58,
+    "stages": 63,
+    "architecture": 106,
+    "dnf": 47,
+    "sources": 15,
+    "performance": 23,
+    "assemblers": 91,
+    "api": 18,
+    "isolation": 58,
+    "security": 7
+  },
+  "foundation": {
+    "performance": 61,
+    "architecture": 279,
+    "security": 29,
+    "assemblers": 261,
+    "api": 95,
+    "stages": 56,
+    "testing": 114,
+    "dnf": 176,
+    "isolation": 65,
+    "sources": 20
+  },
+  "genesis": {
+    "assemblers": 20,
+    "isolation": 14,
+    "security": 2,
+    "architecture": 4,
+    "dnf": 5,
+    "api": 2,
+    "performance": 2
+  }
+}
